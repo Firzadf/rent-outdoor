@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { useSearchParams } from "next/navigation";
 import { useAuth } from "@/lib/auth";
 import { LogoMark } from "./LogoMark";
@@ -21,9 +22,17 @@ const TABS = [
 
 export function AdminShell({ children }: { children: React.ReactNode }) {
   const { user, appUser, loading, signOut } = useAuth();
+  const router = useRouter();
   const params = useSearchParams();
   const activeTab = params.get("tab") ?? "ringkasan";
   const isStaff = appUser?.role === "admin" || appUser?.role === "moderator";
+
+  // Keluar dari area admin: kembali ke halaman login (/masuk). Setelah
+  // login, /dashboard mengarahkan staf kembali ke /admin.
+  async function signOutToLogin() {
+    await signOut();
+    router.push("/masuk");
+  }
 
   if (loading || !isStaff) {
     return <div className="app-main">{children}</div>;
@@ -55,7 +64,7 @@ export function AdminShell({ children }: { children: React.ReactNode }) {
             Lihat Situs
           </Link>
           <span className="app-user">{appUser?.name ?? user?.email?.split("@")[0] ?? "Staf"}</span>
-          <button type="button" className="app-side-link" onClick={() => void signOut()}>
+          <button type="button" className="app-side-link" onClick={() => void signOutToLogin()}>
             Keluar
           </button>
         </div>
