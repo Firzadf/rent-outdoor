@@ -1,21 +1,34 @@
 import type { Metadata } from "next";
-import { Archivo } from "next/font/google";
+import { Bricolage_Grotesque, Plus_Jakarta_Sans } from "next/font/google";
 import { AuthProvider } from "@/lib/auth";
 import { CartProvider } from "@/lib/cart";
 import "./globals.css";
 
 /**
- * Tipografi v3 (Design System v3 "Verdant Ark"): satu typeface saja,
- * Archivo, dengan bobot ringan 300 untuk headline raksasa. Fraunces
- * (v2) dihapus. IntroLoader v2 dihapus: layar loading 1,6 detik dengan
- * huruf merangkai tidak cocok dengan bahasa v3 yang photo-led dan
- * langsung ke konten; halaman kini tampil tanpa penundaan.
+ * Tipografi v3 revisi font (27 Nov 2026): font display lama terasa terlalu kaku,
+ * diganti seluruhnya. Display: Bricolage Grotesque, grotesque modern
+ * yang ekspresif dan luwes untuk headline raksasa "NAIK." dan H2.
+ * Body/UI: Plus Jakarta Sans, sans modern yang ramah dan mudah dibaca,
+ * dibuat untuk konteks Indonesia. Keduanya dari Google Fonts lewat
+ * next/font/google, bukan link CDN luar.
+ *
+ * Bobot display 400, bukan 300: Bricolage Grotesque 300 terlalu tipis
+ * dan bisa hilang di atas foto hero, jadi 400 adalah bobot paling
+ * ringan yang tetap terbaca dengan scrim. Plus Jakarta Sans maksimal
+ * 800, jadi semua font-weight 900 lama turun ke 800.
  */
-const archivo = Archivo({
+const display = Bricolage_Grotesque({
   subsets: ["latin"],
-  weight: ["300", "400", "500", "700", "900"],
+  weight: ["400", "500", "600", "700", "800"],
   display: "swap",
-  variable: "--font-archivo",
+  variable: "--font-bricolage",
+});
+
+const sans = Plus_Jakarta_Sans({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700", "800"],
+  display: "swap",
+  variable: "--font-jakarta",
 });
 
 export const metadata: Metadata = {
@@ -43,7 +56,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="id">
-      <body className={archivo.variable}>
+      <body className={`${display.variable} ${sans.variable}`}>
         <AuthProvider>
           <CartProvider>{children}</CartProvider>
         </AuthProvider>

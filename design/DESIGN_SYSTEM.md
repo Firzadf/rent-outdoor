@@ -59,22 +59,33 @@ Spacing: 8 / 12 / 16 / 24 / 32 / 48 / 64 / 96 / 120. Section desktop
 Tanpa bayangan, tanpa gradien (satu pengecualian: scrim netral di atas
 foto hero untuk keterbacaan teks).
 
-## Tipografi
+## Tipografi (revisi font 27 Nov 2026)
 
-- Satu typeface: Archivo. Display: Archivo 300, tracking -0.02em
-  sampai -0.03em, leading 0.9-1.0. H1 hero "NAIK." clamp(64px, 11vw,
-  150px) desktop, clamp(56px, 17vw, 84px) HP.
-- H1 halaman dalam: Archivo 300, clamp(36px, 4.5vw, 56px).
-- H2 section: Archivo 300, 56px desktop, 36px HP, leading 1.0.
-- H3: Archivo 700, 20-24px. Judul kartu: Archivo 700, 20px.
-- Body: Archivo 400, 17px, leading 1.55, ink-soft untuk pendukung.
+Archivo diganti seluruhnya karena terasa terlalu kaku. Pasangan baru,
+keduanya dari Google Fonts lewat `next/font/google`:
+
+- Display: **Bricolage Grotesque**, grotesque modern yang ekspresif
+  dan luwes. Bobot 400, tracking -0.02em sampai -0.03em, leading
+  0.9-1.0. H1 hero "NAIK." clamp(64px, 11vw, 150px) desktop,
+  clamp(56px, 17vw, 84px) HP. Bobot 400, bukan 300: Bricolage 300
+  terlalu tipis dan bisa hilang di atas foto hero, jadi 400 adalah
+  bobot paling ringan yang tetap terbaca dengan scrim.
+- H1 halaman dalam: Bricolage Grotesque 400, clamp(36px, 4.5vw, 56px).
+- H2 section: Bricolage Grotesque 400, 56px desktop, 36px HP, leading 1.0.
+- H3: Plus Jakarta Sans 700, 20-24px. Judul kartu: Plus Jakarta Sans 700, 20px.
+- Body: **Plus Jakarta Sans** 400, 17px, leading 1.55, ink-soft untuk
+  pendukung. Sans modern yang ramah dan mudah dibaca, dibuat untuk
+  konteks Indonesia.
 - Lead: 22px.
-- Kicker: Archivo 700, 13px, uppercase, tracking +0.08em, ink-soft
+- Kicker: Plus Jakarta Sans 700, 13px, uppercase, tracking +0.08em, ink-soft
   (leaf di atas field gelap). Satu kicker per section, di atas H2.
   Ini pola desain v3 sendiri; dicatat sebagai penyimpangan design.md
   §2 yang melarang eyebrow (sama seperti v2).
 - Meta kecil: 14-15px, 600.
-- Statistik: Archivo 300, 56-72px.
+- Statistik: Bricolage Grotesque 400, 56-72px.
+- Wordmark (header, footer, sidebar admin): Bricolage Grotesque 800.
+- Harga dan total: Plus Jakarta Sans 800 (kedua font maksimal 800,
+  jadi bobot 900 lama turun ke 800).
 
 ## Kontras (WCAG, dihitung dari nilai token)
 
@@ -199,7 +210,7 @@ gagal, jadi scrim tidak boleh dihapus atau dilemahkan.
 - **Akun Saya (/dashboard)**: sapaan + tautan cepat + pesanan aktif
   sebagai kartu (bukan dashboard ala admin, dipertahankan).
 - **Admin**: sidebar ark (dipertahankan), konten Operate: H1 per tab,
-  stat 4 kartu (angka Archivo 300, batang leafDeep 4px di atas),
+  stat 4 kartu (angka Bricolage Grotesque 400, batang leafDeep 4px di atas),
   tab segmented, tabel hairline, bukti bayar tampil lewat ProofLink
   signed URL (dipertahankan).
 

@@ -23,9 +23,8 @@
           "textGrowth": "fixed-width",
           "width": 1312,
           "content": "OUTDOORRENT — DESIGN SYSTEM v3",
-          "fontFamily": "Archivo",
-          "fontSize": 44,
-          "fontWeight": "300"
+          "fontFamily": "Bricolage Grotesque",
+          "fontSize": 44
         },
         {
           "type": "text",
@@ -37,7 +36,7 @@
           "textGrowth": "fixed-width",
           "width": 1250,
           "content": "Verdant Ark — toko online modern yang dibuka seperti majalah petualangan. Light dulu, dark menyusul. Token di Variables, bukan di kepala.",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 18,
           "fontWeight": "normal"
         },
@@ -51,7 +50,7 @@
           "textGrowth": "fixed-width",
           "width": 1312,
           "content": "Gaya Goodies Verdant Ark tidak bisa diklik dari CLI headless, jadi tokennya diciptakan ulang di sini: hijau gelap nyaris hitam, aksen hijau daun terang, headline grotesque ringan sangat besar, section kertas terang, hairline tipis, statistik angka besar. Menggantikan token v2: ground krem #f6f4ec, Fraunces serif H2, aksen ember oranye, radius 12px.",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 14,
           "fontWeight": "normal"
         },
@@ -65,7 +64,7 @@
           "textGrowth": "fixed-width",
           "width": 600,
           "content": "WARNA — LIGHT",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 13,
           "fontWeight": "700"
         },
@@ -92,7 +91,7 @@
               "textGrowth": "fixed-width",
               "width": 170,
               "content": "ark  #0b2115",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 15,
               "fontWeight": "700"
             }
@@ -108,7 +107,7 @@
           "textGrowth": "fixed-width",
           "width": 198,
           "content": "Field gelap",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 13,
           "fontWeight": "normal"
         },
@@ -135,7 +134,7 @@
               "textGrowth": "fixed-width",
               "width": 170,
               "content": "leaf  #7be495",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 15,
               "fontWeight": "700"
             }
@@ -151,7 +150,7 @@
           "textGrowth": "fixed-width",
           "width": 198,
           "content": "Aksen utama",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 13,
           "fontWeight": "normal"
         },
@@ -178,7 +177,7 @@
               "textGrowth": "fixed-width",
               "width": 170,
               "content": "leafDeep  #2fae5f",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 15,
               "fontWeight": "700"
             }
@@ -194,7 +193,7 @@
           "textGrowth": "fixed-width",
           "width": 198,
           "content": "Aksen gelap",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 13,
           "fontWeight": "normal"
         },
@@ -221,7 +220,7 @@
               "textGrowth": "fixed-width",
               "width": 170,
               "content": "paper  #f5f2e7",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 15,
               "fontWeight": "700"
             }
@@ -237,7 +236,7 @@
           "textGrowth": "fixed-width",
           "width": 198,
           "content": "Kanvas kertas",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 13,
           "fontWeight": "normal"
         },
@@ -264,7 +263,7 @@
               "textGrowth": "fixed-width",
               "width": 170,
               "content": "surface  #fffdf6",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 15,
               "fontWeight": "700"
             }
@@ -280,7 +279,7 @@
           "textGrowth": "fixed-width",
           "width": 198,
           "content": "Kartu",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 13,
           "fontWeight": "normal"
         },
@@ -307,7 +306,7 @@
               "textGrowth": "fixed-width",
               "width": 170,
               "content": "ink  #122019",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 15,
               "fontWeight": "700"
             }
@@ -323,7 +322,7 @@
           "textGrowth": "fixed-width",
           "width": 198,
           "content": "Teks utama",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 13,
           "fontWeight": "normal"
         },
@@ -337,7 +336,7 @@
           "textGrowth": "fixed-width",
           "width": 600,
           "content": "WARNA — DARK",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 13,
           "fontWeight": "700"
         },
@@ -364,7 +363,7 @@
               "textGrowth": "fixed-width",
               "width": 170,
               "content": "arkDeep  #071710",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 15,
               "fontWeight": "700"
             }
@@ -380,7 +379,7 @@
           "textGrowth": "fixed-width",
           "width": 198,
           "content": "Gelap terdalam",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 13,
           "fontWeight": "normal"
         },
@@ -407,7 +406,7 @@
               "textGrowth": "fixed-width",
               "width": 170,
               "content": "ground dark  #0d1f15",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 15,
               "fontWeight": "700"
             }
@@ -423,7 +422,7 @@
           "textGrowth": "fixed-width",
           "width": 198,
           "content": "Kanvas gelap",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 13,
           "fontWeight": "normal"
         },
@@ -450,7 +449,7 @@
               "textGrowth": "fixed-width",
               "width": 170,
               "content": "surface dark  #12291c",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 15,
               "fontWeight": "700"
             }
@@ -466,7 +465,7 @@
           "textGrowth": "fixed-width",
           "width": 198,
           "content": "Kartu gelap",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 13,
           "fontWeight": "normal"
         },
@@ -493,7 +492,7 @@
               "textGrowth": "fixed-width",
               "width": 170,
               "content": "ink dark  #eef2e6",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 15,
               "fontWeight": "700"
             }
@@ -509,7 +508,7 @@
           "textGrowth": "fixed-width",
           "width": 198,
           "content": "Teks gelap",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 13,
           "fontWeight": "normal"
         },
@@ -536,7 +535,7 @@
               "textGrowth": "fixed-width",
               "width": 170,
               "content": "inkSoft dark  #a7b8a9",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 15,
               "fontWeight": "700"
             }
@@ -552,7 +551,7 @@
           "textGrowth": "fixed-width",
           "width": 198,
           "content": "Teks redup",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 13,
           "fontWeight": "normal"
         },
@@ -579,7 +578,7 @@
               "textGrowth": "fixed-width",
               "width": 170,
               "content": "leaf  #7be495",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 15,
               "fontWeight": "700"
             }
@@ -595,7 +594,7 @@
           "textGrowth": "fixed-width",
           "width": 198,
           "content": "Aksen di gelap",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 13,
           "fontWeight": "normal"
         },
@@ -609,7 +608,7 @@
           "textGrowth": "fixed-width",
           "width": 600,
           "content": "HAIRLINE — 1px, RADIUS 0",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 13,
           "fontWeight": "700"
         },
@@ -634,7 +633,7 @@
           "textGrowth": "fixed-width",
           "width": 900,
           "content": "Pemisah antar section. Radius 0 di semua komponen, tanpa bayangan.",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 14,
           "fontWeight": "normal"
         },
@@ -648,7 +647,7 @@
           "textGrowth": "fixed-width",
           "width": 600,
           "content": "TIPOGRAFI — GROTESQUE RINGAN",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 13,
           "fontWeight": "700"
         },
@@ -662,9 +661,8 @@
           "textGrowth": "fixed-width",
           "width": 1312,
           "content": "NAIK.",
-          "fontFamily": "Archivo",
-          "fontSize": 120,
-          "fontWeight": "300"
+          "fontFamily": "Bricolage Grotesque",
+          "fontSize": 120
         },
         {
           "type": "text",
@@ -676,9 +674,8 @@
           "textGrowth": "fixed-width",
           "width": 1312,
           "content": "Sewa alat outdoor, tanpa harus beli.",
-          "fontFamily": "Archivo",
-          "fontSize": 56,
-          "fontWeight": "300"
+          "fontFamily": "Bricolage Grotesque",
+          "fontSize": 56
         },
         {
           "type": "text",
@@ -690,7 +687,7 @@
           "textGrowth": "fixed-width",
           "width": 900,
           "content": "Sewa tenda, carrier, sleeping bag, dan peralatan hiking per hari. Ambil, pakai, kembalikan.",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 17,
           "fontWeight": "normal"
         },
@@ -704,7 +701,7 @@
           "textGrowth": "fixed-width",
           "width": 900,
           "content": "PALING LARIS — DARI DATA SEWA NYATA",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 13,
           "fontWeight": "700"
         },
@@ -718,7 +715,7 @@
           "textGrowth": "fixed-width",
           "width": 900,
           "content": "Rp75.000 / hari · Deposit Rp300.000 · Tersisa 10",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 14,
           "fontWeight": "normal"
         },
@@ -732,7 +729,7 @@
           "textGrowth": "fixed-width",
           "width": 600,
           "content": "TOMBOL — 3 VARIAN",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 13,
           "fontWeight": "700"
         },
@@ -757,7 +754,7 @@
               "textGrowth": "fixed-width",
               "width": 172,
               "content": "Lihat Semua Alat",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 16,
               "fontWeight": "700"
             }
@@ -784,7 +781,7 @@
               "textGrowth": "fixed-width",
               "width": 172,
               "content": "Lihat Detail",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 16,
               "fontWeight": "700"
             }
@@ -813,7 +810,7 @@
               "textGrowth": "fixed-width",
               "width": 172,
               "content": "Cara Sewa",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 16,
               "fontWeight": "700"
             }
@@ -829,7 +826,7 @@
           "textGrowth": "fixed-width",
           "width": 600,
           "content": "STATISTIK — ANGKA BESAR",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 13,
           "fontWeight": "700"
         },
@@ -843,9 +840,8 @@
           "textGrowth": "fixed-width",
           "width": 300,
           "content": "11",
-          "fontFamily": "Archivo",
-          "fontSize": 72,
-          "fontWeight": "300"
+          "fontFamily": "Bricolage Grotesque",
+          "fontSize": 72
         },
         {
           "type": "text",
@@ -857,7 +853,7 @@
           "textGrowth": "fixed-width",
           "width": 300,
           "content": "Alat aktif",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 14,
           "fontWeight": "normal"
         },
@@ -871,9 +867,8 @@
           "textGrowth": "fixed-width",
           "width": 300,
           "content": "5",
-          "fontFamily": "Archivo",
-          "fontSize": 72,
-          "fontWeight": "300"
+          "fontFamily": "Bricolage Grotesque",
+          "fontSize": 72
         },
         {
           "type": "text",
@@ -885,7 +880,7 @@
           "textGrowth": "fixed-width",
           "width": 300,
           "content": "Kategori",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 14,
           "fontWeight": "normal"
         },
@@ -899,9 +894,8 @@
           "textGrowth": "fixed-width",
           "width": 300,
           "content": "15",
-          "fontFamily": "Archivo",
-          "fontSize": 72,
-          "fontWeight": "300"
+          "fontFamily": "Bricolage Grotesque",
+          "fontSize": 72
         },
         {
           "type": "text",
@@ -913,7 +907,7 @@
           "textGrowth": "fixed-width",
           "width": 300,
           "content": "Stok Sleeping Bag -5°C",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 14,
           "fontWeight": "normal"
         },
@@ -927,7 +921,7 @@
           "textGrowth": "fixed-width",
           "width": 600,
           "content": "KARTU PRODUK — OLSHOP",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 13,
           "fontWeight": "700"
         },
@@ -970,7 +964,7 @@
               "textGrowth": "fixed-width",
               "width": 268,
               "content": "TENDA",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 13,
               "fontWeight": "700"
             },
@@ -984,7 +978,7 @@
               "textGrowth": "fixed-width",
               "width": 268,
               "content": "Tenda Kapasitas 4 Orang",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 20,
               "fontWeight": "700"
             },
@@ -998,9 +992,9 @@
               "textGrowth": "fixed-width",
               "width": 268,
               "content": "Rp75.000 / hari",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 22,
-              "fontWeight": "900"
+              "fontWeight": "800"
             },
             {
               "type": "text",
@@ -1012,7 +1006,7 @@
               "textGrowth": "fixed-width",
               "width": 268,
               "content": "Deposit Rp300.000 · Tersisa 10",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 14,
               "fontWeight": "normal"
             },
@@ -1037,7 +1031,7 @@
                   "textGrowth": "fixed-width",
                   "width": 220,
                   "content": "Lihat Detail",
-                  "fontFamily": "Archivo",
+                  "fontFamily": "Plus Jakarta Sans",
                   "fontSize": 16,
                   "fontWeight": "700"
                 }
@@ -1084,7 +1078,7 @@
               "textGrowth": "fixed-width",
               "width": 268,
               "content": "Tenda",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 20,
               "fontWeight": "700"
             },
@@ -1098,7 +1092,7 @@
               "textGrowth": "fixed-width",
               "width": 268,
               "content": "4 alat",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 14,
               "fontWeight": "normal"
             }
@@ -1125,7 +1119,7 @@
               "textGrowth": "fixed-width",
               "width": 560,
               "content": "CARA SEWA",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 13,
               "fontWeight": "700"
             },
@@ -1139,9 +1133,8 @@
               "textGrowth": "fixed-width",
               "width": 560,
               "content": "Tiga langkah, langsung jalan.",
-              "fontFamily": "Archivo",
-              "fontSize": 40,
-              "fontWeight": "300"
+              "fontFamily": "Bricolage Grotesque",
+              "fontSize": 40
             },
             {
               "type": "text",
@@ -1153,7 +1146,7 @@
               "textGrowth": "fixed-width",
               "width": 560,
               "content": "01  Pilih alat dan tanggal",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 17,
               "fontWeight": "normal"
             },
@@ -1167,7 +1160,7 @@
               "textGrowth": "fixed-width",
               "width": 560,
               "content": "02  Ambil atau tunggu kirim",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 17,
               "fontWeight": "normal"
             },
@@ -1181,7 +1174,7 @@
               "textGrowth": "fixed-width",
               "width": 560,
               "content": "03  Pakai, kembalikan, deposit kembali",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 17,
               "fontWeight": "normal"
             },
@@ -1195,7 +1188,7 @@
               "textGrowth": "fixed-width",
               "width": 560,
               "content": "Satu field gelap per halaman.",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 14,
               "fontWeight": "normal"
             }
@@ -1211,7 +1204,7 @@
           "textGrowth": "fixed-width",
           "width": 1312,
           "content": "Radius 0 di semua komponen · Spacing 8 / 12 / 16 / 24 / 32 / 48 / 64 / 96 / 120 · Container 1280 · Gutter 24 · Foto: web/public/images, disalin ke design/images untuk fill relatif.",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 14,
           "fontWeight": "normal"
         }
@@ -1239,7 +1232,7 @@
           "textGrowth": "fixed-width",
           "width": 172,
           "content": "Label",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 16,
           "fontWeight": "700"
         }
@@ -1267,7 +1260,7 @@
           "textGrowth": "fixed-width",
           "width": 172,
           "content": "Label",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 16,
           "fontWeight": "700"
         }
@@ -1297,7 +1290,7 @@
           "textGrowth": "fixed-width",
           "width": 172,
           "content": "Label",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 16,
           "fontWeight": "700"
         }
@@ -1325,9 +1318,9 @@
           "textGrowth": "fixed-width",
           "width": 220,
           "content": "OUTDOORRENT",
-          "fontFamily": "Archivo",
+          "fontFamily": "Bricolage Grotesque",
           "fontSize": 24,
-          "fontWeight": "900"
+          "fontWeight": "800"
         },
         {
           "type": "frame",
@@ -1364,7 +1357,7 @@
               "textGrowth": "fixed-width",
               "width": 500,
               "content": "Cari tenda, carrier, sleeping bag…",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 15,
               "fontWeight": "normal"
             }
@@ -1392,7 +1385,7 @@
           "textGrowth": "fixed-width",
           "width": 90,
           "content": "Keranjang",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 15,
           "fontWeight": "700"
         },
@@ -1418,7 +1411,7 @@
           "textGrowth": "fixed-width",
           "width": 60,
           "content": "Masuk",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 15,
           "fontWeight": "700"
         },
@@ -1443,7 +1436,7 @@
               "textGrowth": "fixed-width",
               "width": 112,
               "content": "Daftar",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 16,
               "fontWeight": "700"
             }
@@ -1470,7 +1463,7 @@
           "textGrowth": "fixed-width",
           "width": 140,
           "content": "Semua Alat",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 15,
           "fontWeight": "700"
         },
@@ -1484,7 +1477,7 @@
           "textGrowth": "fixed-width",
           "width": 140,
           "content": "Tenda",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 15,
           "fontWeight": "700"
         },
@@ -1498,7 +1491,7 @@
           "textGrowth": "fixed-width",
           "width": 140,
           "content": "Carrier",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 15,
           "fontWeight": "700"
         },
@@ -1512,7 +1505,7 @@
           "textGrowth": "fixed-width",
           "width": 140,
           "content": "Sleeping Bag",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 15,
           "fontWeight": "700"
         },
@@ -1526,7 +1519,7 @@
           "textGrowth": "fixed-width",
           "width": 140,
           "content": "Peralatan Masak",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 15,
           "fontWeight": "700"
         },
@@ -1540,7 +1533,7 @@
           "textGrowth": "fixed-width",
           "width": 140,
           "content": "Paket Pendakian",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 15,
           "fontWeight": "700"
         },
@@ -1554,7 +1547,7 @@
           "textGrowth": "fixed-width",
           "width": 120,
           "content": "Cara Sewa",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 15,
           "fontWeight": "700"
         },
@@ -1617,7 +1610,7 @@
                   "textGrowth": "fixed-width",
                   "width": 78,
                   "content": "Tenda",
-                  "fontFamily": "Archivo",
+                  "fontFamily": "Plus Jakarta Sans",
                   "fontSize": 14,
                   "fontWeight": "700"
                 }
@@ -1644,7 +1637,7 @@
                   "textGrowth": "fixed-width",
                   "width": 88,
                   "content": "Carrier",
-                  "fontFamily": "Archivo",
+                  "fontFamily": "Plus Jakarta Sans",
                   "fontSize": 14,
                   "fontWeight": "700"
                 }
@@ -1671,7 +1664,7 @@
                   "textGrowth": "fixed-width",
                   "width": 118,
                   "content": "Sleeping Bag",
-                  "fontFamily": "Archivo",
+                  "fontFamily": "Plus Jakarta Sans",
                   "fontSize": 14,
                   "fontWeight": "700"
                 }
@@ -1698,7 +1691,7 @@
                   "textGrowth": "fixed-width",
                   "width": 138,
                   "content": "Paket Pendakian",
-                  "fontFamily": "Archivo",
+                  "fontFamily": "Plus Jakarta Sans",
                   "fontSize": 14,
                   "fontWeight": "700"
                 }
@@ -1714,7 +1707,7 @@
               "textGrowth": "fixed-width",
               "width": 800,
               "content": "OUTDOORRENT — SEWA ALAT OUTDOOR",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 13,
               "fontWeight": "700"
             },
@@ -1728,9 +1721,8 @@
               "textGrowth": "fixed-width",
               "width": 820,
               "content": "NAIK.",
-              "fontFamily": "Archivo",
-              "fontSize": 150,
-              "fontWeight": "300"
+              "fontFamily": "Bricolage Grotesque",
+              "fontSize": 150
             },
             {
               "type": "text",
@@ -1742,7 +1734,7 @@
               "textGrowth": "fixed-width",
               "width": 420,
               "content": "Tenda, carrier, dan sleeping bag per hari. Ambil, pakai, kembalikan.",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 17,
               "fontWeight": "normal"
             }
@@ -1770,7 +1762,7 @@
           "textGrowth": "fixed-width",
           "width": 300,
           "content": "Alat dicek sebelum kirim",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 16,
           "fontWeight": "700"
         },
@@ -1784,7 +1776,7 @@
           "textGrowth": "fixed-width",
           "width": 300,
           "content": "Setiap alat diperiksa sebelum berangkat.",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 14,
           "fontWeight": "normal"
         },
@@ -1810,7 +1802,7 @@
           "textGrowth": "fixed-width",
           "width": 300,
           "content": "Deposit kembali",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 16,
           "fontWeight": "700"
         },
@@ -1824,7 +1816,7 @@
           "textGrowth": "fixed-width",
           "width": 300,
           "content": "Deposit kembali utuh saat alat kembali.",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 14,
           "fontWeight": "normal"
         },
@@ -1850,7 +1842,7 @@
           "textGrowth": "fixed-width",
           "width": 300,
           "content": "Stok real-time",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 16,
           "fontWeight": "700"
         },
@@ -1864,7 +1856,7 @@
           "textGrowth": "fixed-width",
           "width": 300,
           "content": "Stok di katalog sama dengan stok gudang.",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 14,
           "fontWeight": "normal"
         },
@@ -1890,7 +1882,7 @@
           "textGrowth": "fixed-width",
           "width": 300,
           "content": "Bantuan admin",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 16,
           "fontWeight": "700"
         },
@@ -1904,7 +1896,7 @@
           "textGrowth": "fixed-width",
           "width": 300,
           "content": "Admin siap bantu pilih alat yang cocok.",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 14,
           "fontWeight": "normal"
         },
@@ -1929,7 +1921,7 @@
           "textGrowth": "fixed-width",
           "width": 600,
           "content": "KATEGORI",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 13,
           "fontWeight": "700"
         },
@@ -1943,9 +1935,8 @@
           "textGrowth": "fixed-width",
           "width": 1100,
           "content": "Mau naik ke mana dulu?",
-          "fontFamily": "Archivo",
-          "fontSize": 56,
-          "fontWeight": "300"
+          "fontFamily": "Bricolage Grotesque",
+          "fontSize": 56
         },
         {
           "type": "frame",
@@ -1986,7 +1977,7 @@
               "textGrowth": "fixed-width",
               "width": 168,
               "content": "Tenda",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 16,
               "fontWeight": "700"
             },
@@ -2000,7 +1991,7 @@
               "textGrowth": "fixed-width",
               "width": 168,
               "content": "4 alat",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 14,
               "fontWeight": "normal"
             }
@@ -2045,7 +2036,7 @@
               "textGrowth": "fixed-width",
               "width": 168,
               "content": "Carrier",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 16,
               "fontWeight": "700"
             },
@@ -2059,7 +2050,7 @@
               "textGrowth": "fixed-width",
               "width": 168,
               "content": "2 alat",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 14,
               "fontWeight": "normal"
             }
@@ -2104,7 +2095,7 @@
               "textGrowth": "fixed-width",
               "width": 168,
               "content": "Sleeping Bag",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 16,
               "fontWeight": "700"
             },
@@ -2118,7 +2109,7 @@
               "textGrowth": "fixed-width",
               "width": 168,
               "content": "2 alat",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 14,
               "fontWeight": "normal"
             }
@@ -2163,7 +2154,7 @@
               "textGrowth": "fixed-width",
               "width": 168,
               "content": "Peralatan Masak",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 16,
               "fontWeight": "700"
             },
@@ -2177,7 +2168,7 @@
               "textGrowth": "fixed-width",
               "width": 168,
               "content": "2 alat",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 14,
               "fontWeight": "normal"
             }
@@ -2222,7 +2213,7 @@
               "textGrowth": "fixed-width",
               "width": 168,
               "content": "Paket Pendakian",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 16,
               "fontWeight": "700"
             },
@@ -2236,7 +2227,7 @@
               "textGrowth": "fixed-width",
               "width": 168,
               "content": "Siap jalan",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 14,
               "fontWeight": "normal"
             }
@@ -2263,7 +2254,7 @@
               "textGrowth": "fixed-width",
               "width": 168,
               "content": "Lihat semua",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 16,
               "fontWeight": "700"
             },
@@ -2277,7 +2268,7 @@
               "textGrowth": "fixed-width",
               "width": 168,
               "content": "11 alat",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 14,
               "fontWeight": "normal"
             }
@@ -2293,7 +2284,7 @@
           "textGrowth": "fixed-width",
           "width": 600,
           "content": "PALING LARIS — DARI DATA SEWA NYATA",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 13,
           "fontWeight": "700"
         },
@@ -2307,9 +2298,8 @@
           "textGrowth": "fixed-width",
           "width": 1100,
           "content": "Paling laris.",
-          "fontFamily": "Archivo",
-          "fontSize": 56,
-          "fontWeight": "300"
+          "fontFamily": "Bricolage Grotesque",
+          "fontSize": 56
         },
         {
           "type": "frame",
@@ -2350,7 +2340,7 @@
               "textGrowth": "fixed-width",
               "width": 268,
               "content": "TENDA",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 13,
               "fontWeight": "700"
             },
@@ -2364,7 +2354,7 @@
               "textGrowth": "fixed-width",
               "width": 268,
               "content": "Tenda Kapasitas 4 Orang",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 20,
               "fontWeight": "700"
             },
@@ -2378,9 +2368,9 @@
               "textGrowth": "fixed-width",
               "width": 268,
               "content": "Rp75.000 / hari",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 22,
-              "fontWeight": "900"
+              "fontWeight": "800"
             },
             {
               "type": "text",
@@ -2392,7 +2382,7 @@
               "textGrowth": "fixed-width",
               "width": 268,
               "content": "Deposit Rp300.000 · Tersisa 10",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 14,
               "fontWeight": "normal"
             },
@@ -2417,7 +2407,7 @@
                   "textGrowth": "fixed-width",
                   "width": 220,
                   "content": "Lihat Detail",
-                  "fontFamily": "Archivo",
+                  "fontFamily": "Plus Jakarta Sans",
                   "fontSize": 16,
                   "fontWeight": "700"
                 }
@@ -2464,7 +2454,7 @@
               "textGrowth": "fixed-width",
               "width": 268,
               "content": "CARRIER",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 13,
               "fontWeight": "700"
             },
@@ -2478,7 +2468,7 @@
               "textGrowth": "fixed-width",
               "width": 268,
               "content": "Carrier 60L Eiger",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 20,
               "fontWeight": "700"
             },
@@ -2492,9 +2482,9 @@
               "textGrowth": "fixed-width",
               "width": 268,
               "content": "Rp50.000 / hari",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 22,
-              "fontWeight": "900"
+              "fontWeight": "800"
             },
             {
               "type": "text",
@@ -2506,7 +2496,7 @@
               "textGrowth": "fixed-width",
               "width": 268,
               "content": "Deposit Rp400.000 · Tersisa 12",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 14,
               "fontWeight": "normal"
             },
@@ -2531,7 +2521,7 @@
                   "textGrowth": "fixed-width",
                   "width": 220,
                   "content": "Lihat Detail",
-                  "fontFamily": "Archivo",
+                  "fontFamily": "Plus Jakarta Sans",
                   "fontSize": 16,
                   "fontWeight": "700"
                 }
@@ -2578,7 +2568,7 @@
               "textGrowth": "fixed-width",
               "width": 268,
               "content": "SLEEPING BAG",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 13,
               "fontWeight": "700"
             },
@@ -2592,7 +2582,7 @@
               "textGrowth": "fixed-width",
               "width": 268,
               "content": "Sleeping Bag Suhu -5°C",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 20,
               "fontWeight": "700"
             },
@@ -2606,9 +2596,9 @@
               "textGrowth": "fixed-width",
               "width": 268,
               "content": "Rp40.000 / hari",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 22,
-              "fontWeight": "900"
+              "fontWeight": "800"
             },
             {
               "type": "text",
@@ -2620,7 +2610,7 @@
               "textGrowth": "fixed-width",
               "width": 268,
               "content": "Deposit Rp200.000 · Tersisa 15",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 14,
               "fontWeight": "normal"
             },
@@ -2645,7 +2635,7 @@
                   "textGrowth": "fixed-width",
                   "width": 220,
                   "content": "Lihat Detail",
-                  "fontFamily": "Archivo",
+                  "fontFamily": "Plus Jakarta Sans",
                   "fontSize": 16,
                   "fontWeight": "700"
                 }
@@ -2692,7 +2682,7 @@
               "textGrowth": "fixed-width",
               "width": 268,
               "content": "TENDA",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 13,
               "fontWeight": "700"
             },
@@ -2706,7 +2696,7 @@
               "textGrowth": "fixed-width",
               "width": 268,
               "content": "Tenda 6 Orang Family",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 20,
               "fontWeight": "700"
             },
@@ -2720,9 +2710,9 @@
               "textGrowth": "fixed-width",
               "width": 268,
               "content": "Rp100.000 / hari",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 22,
-              "fontWeight": "900"
+              "fontWeight": "800"
             },
             {
               "type": "text",
@@ -2734,7 +2724,7 @@
               "textGrowth": "fixed-width",
               "width": 268,
               "content": "Deposit Rp500.000 · Tersisa 5",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 14,
               "fontWeight": "normal"
             },
@@ -2759,7 +2749,7 @@
                   "textGrowth": "fixed-width",
                   "width": 220,
                   "content": "Lihat Detail",
-                  "fontFamily": "Archivo",
+                  "fontFamily": "Plus Jakarta Sans",
                   "fontSize": 16,
                   "fontWeight": "700"
                 }
@@ -2777,7 +2767,7 @@
           "textGrowth": "fixed-width",
           "width": 600,
           "content": "REKOMENDASI UNTUKMU",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 13,
           "fontWeight": "700"
         },
@@ -2791,9 +2781,8 @@
           "textGrowth": "fixed-width",
           "width": 1100,
           "content": "Rekomendasi untukmu.",
-          "fontFamily": "Archivo",
-          "fontSize": 56,
-          "fontWeight": "300"
+          "fontFamily": "Bricolage Grotesque",
+          "fontSize": 56
         },
         {
           "type": "frame",
@@ -2834,7 +2823,7 @@
               "textGrowth": "fixed-width",
               "width": 268,
               "content": "TENDA",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 13,
               "fontWeight": "700"
             },
@@ -2848,7 +2837,7 @@
               "textGrowth": "fixed-width",
               "width": 268,
               "content": "Tenda Kapasitas 4 Orang",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 20,
               "fontWeight": "700"
             },
@@ -2862,9 +2851,9 @@
               "textGrowth": "fixed-width",
               "width": 268,
               "content": "Rp75.000 / hari",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 22,
-              "fontWeight": "900"
+              "fontWeight": "800"
             },
             {
               "type": "text",
@@ -2876,7 +2865,7 @@
               "textGrowth": "fixed-width",
               "width": 268,
               "content": "Deposit Rp300.000 · Tersisa 10",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 14,
               "fontWeight": "normal"
             },
@@ -2901,7 +2890,7 @@
                   "textGrowth": "fixed-width",
                   "width": 220,
                   "content": "Lihat Detail",
-                  "fontFamily": "Archivo",
+                  "fontFamily": "Plus Jakarta Sans",
                   "fontSize": 16,
                   "fontWeight": "700"
                 }
@@ -2948,7 +2937,7 @@
               "textGrowth": "fixed-width",
               "width": 268,
               "content": "SLEEPING BAG",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 13,
               "fontWeight": "700"
             },
@@ -2962,7 +2951,7 @@
               "textGrowth": "fixed-width",
               "width": 268,
               "content": "Sleeping Bag Suhu -5°C",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 20,
               "fontWeight": "700"
             },
@@ -2976,9 +2965,9 @@
               "textGrowth": "fixed-width",
               "width": 268,
               "content": "Rp40.000 / hari",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 22,
-              "fontWeight": "900"
+              "fontWeight": "800"
             },
             {
               "type": "text",
@@ -2990,7 +2979,7 @@
               "textGrowth": "fixed-width",
               "width": 268,
               "content": "Deposit Rp200.000 · Tersisa 15",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 14,
               "fontWeight": "normal"
             },
@@ -3015,7 +3004,7 @@
                   "textGrowth": "fixed-width",
                   "width": 220,
                   "content": "Lihat Detail",
-                  "fontFamily": "Archivo",
+                  "fontFamily": "Plus Jakarta Sans",
                   "fontSize": 16,
                   "fontWeight": "700"
                 }
@@ -3062,7 +3051,7 @@
               "textGrowth": "fixed-width",
               "width": 268,
               "content": "CARRIER",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 13,
               "fontWeight": "700"
             },
@@ -3076,7 +3065,7 @@
               "textGrowth": "fixed-width",
               "width": 268,
               "content": "Carrier 60L Eiger",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 20,
               "fontWeight": "700"
             },
@@ -3090,9 +3079,9 @@
               "textGrowth": "fixed-width",
               "width": 268,
               "content": "Rp50.000 / hari",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 22,
-              "fontWeight": "900"
+              "fontWeight": "800"
             },
             {
               "type": "text",
@@ -3104,7 +3093,7 @@
               "textGrowth": "fixed-width",
               "width": 268,
               "content": "Deposit Rp400.000 · Tersisa 12",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 14,
               "fontWeight": "normal"
             },
@@ -3129,7 +3118,7 @@
                   "textGrowth": "fixed-width",
                   "width": 220,
                   "content": "Lihat Detail",
-                  "fontFamily": "Archivo",
+                  "fontFamily": "Plus Jakarta Sans",
                   "fontSize": 16,
                   "fontWeight": "700"
                 }
@@ -3158,7 +3147,7 @@
               "textGrowth": "fixed-width",
               "width": 254,
               "content": "PAKET PENDAKIAN",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 13,
               "fontWeight": "700"
             },
@@ -3172,9 +3161,8 @@
               "textGrowth": "fixed-width",
               "width": 254,
               "content": "Satu paket, semua beres.",
-              "fontFamily": "Archivo",
-              "fontSize": 40,
-              "fontWeight": "300"
+              "fontFamily": "Bricolage Grotesque",
+              "fontSize": 40
             },
             {
               "type": "text",
@@ -3186,7 +3174,7 @@
               "textGrowth": "fixed-width",
               "width": 254,
               "content": "Tenda, carrier, dan sleeping bag dalam satu paket siap jalan.",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 17,
               "fontWeight": "normal"
             },
@@ -3211,7 +3199,7 @@
                   "textGrowth": "fixed-width",
                   "width": 172,
                   "content": "Lihat Paket",
-                  "fontFamily": "Archivo",
+                  "fontFamily": "Plus Jakarta Sans",
                   "fontSize": 16,
                   "fontWeight": "700"
                 }
@@ -3240,7 +3228,7 @@
               "textGrowth": "fixed-width",
               "width": 600,
               "content": "CERITA DARI JALUR",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 13,
               "fontWeight": "700"
             },
@@ -3254,9 +3242,8 @@
               "textGrowth": "fixed-width",
               "width": 1280,
               "content": "Panduan pendakian pertama: bawa apa saja?",
-              "fontFamily": "Archivo",
-              "fontSize": 48,
-              "fontWeight": "300"
+              "fontFamily": "Bricolage Grotesque",
+              "fontSize": 48
             },
             {
               "type": "frame",
@@ -3284,7 +3271,7 @@
               "textGrowth": "fixed-width",
               "width": 580,
               "content": "Tenda, carrier, sleeping bag, dan peralatan masak. Empat barang ini cukup untuk pendakian pertama, tanpa membeli semuanya.",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 17,
               "fontWeight": "normal"
             },
@@ -3298,7 +3285,7 @@
               "textGrowth": "fixed-width",
               "width": 580,
               "content": "Cara memilih sleeping bag -5°C  →",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 18,
               "fontWeight": "700"
             },
@@ -3323,7 +3310,7 @@
               "textGrowth": "fixed-width",
               "width": 580,
               "content": "Malam pertama di tenda: apa yang disiapkan  →",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 18,
               "fontWeight": "700"
             },
@@ -3348,7 +3335,7 @@
               "textGrowth": "fixed-width",
               "width": 580,
               "content": "Panduan · 5 menit baca",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 14,
               "fontWeight": "normal"
             },
@@ -3375,7 +3362,7 @@
                   "textGrowth": "fixed-width",
                   "width": 172,
                   "content": "Baca panduan",
-                  "fontFamily": "Archivo",
+                  "fontFamily": "Plus Jakarta Sans",
                   "fontSize": 16,
                   "fontWeight": "700"
                 }
@@ -3404,7 +3391,7 @@
               "textGrowth": "fixed-width",
               "width": 600,
               "content": "SIAP NAIK?",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 13,
               "fontWeight": "700"
             },
@@ -3418,9 +3405,8 @@
               "textGrowth": "fixed-width",
               "width": 1100,
               "content": "Pesan hari ini, naik akhir pekan.",
-              "fontFamily": "Archivo",
-              "fontSize": 56,
-              "fontWeight": "300"
+              "fontFamily": "Bricolage Grotesque",
+              "fontSize": 56
             },
             {
               "type": "text",
@@ -3432,9 +3418,8 @@
               "textGrowth": "fixed-width",
               "width": 300,
               "content": "11",
-              "fontFamily": "Archivo",
-              "fontSize": 56,
-              "fontWeight": "300"
+              "fontFamily": "Bricolage Grotesque",
+              "fontSize": 56
             },
             {
               "type": "text",
@@ -3446,7 +3431,7 @@
               "textGrowth": "fixed-width",
               "width": 300,
               "content": "Alat aktif",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 14,
               "fontWeight": "normal"
             },
@@ -3460,9 +3445,8 @@
               "textGrowth": "fixed-width",
               "width": 300,
               "content": "5",
-              "fontFamily": "Archivo",
-              "fontSize": 56,
-              "fontWeight": "300"
+              "fontFamily": "Bricolage Grotesque",
+              "fontSize": 56
             },
             {
               "type": "text",
@@ -3474,7 +3458,7 @@
               "textGrowth": "fixed-width",
               "width": 300,
               "content": "Kategori",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 14,
               "fontWeight": "normal"
             },
@@ -3488,9 +3472,8 @@
               "textGrowth": "fixed-width",
               "width": 300,
               "content": "15",
-              "fontFamily": "Archivo",
-              "fontSize": 56,
-              "fontWeight": "300"
+              "fontFamily": "Bricolage Grotesque",
+              "fontSize": 56
             },
             {
               "type": "text",
@@ -3502,7 +3485,7 @@
               "textGrowth": "fixed-width",
               "width": 300,
               "content": "Stok terbanyak",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 14,
               "fontWeight": "normal"
             },
@@ -3544,9 +3527,9 @@
           "textGrowth": "fixed-width",
           "width": 300,
           "content": "OUTDOORRENT",
-          "fontFamily": "Archivo",
+          "fontFamily": "Bricolage Grotesque",
           "fontSize": 24,
-          "fontWeight": "900"
+          "fontWeight": "800"
         },
         {
           "type": "text",
@@ -3558,7 +3541,7 @@
           "textGrowth": "fixed-width",
           "width": 300,
           "content": "Sewa alat outdoor per hari.",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 15,
           "fontWeight": "normal"
         },
@@ -3572,7 +3555,7 @@
           "textGrowth": "fixed-width",
           "width": 200,
           "content": "KATEGORI",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 13,
           "fontWeight": "700"
         },
@@ -3586,7 +3569,7 @@
           "textGrowth": "fixed-width",
           "width": 200,
           "content": "Tenda",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 15,
           "fontWeight": "normal"
         },
@@ -3600,7 +3583,7 @@
           "textGrowth": "fixed-width",
           "width": 200,
           "content": "Carrier",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 15,
           "fontWeight": "normal"
         },
@@ -3614,7 +3597,7 @@
           "textGrowth": "fixed-width",
           "width": 200,
           "content": "Sleeping Bag",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 15,
           "fontWeight": "normal"
         },
@@ -3628,7 +3611,7 @@
           "textGrowth": "fixed-width",
           "width": 200,
           "content": "Peralatan Masak",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 15,
           "fontWeight": "normal"
         },
@@ -3642,7 +3625,7 @@
           "textGrowth": "fixed-width",
           "width": 200,
           "content": "BANTUAN",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 13,
           "fontWeight": "700"
         },
@@ -3656,7 +3639,7 @@
           "textGrowth": "fixed-width",
           "width": 200,
           "content": "Cara Sewa",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 15,
           "fontWeight": "normal"
         },
@@ -3670,7 +3653,7 @@
           "textGrowth": "fixed-width",
           "width": 200,
           "content": "Deposit",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 15,
           "fontWeight": "normal"
         },
@@ -3684,7 +3667,7 @@
           "textGrowth": "fixed-width",
           "width": 200,
           "content": "Pengiriman",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 15,
           "fontWeight": "normal"
         },
@@ -3698,7 +3681,7 @@
           "textGrowth": "fixed-width",
           "width": 200,
           "content": "Hubungi Admin",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 15,
           "fontWeight": "normal"
         },
@@ -3712,7 +3695,7 @@
           "textGrowth": "fixed-width",
           "width": 200,
           "content": "OUTDOORRENT",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 13,
           "fontWeight": "700"
         },
@@ -3726,7 +3709,7 @@
           "textGrowth": "fixed-width",
           "width": 200,
           "content": "Tentang",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 15,
           "fontWeight": "normal"
         },
@@ -3740,7 +3723,7 @@
           "textGrowth": "fixed-width",
           "width": 200,
           "content": "Katalog",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 15,
           "fontWeight": "normal"
         },
@@ -3754,7 +3737,7 @@
           "textGrowth": "fixed-width",
           "width": 200,
           "content": "Pesanan Saya",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 15,
           "fontWeight": "normal"
         },
@@ -3768,7 +3751,7 @@
           "textGrowth": "fixed-width",
           "width": 200,
           "content": "Masuk",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 15,
           "fontWeight": "normal"
         },
@@ -3793,7 +3776,7 @@
           "textGrowth": "fixed-width",
           "width": 1280,
           "content": "© 2026 OutdoorRent · Sewa alat outdoor per hari · Foto: koleksi web/public/images.",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 14,
           "fontWeight": "normal"
         }
@@ -3821,9 +3804,9 @@
           "textGrowth": "fixed-width",
           "width": 220,
           "content": "OUTDOORRENT",
-          "fontFamily": "Archivo",
+          "fontFamily": "Bricolage Grotesque",
           "fontSize": 24,
-          "fontWeight": "900"
+          "fontWeight": "800"
         },
         {
           "type": "frame",
@@ -3860,8 +3843,9 @@
               "textGrowth": "fixed-width",
               "width": 500,
               "content": "Cari tenda, carrier, sleeping bag…",
-              "fontFamily": "Archivo",
-              "fontSize": 15
+              "fontFamily": "Plus Jakarta Sans",
+              "fontSize": 15,
+              "fontWeight": "normal"
             }
           ]
         },
@@ -3887,7 +3871,7 @@
           "textGrowth": "fixed-width",
           "width": 90,
           "content": "Keranjang",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 15,
           "fontWeight": "700"
         },
@@ -3913,7 +3897,7 @@
           "textGrowth": "fixed-width",
           "width": 60,
           "content": "Masuk",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 15,
           "fontWeight": "700"
         },
@@ -3938,7 +3922,7 @@
               "textGrowth": "fixed-width",
               "width": 112,
               "content": "Daftar",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 16,
               "fontWeight": "700"
             }
@@ -3965,7 +3949,7 @@
           "textGrowth": "fixed-width",
           "width": 140,
           "content": "Semua Alat",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 15,
           "fontWeight": "700"
         },
@@ -3979,7 +3963,7 @@
           "textGrowth": "fixed-width",
           "width": 140,
           "content": "Tenda",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 15,
           "fontWeight": "700"
         },
@@ -3993,7 +3977,7 @@
           "textGrowth": "fixed-width",
           "width": 140,
           "content": "Carrier",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 15,
           "fontWeight": "700"
         },
@@ -4007,7 +3991,7 @@
           "textGrowth": "fixed-width",
           "width": 140,
           "content": "Sleeping Bag",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 15,
           "fontWeight": "700"
         },
@@ -4021,7 +4005,7 @@
           "textGrowth": "fixed-width",
           "width": 140,
           "content": "Peralatan Masak",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 15,
           "fontWeight": "700"
         },
@@ -4035,7 +4019,7 @@
           "textGrowth": "fixed-width",
           "width": 140,
           "content": "Paket Pendakian",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 15,
           "fontWeight": "700"
         },
@@ -4049,7 +4033,7 @@
           "textGrowth": "fixed-width",
           "width": 120,
           "content": "Cara Sewa",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 15,
           "fontWeight": "700"
         },
@@ -4074,7 +4058,7 @@
           "textGrowth": "fixed-width",
           "width": 600,
           "content": "KATALOG",
-          "fontFamily": "Archivo",
+          "fontFamily": "Plus Jakarta Sans",
           "fontSize": 13,
           "fontWeight": "700"
         },
@@ -4088,9 +4072,8 @@
           "textGrowth": "fixed-width",
           "width": 1100,
           "content": "Katalog alat.",
-          "fontFamily": "Archivo",
-          "fontSize": 56,
-          "fontWeight": "300"
+          "fontFamily": "Bricolage Grotesque",
+          "fontSize": 56
         },
         {
           "type": "frame",
@@ -4127,8 +4110,9 @@
               "textGrowth": "fixed-width",
               "width": 220,
               "content": "Cari alat…",
-              "fontFamily": "Archivo",
-              "fontSize": 15
+              "fontFamily": "Plus Jakarta Sans",
+              "fontSize": 15,
+              "fontWeight": "normal"
             },
             {
               "type": "frame",
@@ -4151,7 +4135,7 @@
               "textGrowth": "fixed-width",
               "width": 180,
               "content": "Kategori: Semua",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 15,
               "fontWeight": "700"
             },
@@ -4188,7 +4172,7 @@
               "textGrowth": "fixed-width",
               "width": 200,
               "content": "Urutkan: Paling laris",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 15,
               "fontWeight": "700"
             },
@@ -4214,8 +4198,9 @@
               "textGrowth": "fixed-width",
               "width": 240,
               "content": "11 alat · 5 kategori",
-              "fontFamily": "Archivo",
-              "fontSize": 15
+              "fontFamily": "Plus Jakarta Sans",
+              "fontSize": 15,
+              "fontWeight": "normal"
             }
           ]
         },
@@ -4258,7 +4243,7 @@
               "textGrowth": "fixed-width",
               "width": 365,
               "content": "TENDA",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 13,
               "fontWeight": "700"
             },
@@ -4272,7 +4257,7 @@
               "textGrowth": "fixed-width",
               "width": 365,
               "content": "Tenda Kapasitas 4 Orang",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 22,
               "fontWeight": "700"
             },
@@ -4286,9 +4271,9 @@
               "textGrowth": "fixed-width",
               "width": 365,
               "content": "Rp75.000 / hari",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 22,
-              "fontWeight": "900"
+              "fontWeight": "800"
             },
             {
               "type": "frame",
@@ -4311,8 +4296,9 @@
               "textGrowth": "fixed-width",
               "width": 180,
               "content": "Kapasitas",
-              "fontFamily": "Archivo",
-              "fontSize": 15
+              "fontFamily": "Plus Jakarta Sans",
+              "fontSize": 15,
+              "fontWeight": "normal"
             },
             {
               "type": "text",
@@ -4324,7 +4310,7 @@
               "textGrowth": "fixed-width",
               "width": 165,
               "content": "4 orang",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 15,
               "fontWeight": "700"
             },
@@ -4349,8 +4335,9 @@
               "textGrowth": "fixed-width",
               "width": 180,
               "content": "Harga / hari",
-              "fontFamily": "Archivo",
-              "fontSize": 15
+              "fontFamily": "Plus Jakarta Sans",
+              "fontSize": 15,
+              "fontWeight": "normal"
             },
             {
               "type": "text",
@@ -4362,7 +4349,7 @@
               "textGrowth": "fixed-width",
               "width": 165,
               "content": "Rp75.000",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 15,
               "fontWeight": "700"
             },
@@ -4387,8 +4374,9 @@
               "textGrowth": "fixed-width",
               "width": 180,
               "content": "Deposit",
-              "fontFamily": "Archivo",
-              "fontSize": 15
+              "fontFamily": "Plus Jakarta Sans",
+              "fontSize": 15,
+              "fontWeight": "normal"
             },
             {
               "type": "text",
@@ -4400,7 +4388,7 @@
               "textGrowth": "fixed-width",
               "width": 165,
               "content": "Rp300.000",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 15,
               "fontWeight": "700"
             },
@@ -4425,8 +4413,9 @@
               "textGrowth": "fixed-width",
               "width": 180,
               "content": "Tersisa",
-              "fontFamily": "Archivo",
-              "fontSize": 15
+              "fontFamily": "Plus Jakarta Sans",
+              "fontSize": 15,
+              "fontWeight": "normal"
             },
             {
               "type": "text",
@@ -4438,7 +4427,7 @@
               "textGrowth": "fixed-width",
               "width": 165,
               "content": "10",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 15,
               "fontWeight": "700"
             },
@@ -4463,7 +4452,7 @@
                   "textGrowth": "fixed-width",
                   "width": 300,
                   "content": "Lihat Detail",
-                  "fontFamily": "Archivo",
+                  "fontFamily": "Plus Jakarta Sans",
                   "fontSize": 16,
                   "fontWeight": "700"
                 }
@@ -4510,7 +4499,7 @@
               "textGrowth": "fixed-width",
               "width": 365,
               "content": "CARRIER",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 13,
               "fontWeight": "700"
             },
@@ -4524,7 +4513,7 @@
               "textGrowth": "fixed-width",
               "width": 365,
               "content": "Carrier 60L Eiger",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 22,
               "fontWeight": "700"
             },
@@ -4538,9 +4527,9 @@
               "textGrowth": "fixed-width",
               "width": 365,
               "content": "Rp50.000 / hari",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 22,
-              "fontWeight": "900"
+              "fontWeight": "800"
             },
             {
               "type": "frame",
@@ -4563,8 +4552,9 @@
               "textGrowth": "fixed-width",
               "width": 180,
               "content": "Volume",
-              "fontFamily": "Archivo",
-              "fontSize": 15
+              "fontFamily": "Plus Jakarta Sans",
+              "fontSize": 15,
+              "fontWeight": "normal"
             },
             {
               "type": "text",
@@ -4576,7 +4566,7 @@
               "textGrowth": "fixed-width",
               "width": 165,
               "content": "60 L",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 15,
               "fontWeight": "700"
             },
@@ -4601,8 +4591,9 @@
               "textGrowth": "fixed-width",
               "width": 180,
               "content": "Harga / hari",
-              "fontFamily": "Archivo",
-              "fontSize": 15
+              "fontFamily": "Plus Jakarta Sans",
+              "fontSize": 15,
+              "fontWeight": "normal"
             },
             {
               "type": "text",
@@ -4614,7 +4605,7 @@
               "textGrowth": "fixed-width",
               "width": 165,
               "content": "Rp50.000",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 15,
               "fontWeight": "700"
             },
@@ -4639,8 +4630,9 @@
               "textGrowth": "fixed-width",
               "width": 180,
               "content": "Deposit",
-              "fontFamily": "Archivo",
-              "fontSize": 15
+              "fontFamily": "Plus Jakarta Sans",
+              "fontSize": 15,
+              "fontWeight": "normal"
             },
             {
               "type": "text",
@@ -4652,7 +4644,7 @@
               "textGrowth": "fixed-width",
               "width": 165,
               "content": "Rp400.000",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 15,
               "fontWeight": "700"
             },
@@ -4677,8 +4669,9 @@
               "textGrowth": "fixed-width",
               "width": 180,
               "content": "Tersisa",
-              "fontFamily": "Archivo",
-              "fontSize": 15
+              "fontFamily": "Plus Jakarta Sans",
+              "fontSize": 15,
+              "fontWeight": "normal"
             },
             {
               "type": "text",
@@ -4690,7 +4683,7 @@
               "textGrowth": "fixed-width",
               "width": 165,
               "content": "12",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 15,
               "fontWeight": "700"
             },
@@ -4715,7 +4708,7 @@
                   "textGrowth": "fixed-width",
                   "width": 300,
                   "content": "Lihat Detail",
-                  "fontFamily": "Archivo",
+                  "fontFamily": "Plus Jakarta Sans",
                   "fontSize": 16,
                   "fontWeight": "700"
                 }
@@ -4762,7 +4755,7 @@
               "textGrowth": "fixed-width",
               "width": 365,
               "content": "SLEEPING BAG",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 13,
               "fontWeight": "700"
             },
@@ -4776,7 +4769,7 @@
               "textGrowth": "fixed-width",
               "width": 365,
               "content": "Sleeping Bag Suhu -5°C",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 22,
               "fontWeight": "700"
             },
@@ -4790,9 +4783,9 @@
               "textGrowth": "fixed-width",
               "width": 365,
               "content": "Rp40.000 / hari",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 22,
-              "fontWeight": "900"
+              "fontWeight": "800"
             },
             {
               "type": "frame",
@@ -4815,8 +4808,9 @@
               "textGrowth": "fixed-width",
               "width": 180,
               "content": "Suhu",
-              "fontFamily": "Archivo",
-              "fontSize": 15
+              "fontFamily": "Plus Jakarta Sans",
+              "fontSize": 15,
+              "fontWeight": "normal"
             },
             {
               "type": "text",
@@ -4828,7 +4822,7 @@
               "textGrowth": "fixed-width",
               "width": 165,
               "content": "-5°C",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 15,
               "fontWeight": "700"
             },
@@ -4853,8 +4847,9 @@
               "textGrowth": "fixed-width",
               "width": 180,
               "content": "Harga / hari",
-              "fontFamily": "Archivo",
-              "fontSize": 15
+              "fontFamily": "Plus Jakarta Sans",
+              "fontSize": 15,
+              "fontWeight": "normal"
             },
             {
               "type": "text",
@@ -4866,7 +4861,7 @@
               "textGrowth": "fixed-width",
               "width": 165,
               "content": "Rp40.000",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 15,
               "fontWeight": "700"
             },
@@ -4891,8 +4886,9 @@
               "textGrowth": "fixed-width",
               "width": 180,
               "content": "Deposit",
-              "fontFamily": "Archivo",
-              "fontSize": 15
+              "fontFamily": "Plus Jakarta Sans",
+              "fontSize": 15,
+              "fontWeight": "normal"
             },
             {
               "type": "text",
@@ -4904,7 +4900,7 @@
               "textGrowth": "fixed-width",
               "width": 165,
               "content": "Rp200.000",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 15,
               "fontWeight": "700"
             },
@@ -4929,8 +4925,9 @@
               "textGrowth": "fixed-width",
               "width": 180,
               "content": "Tersisa",
-              "fontFamily": "Archivo",
-              "fontSize": 15
+              "fontFamily": "Plus Jakarta Sans",
+              "fontSize": 15,
+              "fontWeight": "normal"
             },
             {
               "type": "text",
@@ -4942,7 +4939,7 @@
               "textGrowth": "fixed-width",
               "width": 165,
               "content": "15",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 15,
               "fontWeight": "700"
             },
@@ -4967,7 +4964,7 @@
                   "textGrowth": "fixed-width",
                   "width": 300,
                   "content": "Lihat Detail",
-                  "fontFamily": "Archivo",
+                  "fontFamily": "Plus Jakarta Sans",
                   "fontSize": 16,
                   "fontWeight": "700"
                 }
@@ -5014,7 +5011,7 @@
               "textGrowth": "fixed-width",
               "width": 365,
               "content": "TENDA",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 13,
               "fontWeight": "700"
             },
@@ -5028,7 +5025,7 @@
               "textGrowth": "fixed-width",
               "width": 365,
               "content": "Tenda 6 Orang Family",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 22,
               "fontWeight": "700"
             },
@@ -5042,9 +5039,9 @@
               "textGrowth": "fixed-width",
               "width": 365,
               "content": "Rp100.000 / hari",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 22,
-              "fontWeight": "900"
+              "fontWeight": "800"
             },
             {
               "type": "frame",
@@ -5067,8 +5064,9 @@
               "textGrowth": "fixed-width",
               "width": 180,
               "content": "Kapasitas",
-              "fontFamily": "Archivo",
-              "fontSize": 15
+              "fontFamily": "Plus Jakarta Sans",
+              "fontSize": 15,
+              "fontWeight": "normal"
             },
             {
               "type": "text",
@@ -5080,7 +5078,7 @@
               "textGrowth": "fixed-width",
               "width": 165,
               "content": "6 orang",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 15,
               "fontWeight": "700"
             },
@@ -5105,8 +5103,9 @@
               "textGrowth": "fixed-width",
               "width": 180,
               "content": "Harga / hari",
-              "fontFamily": "Archivo",
-              "fontSize": 15
+              "fontFamily": "Plus Jakarta Sans",
+              "fontSize": 15,
+              "fontWeight": "normal"
             },
             {
               "type": "text",
@@ -5118,7 +5117,7 @@
               "textGrowth": "fixed-width",
               "width": 165,
               "content": "Rp100.000",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 15,
               "fontWeight": "700"
             },
@@ -5143,8 +5142,9 @@
               "textGrowth": "fixed-width",
               "width": 180,
               "content": "Deposit",
-              "fontFamily": "Archivo",
-              "fontSize": 15
+              "fontFamily": "Plus Jakarta Sans",
+              "fontSize": 15,
+              "fontWeight": "normal"
             },
             {
               "type": "text",
@@ -5156,7 +5156,7 @@
               "textGrowth": "fixed-width",
               "width": 165,
               "content": "Rp500.000",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 15,
               "fontWeight": "700"
             },
@@ -5181,8 +5181,9 @@
               "textGrowth": "fixed-width",
               "width": 180,
               "content": "Tersisa",
-              "fontFamily": "Archivo",
-              "fontSize": 15
+              "fontFamily": "Plus Jakarta Sans",
+              "fontSize": 15,
+              "fontWeight": "normal"
             },
             {
               "type": "text",
@@ -5194,7 +5195,7 @@
               "textGrowth": "fixed-width",
               "width": 165,
               "content": "5",
-              "fontFamily": "Archivo",
+              "fontFamily": "Plus Jakarta Sans",
               "fontSize": 15,
               "fontWeight": "700"
             },
@@ -5219,7 +5220,7 @@
                   "textGrowth": "fixed-width",
                   "width": 300,
                   "content": "Lihat Detail",
-                  "fontFamily": "Archivo",
+                  "fontFamily": "Plus Jakarta Sans",
                   "fontSize": 16,
                   "fontWeight": "700"
                 }
@@ -5237,8 +5238,9 @@
           "textGrowth": "fixed-width",
           "width": 1280,
           "content": "Harga sewa per hari. Deposit kembali saat alat kembali. Toolbar filter di atas tidak sticky.",
-          "fontFamily": "Archivo",
-          "fontSize": 15
+          "fontFamily": "Plus Jakarta Sans",
+          "fontSize": 15,
+          "fontWeight": "normal"
         },
         {
           "type": "frame",
@@ -5261,9 +5263,9 @@
           "textGrowth": "fixed-width",
           "width": 300,
           "content": "OUTDOORRENT",
-          "fontFamily": "Archivo",
+          "fontFamily": "Bricolage Grotesque",
           "fontSize": 24,
-          "fontWeight": "900"
+          "fontWeight": "800"
         },
         {
           "type": "text",
@@ -5275,8 +5277,9 @@
           "textGrowth": "fixed-width",
           "width": 880,
           "content": "© 2026 OutdoorRent · Sewa alat outdoor per hari.",
-          "fontFamily": "Archivo",
-          "fontSize": 14
+          "fontFamily": "Plus Jakarta Sans",
+          "fontSize": 14,
+          "fontWeight": "normal"
         }
       ]
     }
@@ -5462,11 +5465,11 @@
     },
     "fontDisplay": {
       "type": "string",
-      "value": "Archivo"
+      "value": "Bricolage Grotesque"
     },
     "fontBody": {
       "type": "string",
-      "value": "Archivo"
+      "value": "Plus Jakarta Sans"
     }
   },
   "fileToken": "ec0186d6-4430-445a-ba56-023588a0bae0"
