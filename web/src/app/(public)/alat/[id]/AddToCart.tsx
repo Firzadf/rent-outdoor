@@ -6,6 +6,12 @@ import { useCart } from "@/lib/cart";
 import { formatRupiah, rentalDays } from "@/lib/format";
 import type { Equipment } from "@/lib/types";
 
+/**
+ * Panel harga kalender-dulu v2 (pola Hygglo): tanggal ambil dan kembali
+ * di atas, lalu jumlah, rincian sewa per hari, total besar, dan tombol
+ * pine full-width "Tambah ke Keranjang". Panel sticky di desktop
+ * (class .price-block). Logika, state, dan perhitungan tidak berubah.
+ */
 export function AddToCart({ equipment }: { equipment: Equipment }) {
   const { addItem, startDate, endDate, setDates } = useCart();
   const [qty, setQty] = useState(1);
@@ -16,42 +22,26 @@ export function AddToCart({ equipment }: { equipment: Equipment }) {
 
   return (
     <div className="price-block">
-      <div className="price-row">
-        <span>Harga per hari</span>
-        <strong>{formatRupiah(Number(equipment.price_per_day))}</strong>
-      </div>
-      <div className="price-row">
-        <span>Deposit per unit</span>
-        <span>{formatRupiah(Number(equipment.deposit))}</span>
-      </div>
-      <div className="price-row">
-        <span>Stok tersedia</span>
-        <span>{equipment.stock} unit</span>
-      </div>
-      <div>
-        <label htmlFor="tgl-ambil" style={{ fontWeight: 700, display: "block", marginBottom: 6 }}>
-          Tanggal ambil
-        </label>
-        <input
-          id="tgl-ambil"
-          type="date"
-          value={startDate}
-          onChange={(e) => setDates(e.target.value || startDate, endDate)}
-          style={{ width: "100%", font: "inherit", padding: 12, border: "1px solid var(--line)", background: "var(--ground)", color: "var(--ink)" }}
-        />
-      </div>
-      <div>
-        <label htmlFor="tgl-kembali" style={{ fontWeight: 700, display: "block", marginBottom: 6 }}>
-          Tanggal kembali
-        </label>
-        <input
-          id="tgl-kembali"
-          type="date"
-          value={endDate}
-          min={startDate}
-          onChange={(e) => setDates(startDate, e.target.value || endDate)}
-          style={{ width: "100%", font: "inherit", padding: 12, border: "1px solid var(--line)", background: "var(--ground)", color: "var(--ink)" }}
-        />
+      <div className="price-dates">
+        <div>
+          <label htmlFor="tgl-ambil">Tanggal ambil</label>
+          <input
+            id="tgl-ambil"
+            type="date"
+            value={startDate}
+            onChange={(e) => setDates(e.target.value || startDate, endDate)}
+          />
+        </div>
+        <div>
+          <label htmlFor="tgl-kembali">Tanggal kembali</label>
+          <input
+            id="tgl-kembali"
+            type="date"
+            value={endDate}
+            min={startDate}
+            onChange={(e) => setDates(startDate, e.target.value || endDate)}
+          />
+        </div>
       </div>
       <div className="qty-row">
         <span>Jumlah</span>
@@ -64,6 +54,18 @@ export function AddToCart({ equipment }: { equipment: Equipment }) {
         >
           +
         </button>
+      </div>
+      <div className="price-row">
+        <span>Harga per hari</span>
+        <strong>{formatRupiah(Number(equipment.price_per_day))}</strong>
+      </div>
+      <div className="price-row">
+        <span>Deposit per unit</span>
+        <span>{formatRupiah(Number(equipment.deposit))}</span>
+      </div>
+      <div className="price-row">
+        <span>Stok tersedia</span>
+        <span>{equipment.stock} unit</span>
       </div>
       <div className="price-row">
         <span>Sewa {days} hari × {qty} unit</span>
@@ -82,7 +84,7 @@ export function AddToCart({ equipment }: { equipment: Equipment }) {
       ) : (
         <button
           type="button"
-          className="btn btn-primary btn-block"
+          className="btn btn-block"
           onClick={() => {
             addItem(equipment.id, qty);
             setAdded(true);

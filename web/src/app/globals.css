@@ -1,42 +1,43 @@
-/* Penyimpangan yang dicatat (brief user 18 Nov 2026 menang atas design.md §2):
-   Arah 3D dari user untuk proyek ini memakai gradien, kaca (backdrop-blur),
-   dan bayangan berlapis pada benda yang melayang maupun kartu, sama seperti
-   yang sudah dicatat di depth.dart aplikasi Flutter. Yang tetap dipertahankan
-   dari design.md: semua warna lewat token :root, tanpa transition: all,
-   tanpa animasi width/height/top/left, konten terlihat tanpa script,
-   dan fallback prefers-reduced-motion di semua gerakan.
-   Revisi hero 18 Nov 2026: headline display memakai Fraunces (serif
-   editorial, disiplin Typewolf) sebagai pasangan Archivo; hero memakai
-   field datar dan foto sebagai bidang dominan, tanpa panel gradien dan
-   tanpa chip kaca. Gradien hanya tersisa di field footer dan aksen brand.
-   Revisi tombol 18 Nov 2026 (referensi: Component Gallery, shadcn/ui,
-   Realtime Colors, 21st.dev, Land-book, Refero, Maxibestof, Layers):
-   tombol DATAR satu warna isi, tanpa gradien dan tanpa bayangan;
-   radius tombol 4px yang tajam dan editorial, bukan radius lembut 9-16px
-   yang jadi default situs lemah (design.md §3); hover hanya menggelapkan
-   warna isi, tekan turun 1px; fokus jelas; nonaktif tidak bisa diklik. */
+/* OutdoorRent — Design System v2 (27 Nov 2026, kontrak di design/DESIGN_SYSTEM.md).
+   Rebuild visual total dari Foundation v2 + Home Light di pen.dev.
+   Token v2: ground #f6f4ec, ink #14261a, accent #e4571e, pine #0f2a1a,
+   ember #f06a2e, radius kartu 12px (dari 20px), container 1280px,
+   section 120px desktop, H2 Fraunces 56px desktop, kicker 13px caps.
+   Penyimpangan yang dicatat (brief user menang atas design.md §2):
+   arah 3D memakai gradien, kaca, dan bayangan berlapis pada benda yang
+   melayang maupun kartu; kicker di atas H2 adalah pola Red Bull yang
+   sudah disetujui user. Yang tetap dari design.md: semua warna lewat
+   token :root, tanpa transition: all, tanpa animasi width/height/top/
+   left, konten terlihat tanpa script, fallback prefers-reduced-motion.
+   Revisi tombol 18 Nov 2026 dipertahankan: datar satu warna isi, tanpa
+   gradien dan tanpa bayangan, radius 4px, hover hanya menggelapkan,
+   tekan turun 1px, fokus outline ink 3px offset 3px, nonaktif abu datar.
+   Kontras hero dipertahankan: headline 13,30:1, subheadline di panel
+   gelap minimal 7,28:1, jangan ubah warna teks/latar hero tanpa ukur. */
 :root {
+  color-scheme: light dark;
   --font-sans: var(--font-archivo), system-ui, -apple-system, sans-serif;
   --font-display: var(--font-fraunces), Georgia, "Times New Roman", serif;
-  --ground: #faf7f1;
-  --ground-2: #f0ebdf;
+  --ground: #f6f4ec;
+  --ground-2: #ece9dc;
   --surface: #ffffff;
-  --ink: #16301f;
+  --surface-2: #f0ede2;
+  --ink: #14261a;
   --ink-soft: #4a574c;
-  --line: #d9d2c2;
+  --line: #d8d2c0;
   --accent: #e4571e;
   --accent-ink: #ffffff;
   --accent-dark: #c7430f;
   --ok: #1e6b3a;
   --warn: #8a5a00;
   --bad: #b3261e;
-  /* Token arah 3D: hijau forest dan oranye dari template. */
   --pine: #0f2a1a;
   --pine-2: #16301f;
   --moss: #1e6b3a;
   --mist: #e8f0e6;
-  --sand: #f0ebdf;
+  --sand: #ece9dc;
   --ember: #f06a2e;
+  --cream: #f6f4ec;
   --grad-forest: linear-gradient(135deg, #0f2a1a 0%, #16301f 45%, #1e6b3a 100%);
   --grad-scrim: linear-gradient(180deg, rgba(15, 42, 26, 0) 0%, rgba(15, 42, 26, 0.72) 100%);
   --glass: rgba(255, 255, 255, 0.82);
@@ -44,10 +45,10 @@
   --shadow-1: 0 1px 2px rgba(15, 42, 26, 0.08), 0 4px 12px rgba(15, 42, 26, 0.08);
   --shadow-2: 0 2px 4px rgba(15, 42, 26, 0.08), 0 12px 28px rgba(15, 42, 26, 0.14);
   --shadow-3: 0 4px 8px rgba(15, 42, 26, 0.1), 0 24px 48px rgba(15, 42, 26, 0.2);
-  --radius: 20px;
+  --radius: 12px;
   --radius-sm: 8px;
   /* Sistem radius satu keputusan: tombol dan input tajam 4px, label
-     dan menu dalam 8px, kartu dan panel 20px, chip dan pil 999px. */
+     dan menu dalam 8px, kartu dan panel 12px, chip dan pil 999px. */
   --radius-btn: 4px;
   --radius-inner: 8px;
   --radius-chip: 999px;
@@ -56,28 +57,35 @@
   --ease-spring: cubic-bezier(0.34, 1.4, 0.4, 1);
   --dur-fast: 160ms;
   --dur-med: 280ms;
+  accent-color: var(--accent);
+  scrollbar-color: #6b6b6b var(--ground-2);
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --ground: #101812;
-    --ground-2: #18241b;
-    --surface: #16211a;
-    --ink: #edeae0;
-    --ink-soft: #b3bcb0;
-    --line: #33402f;
+    --ground: #0e1510;
+    --ground-2: #131c15;
+    --surface: #18241b;
+    --surface-2: #1e2c21;
+    --ink: #ece9df;
+    --ink-soft: #a9b3a6;
+    --line: #2c3a2e;
     --accent: #f06a2e;
     --accent-dark: #ff7d45;
-    --glass: rgba(22, 33, 26, 0.72);
+    --glass: rgba(24, 36, 27, 0.82);
     --glass-border: rgba(255, 255, 255, 0.16);
+    --mist: #1e2c21;
+    --sand: #131c15;
     --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.3), 0 4px 12px rgba(0, 0, 0, 0.3);
     --shadow-2: 0 2px 4px rgba(0, 0, 0, 0.35), 0 12px 28px rgba(0, 0, 0, 0.45);
     --shadow-3: 0 4px 8px rgba(0, 0, 0, 0.4), 0 24px 48px rgba(0, 0, 0, 0.55);
+    scrollbar-color: #8a8a8a #131c15;
   }
 }
 
 * { box-sizing: border-box; }
 
+html { scroll-padding-top: 140px; }
 html, body { overflow-x: clip; }
 
 body {
@@ -91,16 +99,41 @@ body {
   font-variant-numeric: tabular-nums;
 }
 
-h1, h2, h3, h4 { line-height: 1.05; letter-spacing: -0.02em; margin: 0; overflow-wrap: break-word; min-width: 0; }
+::selection { background: var(--accent); color: #ffffff; }
+
+h1, h2, h3, h4 { line-height: 1.05; letter-spacing: -0.02em; margin: 0; overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
 /* Display serif editorial untuk h1 dan h2, grotesque untuk sisanya. */
 h1, h2 { font-family: var(--font-display); line-height: 1; }
-p { margin: 0; }
+p { margin: 0; text-wrap: pretty; }
 a { color: inherit; }
 img { display: block; max-width: 100%; }
 
 :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
 
-.wrap { max-width: 1180px; margin: 0 auto; padding-left: 24px; padding-right: 24px; }
+.wrap { max-width: 1280px; margin: 0 auto; padding-left: 24px; padding-right: 24px; }
+
+/* Kicker v2: satu per section, di atas H2/H1. Pola Red Bull yang sudah
+   disetujui user; dicatat sebagai penyimpangan design.md §2. */
+.kicker {
+  display: block;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ink-soft);
+  margin-bottom: 16px;
+}
+.kicker-ember { color: var(--ember); }
+.lead { font-size: 22px; line-height: 1.45; color: var(--ink-soft); max-width: 56ch; }
+
+/* Kepala halaman dalam (katalog, keranjang, checkout, pesanan, profil,
+   akun, admin): kicker + H1 Fraunces + satu kalimat pendukung. */
+.page-head { padding-top: 48px; padding-bottom: 32px; }
+.page-head > .kicker { font-size: 13px; max-width: none; }
+.section > .page-head { padding-top: 0; }
+.page-head h1 { font-size: clamp(36px, 4.5vw, 56px); font-weight: 800; line-height: 1; margin-bottom: 12px; }
+.page-head > p { color: var(--ink-soft); max-width: 60ch; font-size: 18px; }
 
 /* Transisi antar halaman: cross-document view transition, hanya bila
    pengguna tidak minta gerakan dikurangi (modern-web-guidance). */
@@ -180,13 +213,15 @@ img { display: block; max-width: 100%; }
    fokus outline ink 3px supaya terlihat di atas ember; nonaktif
    abu datar, jelas tidak bisa diklik. Satu tangga ukuran:
    kecil 36px, default 48px, besar 56px. Aksen ember hanya untuk
-   aksi primer, sisanya pine datar atau ghost. */
+   aksi primer, sisanya pine datar atau ghost. Teks tombol krem
+   tetap (#f6f4ec), bukan var(--ground), supaya tetap terbaca di
+   dark mode yang ground-nya gelap. */
 .btn {
   display: inline-flex; align-items: center; justify-content: center; gap: 8px;
   min-height: var(--tap); border: 0; cursor: pointer; font: inherit; font-weight: 700;
   font-size: 16px; letter-spacing: -0.01em; text-decoration: none; text-align: center;
   padding: 12px 22px; border-radius: var(--radius-btn);
-  background: var(--pine); color: var(--ground); box-shadow: none;
+  background: var(--pine); color: #f6f4ec; box-shadow: none;
   transition: background-color var(--dur-fast) var(--ease-out), transform var(--dur-fast) var(--ease-out), border-color var(--dur-fast) var(--ease-out);
 }
 .btn:hover { background: var(--moss); }
@@ -209,20 +244,23 @@ img { display: block; max-width: 100%; }
 .demo-banner { background: var(--accent); color: var(--accent-ink); padding: 10px 0; font-weight: 600; font-size: 15px; }
 .demo-banner a { color: inherit; }
 
-/* Hero editorial: headline display dua baris di atas field datar,
-   foto sebagai bidang dominan di bawahnya, picker tanggal sebagai bar
-   datar yang menumpang di sambungan foto dan ground. Tanpa panel
-   gradien, tanpa chip kaca. Latar 3D ambient redup di belakang teks.
-   Judul hero pola Red Bull (18 Nov 2026, halaman Tenerife berhasil
-   dibaca): sans-serif sangat tebal, huruf besar semua, hampir
-   selebar layar, menyatu dengan adegan gunung, bukan menempel di
-   atas kotak. Karena itu h1 hero memakai Archivo 900 uppercase
-   (bukan Fraunces seperti h2 section), dan berdiri di atas langit
-   terang yang kontras, bukan di atas gunung gelap. */
+/* Hero editorial v2: kicker di atas H1 (baru), headline display dua
+   baris di atas field datar, foto sebagai bidang dominan 520px di
+   bawahnya, picker tanggal sebagai bar datar yang menumpang di
+   sambungan foto dan ground. Tanpa panel gradien, tanpa chip kaca.
+   Latar 3D ambient redup di belakang teks. Judul hero pola Red Bull:
+   sans-serif sangat tebal, huruf besar semua, hampir selebar layar,
+   menyatu dengan adegan gunung, bukan menempel di atas kotak. Karena
+   itu h1 hero memakai Archivo 900 uppercase (bukan Fraunces seperti
+   h2 section), dan berdiri di atas langit terang yang kontras, bukan
+   di atas gunung gelap. Zona hero-top selalu berlatar terang #f6f4ec
+   (canvas Three.js dan haze memakai nilai tetap yang sama) di light
+   maupun dark, supaya kontras headline 13,30:1 tetap terjaga. */
 .hero { position: relative; background: var(--ground); overflow: hidden; }
 .hero-top { position: relative; }
 .hero-top-inner { position: relative; z-index: 1; padding-top: 72px; padding-bottom: 40px; }
-.hero-top h1 { font-family: var(--font-sans); font-size: clamp(48px, 8vw, 104px); font-weight: 900; text-transform: uppercase; line-height: 0.95; letter-spacing: -0.015em; }
+.hero-kicker { color: var(--ink-soft); }
+.hero-top h1 { font-family: var(--font-sans); font-size: clamp(48px, 8vw, 104px); font-weight: 900; text-transform: uppercase; line-height: 0.95; letter-spacing: -0.015em; color: #14261a; }
 .hero-sub { display: inline-block; font-size: 19px; font-weight: 500; max-width: 56ch; margin-top: 20px; color: #faf7f1; background: rgba(15, 42, 26, 0.78); padding: 14px 18px; border-radius: var(--radius-btn); }
 .hero-cta { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 28px; }
 /* Tombol ghost di hero: latar krem solid, bukan transparan. Ghost
@@ -230,35 +268,27 @@ img { display: block; max-width: 100%; }
    krem solid memberi kontras yang sama seperti headline (13,3:1). */
 .hero-cta .btn-ghost { background: #faf7f1; border-color: #faf7f1; color: #16301f; }
 .hero-cta .btn-ghost:hover { background: #f0ebdf; border-color: #f0ebdf; }
-.hero-media { position: relative; height: clamp(320px, 52vh, 560px); overflow: hidden; }
+.hero-media { position: relative; height: 520px; overflow: hidden; }
 .hero-media img { object-fit: cover; }
 .hero-bar { position: relative; z-index: 2; margin-top: -64px; padding-bottom: 64px; }
 
 /* Latar gunung 3D (revisi 18 Nov 2026, Three.js low-poly): adegan
    gunung SESUNGGUHNYA di dalam zona headline, bukan SVG di seluruh
-   hero. Penyebab versi lama tidak kelihatan: punggung SVG duduk di
-   `bottom: 0` seluruh hero, tepat di belakang foto hero, jadi yang
-   tersisa hanya matahari yang mengambang sendirian. Canvas sekarang
-   mengisi `.hero-top` saja; kabut bawah (haze) memudarkan dasar
-   gunung ke warna ground supaya tombol ghost tetap terbaca. Hanya
-   WebGL canvas; gerakan diatur dari komponen, bukan CSS.
-   Perbaikan kontras 18 Nov 2026: gunung yang sudah kelihatan ternyata
-   menumpuk di belakang headline dengan warna hijau gelap yang sama
-   dengan font, jadi teks tidak terbaca. Sekarang haze adalah scrim
-   terang yang menutupi zona teks (94% krem di atas, memudar ke
-   hampir bening di 74% tempat pita gunung tampil), dan puncak gunung
-   di adegan diturunkan, jadi headline selalu berdiri di atas langit
-   terang, apa pun posisi gunung saat bergerak.
-   Perbaikan subheadline 18 Nov 2026: haze sengaja memudar tepat di
-   zona subheadline (58-75% tinggi hero-top), jadi subheadline
-   abu kehijauan berdiri di atas gunung gelap dengan kontras hanya
-   ~1,6-2,0:1 dan tidak terbaca. Subheadline sekarang putih krem di
+   hero. Canvas mengisi `.hero-top` saja; kabut bawah (haze) memudarkan
+   dasar gunung ke warna ground supaya tombol ghost tetap terbaca.
+   Perbaikan kontras 18 Nov 2026: haze adalah scrim terang yang
+   menutupi zona teks (94% krem di atas, memudar ke hampir bening di
+   74% tempat pita gunung tampil), dan puncak gunung di adegan
+   diturunkan, jadi headline selalu berdiri di atas langit terang,
+   apa pun posisi gunung saat bergerak. Subheadline putih krem di
    atas panel hijau gelap 0,78 yang ikut dengan teks, jadi kontrasnya
-   terjamin di mana pun gunung berada (terukur minimal 7,28:1). */
+   terjamin di mana pun gunung berada (terukur minimal 7,28:1).
+   Nilai haze memakai #f6f4ec tetap (ground v2), bukan var(--ground),
+   supaya sama dengan langit canvas di dark mode. */
 .hero { view-timeline: --hero; }
 .hero-depth { position: absolute; inset: 0; overflow: hidden; pointer-events: none; z-index: 0; }
 .hero-depth canvas { position: absolute; inset: 0; display: block; width: 100%; height: 100%; }
-.hero-depth-haze { position: absolute; inset: 0; z-index: 1; pointer-events: none; background: linear-gradient(180deg, rgba(250, 247, 241, 0.94) 0%, rgba(250, 247, 241, 0.78) 38%, rgba(250, 247, 241, 0.38) 58%, rgba(250, 247, 241, 0.08) 74%, rgba(250, 247, 241, 0.45) 88%, var(--ground) 100%); }
+.hero-depth-haze { position: absolute; inset: 0; z-index: 1; pointer-events: none; background: linear-gradient(180deg, rgba(246, 244, 236, 0.94) 0%, rgba(246, 244, 236, 0.78) 38%, rgba(246, 244, 236, 0.38) 58%, rgba(246, 244, 236, 0.08) 74%, rgba(246, 244, 236, 0.45) 88%, #f6f4ec 100%); }
 @media (prefers-reduced-motion: no-preference) {
   @supports ((animation-timeline: view()) and (animation-range: entry)) {
     /* Hero ikut bergerak saat scroll: headline naik dan memudar halus. */
@@ -274,7 +304,7 @@ img { display: block; max-width: 100%; }
 .intro-loader { position: fixed; inset: 0; z-index: 100; background: var(--pine); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 20px; cursor: pointer; transition: opacity 320ms var(--ease-out); }
 .intro-loader.leaving { opacity: 0; pointer-events: none; }
 .intro-mark { animation: intro-mark 700ms var(--ease-out) both; }
-.intro-word { font-family: var(--font-display); font-weight: 900; font-size: clamp(34px, 8vw, 56px); letter-spacing: -0.02em; color: var(--ground); }
+.intro-word { font-family: var(--font-display); font-weight: 900; font-size: clamp(34px, 8vw, 56px); letter-spacing: -0.02em; color: #f6f4ec; }
 .intro-word .intro-letter { display: inline-block; animation: intro-letter 500ms var(--ease-out) both; }
 .intro-word .intro-letter.ember { color: var(--ember); }
 .intro-tag { color: #c9d2c6; font-weight: 600; font-size: 15px; animation: intro-rise 500ms 500ms var(--ease-out) both; }
@@ -301,36 +331,49 @@ img { display: block; max-width: 100%; }
 .date-picker input[type="date"]:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(228, 87, 30, 0.25); outline: none; }
 .date-picker .days { font-weight: 700; align-self: center; }
 
-/* Section */
-.section { padding: 96px 0; }
+/* Section v2: 120px desktop, 64px HP. H2 Fraunces 800 56px desktop,
+   36px HP, leading 1.0. Satu kicker di atas H2. */
+.section { padding: 120px 0; }
 .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 24px; margin-bottom: 40px; flex-wrap: wrap; }
-.section-head h2 { font-size: clamp(30px, 3.4vw, 44px); font-weight: 800; }
+.section-head h2 { font-size: clamp(36px, 4.4vw, 56px); font-weight: 800; line-height: 1; }
 .section-head p { color: var(--ink-soft); max-width: 52ch; }
+.section-head .kicker { margin-bottom: 16px; }
 .section-alt { background: var(--ground-2); }
 
-/* Kategori: semua kartu ukuran sama persis, rasio foto seragam,
-   label dua baris tetap (nama satu baris ellipsis + jumlah alat).
-   Label permukaan datar, bukan kaca. */
+/* Field gelap v2: tepat satu section gelap per halaman (pine #0f2a1a,
+   teks krem, aksen ember), dipakai untuk "Cara sewa" di home. */
+.dark-field { background: var(--pine); color: #f6f4ec; }
+.dark-field .kicker { color: var(--ember); }
+.dark-field h2 { color: #f6f4ec; }
+.dark-field .section-head p { color: #c9d2c6; }
+.dark-field .step { background: transparent; border-color: #2c4636; box-shadow: none; }
+.dark-field .step h3 { color: #f6f4ec; }
+.dark-field .step p { color: #c9d2c6; }
+.dark-field .step:hover { border-color: #f6f4ec; }
+
+/* Kategori v2: foto 4/5, label DATAR DI BAWAH foto (bukan menumpuk di
+   atas foto): nama 16px/800 satu baris ellipsis + jumlah alat 14px di
+   baris kedua. Grid 5 kolom desktop, 3 di 900px, 2 di 560px. */
 .cat-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px; }
 .cat-cell {
-  position: relative; display: block; aspect-ratio: 4 / 5; text-decoration: none;
-  border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow-1);
-  transition: box-shadow var(--dur-med) var(--ease-out);
+  display: block; text-decoration: none; background: var(--surface);
+  border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden;
+  box-shadow: var(--shadow-1);
+  transition: border-color var(--dur-fast) var(--ease-out);
 }
-.cat-cell:hover { box-shadow: var(--shadow-1); }
-.cat-cell:hover .cat-label { border-color: var(--ink); }
-.cat-cell img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 600ms var(--ease-out); }
-.cat-cell:hover img { transform: scale(1.07); }
-.cat-label {
-  position: absolute; left: 12px; right: 12px; bottom: 12px; padding: 10px 14px;
-  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-sm);
-}
+.cat-cell:hover { border-color: var(--ink); }
+.cat-media { position: relative; aspect-ratio: 4 / 5; overflow: hidden; background: var(--ground-2); }
+.cat-media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 600ms var(--ease-out); }
+.cat-cell:hover .cat-media img { transform: scale(1.07); }
+.cat-label { padding: 14px 16px 16px; }
 .cat-name { display: block; font-weight: 800; font-size: 16px; color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.cat-count { display: block; font-size: 14px; font-weight: 600; color: var(--ink-soft); }
+.cat-count { display: block; font-size: 14px; font-weight: 600; color: var(--ink-soft); margin-top: 2px; }
 
-/* Kartu alat: ukuran seragam di satu baris, judul dua baris tetap,
-   meta satu baris ellipsis, harga dan deposit sejajar, tombol menempel
-   di bawah kartu (margin-top auto). */
+/* Kartu alat v2 (anatomi baru): foto 3/2, tanpa chip kategori di atas
+   foto. Isi: kicker kategori teks polos 13px caps, judul 20px/800 dua
+   baris, harga 22px/900, meta 14px "Deposit Rp300.000 · Tersisa 10",
+   tombol pine full-width menempel di bawah (margin-top auto).
+   Hover: garis tepi menggelap, foto zoom 1.06. Radius 12px. */
 .eq-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
 .card {
   background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
@@ -339,26 +382,20 @@ img { display: block; max-width: 100%; }
 }
 /* Hover kartu: garis tepi menggelap, bukan naik dan bayangan generik. */
 .card:hover { border-color: var(--ink); }
-.card-media { position: relative; display: block; aspect-ratio: 4 / 3; overflow: hidden; background: var(--ground-2); }
+.card-media { position: relative; display: block; aspect-ratio: 3 / 2; overflow: hidden; background: var(--ground-2); }
 .card-img { object-fit: cover; transition: transform 600ms var(--ease-out); }
 .card:hover .card-img { transform: scale(1.06); }
-.card-cat {
-  position: absolute; left: 12px; top: 12px; padding: 6px 12px; font-weight: 700; font-size: 13px;
-  background: var(--surface); border: 1px solid var(--line); border-radius: 999px; color: var(--ink);
-}
-.card-stock {
-  position: absolute; right: 12px; top: 12px; padding: 6px 12px; font-weight: 700; font-size: 13px;
-  background: var(--pine); color: #ffffff; border-radius: 999px; box-shadow: var(--shadow-1);
-}
-.card-stock.out { background: var(--bad); }
 .card-body { padding: 20px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
-.card-title { font-size: 21px; font-weight: 800; min-height: calc(2 * 21px * 1.05); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.card-kicker {
+  font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em;
+  color: var(--ink-soft);
+}
+.card-title { font-size: 20px; font-weight: 800; min-height: calc(2 * 20px * 1.05); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 .card-title a { text-decoration: none; transition: color var(--dur-fast) var(--ease-out); }
 .card-title a:hover { color: var(--accent); }
-.card-meta { color: var(--ink-soft); font-size: 15px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.card-price { font-size: 24px; font-weight: 900; font-variant-numeric: tabular-nums; }
+.card-price { font-size: 22px; font-weight: 900; font-variant-numeric: tabular-nums; }
 .card-per { font-size: 15px; font-weight: 500; color: var(--ink-soft); }
-.card-deposit { color: var(--ink-soft); font-size: 15px; }
+.card-meta { color: var(--ink-soft); font-size: 14px; font-weight: 600; }
 .card-body .btn { margin-top: auto; }
 
 /* Tilt 3D: wrapper memberi perspektif, pointer menggerakkan rotate.
@@ -366,7 +403,7 @@ img { display: block; max-width: 100%; }
 .tilt { transform: perspective(1000px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); transition: transform 200ms var(--ease-out); transform-style: preserve-3d; will-change: transform; }
 .tilt > * { height: 100%; }
 
-/* Cara sewa: kartu depth dengan batang gradien di atas. */
+/* Cara sewa: kartu dengan batang ember di atas. */
 .steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
 .step {
   padding: 32px; border: 1px solid var(--line); border-radius: var(--radius);
@@ -384,14 +421,14 @@ img { display: block; max-width: 100%; }
 .crumb a:hover { color: var(--accent); }
 .crumb span[aria-current] { color: var(--ink); font-weight: 700; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 40ch; }
 
-/* Detail alat: galeri kiri sekitar 55 persen, info kanan. Foto dibatasi
-   rasio 4/3 dan align-self start, supaya tidak pernah meregang setinggi
-   kolom info dan memenuhi viewport. Keterangan sewa pindah ke kolom kiri
-   di bawah foto, supaya kedua kolom seimbang dan tidak ada ruang kosong
-   besar di bawah foto. */
-.detail { display: grid; grid-template-columns: 7fr 6fr; gap: 40px; padding: 32px 0 96px; align-items: start; }
+/* Detail alat v2: galeri kiri 7fr, info kanan 6fr. Foto 3/2 (dari 4/3).
+   Keterangan sewa di kolom kiri bawah foto. Panel harga kalender-dulu
+   (pola Hygglo): tanggal ambil dan kembali di atas, jumlah, rincian
+   sewa per hari, total besar, tombol pine full-width. Panel sticky
+   desktop di bawah header. */
+.detail { display: grid; grid-template-columns: 7fr 6fr; gap: 40px; padding: 32px 0 120px; align-items: start; }
 .detail-col { display: flex; flex-direction: column; gap: 24px; min-width: 0; }
-.detail-media { position: relative; aspect-ratio: 4 / 3; background: var(--ground-2); border-radius: var(--radius); overflow: hidden; }
+.detail-media { position: relative; aspect-ratio: 3 / 2; background: var(--ground-2); border-radius: var(--radius); overflow: hidden; }
 .detail-media img { object-fit: cover; transition: transform 600ms var(--ease-out); }
 .detail-media:hover img { transform: scale(1.04); }
 .detail-notes { border: 1px solid var(--line); background: var(--surface); border-radius: var(--radius); padding: 24px; }
@@ -401,6 +438,7 @@ img { display: block; max-width: 100%; }
 .detail-notes li p { color: var(--ink-soft); font-size: 15px; }
 .detail-info h1 { font-size: clamp(32px, 3.6vw, 48px); font-weight: 900; margin-bottom: 12px; }
 .detail-info .desc { color: var(--ink-soft); font-size: 18px; margin-bottom: 24px; }
+.detail-rating { margin-bottom: 16px; color: var(--ink-soft); }
 
 /* Ulasan penyewa: kartu biasa seperti marketplace, bukan tabel. */
 .review-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
@@ -412,8 +450,22 @@ img { display: block; max-width: 100%; }
   border: 1px solid var(--line); background: var(--surface); padding: 20px;
   display: flex; flex-direction: column; gap: 12px; border-radius: var(--radius); box-shadow: var(--shadow-2);
 }
+@media (min-width: 901px) {
+  .price-block { position: sticky; top: 140px; }
+}
+.price-block .price-dates { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.price-block .price-dates label { display: block; font-weight: 700; font-size: 15px; margin-bottom: 6px; }
+.price-block .price-dates input[type="date"] {
+  width: 100%; font: inherit; padding: 12px; border: 1px solid var(--line);
+  border-radius: var(--radius-btn); background: var(--surface); color: var(--ink);
+  transition: border-color var(--dur-fast) var(--ease-out), box-shadow var(--dur-fast) var(--ease-out);
+}
+.price-block .price-dates input[type="date"]:hover { border-color: var(--ink-soft); }
+.price-block .price-dates input[type="date"]:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(228, 87, 30, 0.22); outline: none; }
 .price-row { display: flex; justify-content: space-between; gap: 16px; font-size: 18px; }
 .price-row strong { font-size: 28px; font-variant-numeric: tabular-nums; }
+.price-row.total { border-top: 1px solid var(--line); padding-top: 12px; }
+.price-row.total strong { font-size: 32px; }
 .qty-row { display: flex; align-items: center; gap: 12px; }
 .qty-row button {
   width: 44px; height: 44px; font-size: 22px; font-weight: 800; background: var(--ground-2);
@@ -440,12 +492,28 @@ img { display: block; max-width: 100%; }
 @media (prefers-color-scheme: dark) { .form-error { background: #3a1713; } }
 .form-ok { background: #e2f2e7; color: var(--ok); border: 1px solid var(--ok); padding: 12px 16px; font-weight: 600; border-radius: var(--radius-sm); }
 @media (prefers-color-scheme: dark) { .form-ok { background: #122b1a; } }
-.narrow { max-width: 560px; margin: 0 auto; padding: 64px 24px 96px; }
-.narrow h1 { font-size: 36px; font-weight: 900; margin-bottom: 12px; }
+/* Masuk / Daftar v2: form sempit 520px di tengah. */
+.narrow { max-width: 568px; margin: 0 auto; padding: 64px 24px 96px; }
+.narrow > .kicker { font-size: 13px; margin-bottom: 16px; }
+.narrow h1 { font-size: clamp(36px, 4.5vw, 56px); font-weight: 800; margin-bottom: 12px; }
 .narrow > p { color: var(--ink-soft); margin-bottom: 28px; }
+.narrow .form { max-width: 520px; }
+.auth-switch { margin-top: 20px; }
+.auth-switch a { font-weight: 700; }
 
-/* Filter katalog */
-.filters { display: flex; gap: 12px; flex-wrap: wrap; align-items: flex-end; margin-bottom: 32px; }
+/* Filter katalog v2: toolbar menempel (sticky, di bawah header) di
+   desktop: search + select kategori + select urut harga dalam satu bar.
+   Scroll-state queries baru didukung Chrome 144 saja, jadi sticky di
+   sini tetap position: sticky biasa dengan top tetap; header yang
+   sembunyi saat scroll ke bawah membuat toolbar naik mengikuti. */
+.filters {
+  display: flex; gap: 12px; flex-wrap: wrap; align-items: flex-end; margin-bottom: 32px;
+  background: var(--ground); border-bottom: 1px solid var(--line);
+  padding: 12px 0 16px;
+}
+@media (min-width: 901px) {
+  .filters { position: sticky; top: 124px; z-index: 10; }
+}
 .filters label { font-weight: 700; font-size: 15px; display: block; margin-bottom: 6px; }
 .filters input, .filters select {
   font: inherit; padding: 10px 12px; border: 1px solid var(--line); border-radius: var(--radius-btn);
@@ -455,6 +523,8 @@ img { display: block; max-width: 100%; }
 .filters input:hover, .filters select:hover { border-color: var(--ink-soft); }
 .filters input:focus, .filters select:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(228, 87, 30, 0.22); outline: none; }
 .filters .search { flex: 1; min-width: 220px; }
+.catalog-note { margin-bottom: 24px; color: var(--ink-soft); }
+.catalog-count { color: var(--ink-soft); margin-bottom: 24px; }
 
 /* Tabel dan daftar */
 .table-wrap { overflow-x: auto; border: 1px solid var(--line); background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow-1); }
@@ -477,7 +547,7 @@ tbody tr:hover { background: var(--ground-2); }
 }
 
 /* Keranjang dan checkout */
-.cart-layout { display: grid; grid-template-columns: 1.6fr 1fr; gap: 40px; padding: 48px 0 96px; }
+.cart-layout { display: grid; grid-template-columns: 1.6fr 1fr; gap: 40px; padding: 0 0 96px; }
 .cart-item {
   display: grid; grid-template-columns: 120px 1fr auto; gap: 20px; border: 1px solid var(--line);
   background: var(--surface); padding: 16px; margin-bottom: 16px; align-items: center;
@@ -485,18 +555,35 @@ tbody tr:hover { background: var(--ground-2); }
   transition: border-color var(--dur-fast) var(--ease-out);
 }
 .cart-item:hover { border-color: var(--ink); }
+.cart-item h3 { font-size: 20px; font-weight: 800; }
+.cart-item .cart-line { color: var(--ink-soft); }
 .cart-thumb { position: relative; width: 120px; height: 90px; background: var(--ground-2); border-radius: var(--radius-sm); overflow: hidden; }
 .cart-thumb img { object-fit: cover; }
+.cart-subtotal { text-align: right; }
+.cart-subtotal strong { font-size: 18px; font-variant-numeric: tabular-nums; }
+.cart-subtotal p { color: var(--ink-soft); font-size: 14px; }
+.cart-dates { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 .summary {
   border: 1px solid var(--line); background: var(--surface); padding: 24px; height: max-content;
-  position: sticky; top: 88px; border-radius: var(--radius); box-shadow: var(--shadow-2);
+  position: sticky; top: 140px; border-radius: var(--radius); box-shadow: var(--shadow-2);
 }
 .summary h2 { font-size: 24px; margin-bottom: 16px; }
 .summary .price-row { font-size: 16px; }
+.summary .price-row strong { font-size: 20px; }
 .summary .price-row.total { font-size: 20px; font-weight: 900; border-top: 1px solid var(--line); padding-top: 12px; }
+.summary .price-row.total strong { font-size: 24px; }
+.summary-note { color: var(--ink-soft); font-size: 15px; margin: 12px 0 20px; }
 .empty { text-align: center; padding: 96px 24px; }
 .empty h1 { font-size: 36px; margin-bottom: 12px; }
 .empty p { color: var(--ink-soft); margin-bottom: 24px; }
+
+/* Pesanan: kartu pesanan (bukan tabel padat). */
+.order-card { margin-bottom: 24px; }
+.order-head-row { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+.order-head-row h2 { font-size: 22px; }
+.order-meta { color: var(--ink-soft); }
+.order-total { font-size: 17px; }
+.order-actions { display: flex; gap: 12px; flex-wrap: wrap; }
 
 /* Admin */
 /* Tab admin: segmented control satu sistem dengan tombol (radius 4px,
@@ -509,7 +596,7 @@ tbody tr:hover { background: var(--ground-2); }
 }
 .admin-tabs button:hover { background: var(--ground-2); color: var(--ink); }
 .admin-tabs button:active { transform: translateY(1px); }
-.admin-tabs button.active { background: var(--pine); color: var(--ground); border-color: var(--pine); }
+.admin-tabs button.active { background: var(--pine); color: #f6f4ec; border-color: var(--pine); }
 .stat-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-bottom: 32px; }
 .stat {
   padding: 24px; border: 1px solid var(--line); border-radius: var(--radius);
@@ -522,12 +609,12 @@ tbody tr:hover { background: var(--ground-2); }
 .stat span { color: var(--ink-soft); }
 
 /* Footer: gradien hutan, wordmark besar. */
-.site-footer { background: var(--grad-forest); color: var(--ground); margin-top: 0; }
+.site-footer { background: var(--grad-forest); color: #f6f4ec; margin-top: 0; }
 .footer-inner { display: grid; grid-template-columns: 1.4fr 1fr; gap: 48px; padding: 64px 24px 32px; }
-.footer-wordmark { font-size: 40px; font-weight: 900; letter-spacing: -0.03em; margin-bottom: 12px; }
+.footer-wordmark { font-size: clamp(40px, 6vw, 64px); font-weight: 900; letter-spacing: -0.03em; margin-bottom: 12px; }
 .footer-note { color: #c9d2c6; max-width: 52ch; }
 .site-footer nav { display: flex; flex-direction: column; gap: 10px; }
-.site-footer nav a { color: var(--ground); text-decoration: none; font-weight: 600; transition: color var(--dur-fast) var(--ease-out); }
+.site-footer nav a { color: #f6f4ec; text-decoration: none; font-weight: 600; transition: color var(--dur-fast) var(--ease-out); }
 .site-footer nav a:hover { color: var(--ember); }
 .footer-credit { border-top: 1px solid #2c4636; padding: 24px; font-size: 14px; color: #c9d2c6; display: flex; flex-direction: column; gap: 8px; }
 
@@ -570,7 +657,7 @@ tbody tr:hover { background: var(--ground-2); }
   .eq-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   /* Detail di layar kecil: foto, info, lalu keterangan. Kolom kiri
      dilebur (display contents) supaya urutan bisa diatur ulang. */
-  .detail { display: flex; flex-direction: column; }
+  .detail { display: flex; flex-direction: column; padding-bottom: 64px; }
   .detail-col { display: contents; }
   .detail-media { order: 1; }
   .detail-info { order: 2; }
@@ -582,16 +669,20 @@ tbody tr:hover { background: var(--ground-2); }
   .footer-inner { grid-template-columns: 1fr; }
   .summary { position: static; }
   .date-picker { grid-template-columns: 1fr; }
+  .section { padding: 64px 0; }
 }
 @media (max-width: 560px) {
   .eq-grid { grid-template-columns: 1fr; }
   .cat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .section { padding: 64px 0; }
   .cart-item { grid-template-columns: 1fr; }
   .cart-thumb { width: 100%; height: 160px; }
+  .cart-subtotal { text-align: left; }
+  .cart-dates { grid-template-columns: 1fr; }
+  .price-block .price-dates { grid-template-columns: 1fr; }
   .hero-top-inner { padding-top: 56px; }
   .hero-media { height: 260px; }
   .hero-bar { margin-top: -40px; }
+  .page-head { padding-top: 32px; }
   /* Header mobile: satu baris atas yang disengaja, pola marketplace
      mobile. Logo di kiri, di kanan ikon keranjang dengan badge jumlah
      plus tombol Masuk dan Daftar, semua dalam satu baris tanpa bungkus,
@@ -659,11 +750,11 @@ tbody tr:hover { background: var(--ground-2); }
 /* Shell admin: sidebar gelap + konten. */
 .app-shell { display: grid; grid-template-columns: 280px minmax(0, 1fr); min-height: 100vh; }
 .app-sidebar {
-  background: var(--pine); color: var(--ground);
+  background: var(--pine); color: #f6f4ec;
   padding: 28px 20px; display: flex; flex-direction: column; gap: 8px;
   position: sticky; top: 0; height: 100vh; overflow-y: auto;
 }
-.app-wordmark { display: inline-flex; align-items: center; gap: 10px; font-weight: 900; font-size: 26px; letter-spacing: -0.03em; text-decoration: none; color: var(--ground); }
+.app-wordmark { display: inline-flex; align-items: center; gap: 10px; font-weight: 900; font-size: 26px; letter-spacing: -0.03em; text-decoration: none; color: #f6f4ec; }
 .app-wordmark span { color: var(--ember); }
 .app-sidebar-note { color: #c9d2c6; font-size: 14px; font-weight: 600; margin-bottom: 16px; }
 .app-nav { display: flex; flex-direction: column; gap: 4px; }
@@ -681,14 +772,16 @@ tbody tr:hover { background: var(--ground-2); }
 .app-main { min-width: 0; padding: 48px 40px 96px; }
 .app-main .wrap { padding-left: 0; padding-right: 0; }
 .app-main .cart-layout { padding: 0 0 48px; }
+.app-main .page-head { padding-top: 0; }
 
 /* Akun Saya customer: halaman biasa dalam layout publik, bukan
    dashboard ala admin. */
 .account { display: flex; flex-direction: column; gap: 32px; padding-top: 48px; padding-bottom: 96px; }
-.account h1 { font-size: clamp(30px, 3.4vw, 44px); font-weight: 900; margin-bottom: 8px; }
+.account h1 { font-size: clamp(36px, 4.5vw, 56px); font-weight: 800; margin-bottom: 8px; }
 .account > section > p { color: var(--ink-soft); max-width: 60ch; }
 .account-actions { display: flex; gap: 12px; flex-wrap: wrap; }
 .account .section-head { margin-bottom: 20px; }
+.account .section-head h2 { font-size: clamp(30px, 3.4vw, 44px); }
 .account-orders { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
 .account-orders .card-body p { color: var(--ink-soft); }
 .account-orders .card-body p strong { color: var(--ink); }
@@ -696,6 +789,12 @@ tbody tr:hover { background: var(--ground-2); }
 
 /* Halaman admin di dalam sidebar. */
 .admin-page { max-width: 1080px; }
+.admin-page h1 { font-size: clamp(36px, 4.5vw, 56px); font-weight: 800; margin-bottom: 8px; }
+.admin-lead { color: var(--ink-soft); margin-bottom: 24px; }
+.admin-note { padding: 14px; color: var(--ink-soft); font-size: 14px; }
+.admin-actions { display: flex; gap: 8px; }
+.admin-input { width: 120px; font: inherit; padding: 6px; }
+.admin-input-narrow { width: 80px; font: inherit; padding: 6px; }
 
 /* Status bukti bayar. */
 .proof-state { color: var(--ink-soft); font-size: 14px; }

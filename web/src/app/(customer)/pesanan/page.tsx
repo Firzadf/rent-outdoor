@@ -102,11 +102,14 @@ function OrdersContent() {
   }
 
   return (
-    <div className="wrap" style={{ paddingTop: 48, paddingBottom: 96 }}>
-      <h1 style={{ fontSize: 36, fontWeight: 900, marginBottom: 8 }}>Pesanan Saya.</h1>
-      <p style={{ color: "var(--ink-soft)", marginBottom: 24 }}>
-        {bookings.length} pesanan. Unggah bukti bayar untuk pesanan yang masih menunggu pembayaran.
-      </p>
+    <div className="wrap" style={{ paddingBottom: 96 }}>
+      <header className="page-head">
+        <p className="kicker">Pesanan</p>
+        <h1>Pesanan Saya.</h1>
+        <p>
+          {bookings.length} pesanan. Unggah bukti bayar untuk pesanan yang masih menunggu pembayaran.
+        </p>
+      </header>
       {newCode && (
         <p className="form-ok" style={{ marginBottom: 24 }}>
           Pesanan {newCode} dibuat. Unggah bukti bayar di bawah.
@@ -124,13 +127,13 @@ function OrdersContent() {
         bookings.map((b) => {
           const payment = b.payments?.[0];
           return (
-            <article key={b.id} className="card" style={{ marginBottom: 24 }}>
+            <article key={b.id} className="card order-card">
               <div className="card-body">
-                <div style={{ display: "flex", justifyContent: "space-between", gap: 16, flexWrap: "wrap" }}>
-                  <h2 style={{ fontSize: 22 }}>{b.booking_code}</h2>
+                <div className="order-head-row">
+                  <h2>{b.booking_code}</h2>
                   <span className={`status status-${b.status}`}>{BOOKING_STATUS_LABEL[b.status]}</span>
                 </div>
-                <p style={{ color: "var(--ink-soft)" }}>
+                <p className="order-meta">
                   {formatDate(b.pickup_date)} sampai {formatDate(b.return_date)} · {b.total_days} hari
                 </p>
                 <div className="table-wrap">
@@ -153,7 +156,7 @@ function OrdersContent() {
                     </tbody>
                   </table>
                 </div>
-                <p>
+                <p className="order-total">
                   Sewa {formatRupiah(Number(b.subtotal))} + deposit {formatRupiah(Number(b.deposit_total))}
                   {Number(b.late_fee) > 0 ? ` + denda telat ${formatRupiah(Number(b.late_fee))}` : ""}
                   {Number(b.damage_fee) > 0 ? ` + biaya rusak ${formatRupiah(Number(b.damage_fee))}` : ""}
@@ -173,7 +176,7 @@ function OrdersContent() {
                     )}
                   </p>
                 )}
-                <div style={{ display: "flex", gap: 12, flexWrap: "wrap" }}>
+                <div className="order-actions">
                   {b.status === "pending_payment" && (
                     <label className="btn btn-primary btn-small" style={{ cursor: "pointer" }}>
                       {busy ? "Mengunggah." : "Unggah Bukti Bayar"}

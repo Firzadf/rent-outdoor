@@ -61,6 +61,7 @@ export default function ProfilePage() {
 
   return (
     <div className="wrap narrow">
+      <p className="kicker">Profil</p>
       <h1>Profil.</h1>
       <p>
         {user.email} · Peran:{" "}

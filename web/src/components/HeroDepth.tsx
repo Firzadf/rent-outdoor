@@ -106,11 +106,11 @@ export function HeroDepth() {
       container.appendChild(renderer.domElement);
 
       const scene = new THREE.Scene();
-      // Langit terang solid (krem #faf7f1, sama dengan --ground): zona
+      // Langit terang solid (krem #f6f4ec, sama dengan --ground v2): zona
       // teks dijamin berlatar terang, bukan langit transparan yang
       // tembus ke warna apa pun di belakang canvas.
-      scene.background = new THREE.Color(0xfaf7f1);
-      scene.fog = new THREE.Fog(0xfaf7f1, 22, 46);
+      scene.background = new THREE.Color(0xf6f4ec);
+      scene.fog = new THREE.Fog(0xf6f4ec, 22, 46);
 
       const camera = new THREE.PerspectiveCamera(42, width / height, 0.1, 120);
       camera.position.set(0, 2.6, 15);

@@ -38,6 +38,7 @@ export default function RegisterPage() {
 
   return (
     <div className="wrap narrow">
+      <p className="kicker">Daftar</p>
       <h1>Daftar akun baru.</h1>
       <p>
         Satu akun untuk checkout, pesanan, dan bukti bayar. Profil dibuat otomatis
@@ -69,7 +70,7 @@ export default function RegisterPage() {
           {busy ? "Membuat akun." : "Buat Akun"}
         </button>
       </form>
-      <p style={{ marginTop: 20 }}>
+      <p className="auth-switch">
         Sudah punya akun? <Link href="/masuk">Masuk</Link>
       </p>
     </div>

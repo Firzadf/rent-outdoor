@@ -47,6 +47,7 @@ export default async function HomePage() {
         <div className="hero-top">
           <HeroDepth />
           <div className="wrap hero-top-inner">
+            <p className="kicker hero-kicker">OutdoorRent — Sewa Alat Outdoor</p>
             <h1>
               Sewa alat outdoor,
               <br />
@@ -79,7 +80,10 @@ export default async function HomePage() {
       <section className="section reveal">
         <div className="wrap">
           <div className="section-head">
-            <h2>Semua alat, lima kategori.</h2>
+            <div>
+              <p className="kicker">Kategori</p>
+              <h2>Semua alat, lima kategori.</h2>
+            </div>
             <p>
               {active.length} alat aktif dari {equipments.length} alat di katalog.
               Pilih kategori, bandingkan harga per hari dan deposit, lalu sewa.
@@ -88,12 +92,14 @@ export default async function HomePage() {
           <div className="cat-grid">
             {categories.map((cat) => (
               <Link key={cat.id} href={`/katalog?kategori=${cat.id}`} className="cat-cell">
-                <Image
-                  src={PHOTO_BY_CATEGORY[cat.id] ?? "/images/hero.jpg"}
-                  alt={cat.name}
-                  fill
-                  sizes="(max-width: 560px) 50vw, (max-width: 900px) 33vw, 20vw"
-                />
+                <span className="cat-media">
+                  <Image
+                    src={PHOTO_BY_CATEGORY[cat.id] ?? "/images/hero.jpg"}
+                    alt={cat.name}
+                    fill
+                    sizes="(max-width: 560px) 50vw, (max-width: 900px) 33vw, 20vw"
+                  />
+                </span>
                 <span className="cat-label">
                   <span className="cat-name">{cat.name}</span>
                   <span className="cat-count">{catCount(cat.id)} alat</span>
@@ -107,7 +113,10 @@ export default async function HomePage() {
       <section className="section section-alt reveal">
         <div className="wrap">
           <div className="section-head">
-            <h2>Paling sering disewa.</h2>
+            <div>
+              <p className="kicker">Paling sering disewa</p>
+              <h2>Paling sering disewa.</h2>
+            </div>
             <p>Diurutkan dari jumlah booking terbanyak di data yang ada.</p>
           </div>
           <div className="eq-grid">
@@ -124,10 +133,13 @@ export default async function HomePage() {
         </div>
       </section>
 
-      <section className="section reveal">
+      <section className="section dark-field reveal">
         <div className="wrap">
           <div className="section-head">
-            <h2>Cara sewa.</h2>
+            <div>
+              <p className="kicker kicker-ember">Cara sewa</p>
+              <h2>Cara sewa.</h2>
+            </div>
             <p>Tiga langkah, tanpa telepon dan tanpa antre.</p>
           </div>
           <div className="steps">

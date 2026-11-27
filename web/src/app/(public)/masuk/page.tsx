@@ -31,11 +31,10 @@ export default function LoginPage() {
 
   return (
     <div className="wrap narrow">
+      <p className="kicker">Masuk</p>
       <h1>Masuk.</h1>
       <p>
-        Masuk dengan akun yang terdaftar di Supabase Auth. Akun demo untuk
-        proyek ini: admin@outdoorrent.com (admin) dan customer@test.com
-        (customer). Akun baru bisa dibuat lewat halaman Daftar.
+        Masuk dengan email dan password akunmu untuk checkout, pesanan, dan bukti bayar.
       </p>
       <form className="form" onSubmit={(e) => void submit(e)}>
         <div>
@@ -57,7 +56,7 @@ export default function LoginPage() {
           {busy ? "Masuk." : "Masuk"}
         </button>
       </form>
-      <p style={{ marginTop: 20 }}>
+      <p className="auth-switch">
         Belum punya akun? <Link href="/daftar">Daftar</Link>
       </p>
     </div>

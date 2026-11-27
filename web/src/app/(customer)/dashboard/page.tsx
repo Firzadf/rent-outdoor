@@ -69,6 +69,7 @@ export default function AccountPage() {
   return (
     <div className="wrap account">
       <section>
+        <p className="kicker">Akun Saya</p>
         <h1>Halo, {name}.</h1>
         <p>
           {active.length > 0
@@ -96,7 +97,10 @@ export default function AccountPage() {
 
       <section>
         <div className="section-head">
-          <h2>Pesanan aktif.</h2>
+          <div>
+            <p className="kicker">Pesanan aktif</p>
+            <h2>Pesanan aktif.</h2>
+          </div>
           <Link href="/pesanan">Lihat semua pesanan</Link>
         </div>
         {!loaded ? (

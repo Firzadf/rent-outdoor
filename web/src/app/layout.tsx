@@ -20,7 +20,7 @@ const archivo = Archivo({
 
 const fraunces = Fraunces({
   subsets: ["latin"],
-  weight: ["600", "900"],
+  weight: ["600", "700", "800", "900"],
   display: "swap",
   variable: "--font-fraunces",
 });
@@ -29,6 +29,7 @@ export const metadata: Metadata = {
   title: "OutdoorRent, Sewa Alat Outdoor",
   description:
     "Sewa tenda, carrier, sleeping bag, dan peralatan hiking. Harga per hari, deposit dikembalikan setelah alat kembali.",
+  other: { "color-scheme": "light dark" },
   icons: {
     icon: [
       { url: "/favicon.ico", sizes: "16x16 32x32 48x48" },

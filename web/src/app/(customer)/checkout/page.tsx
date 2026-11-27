@@ -154,12 +154,16 @@ export default function CheckoutPage() {
   }
 
   return (
-    <div className="wrap cart-layout">
-      <div>
-        <h1 style={{ fontSize: 36, fontWeight: 900, marginBottom: 8 }}>Checkout.</h1>
-        <p style={{ color: "var(--ink-soft)", marginBottom: 24 }}>
+    <div className="wrap">
+      <header className="page-head">
+        <p className="kicker">Checkout</p>
+        <h1>Checkout.</h1>
+        <p>
           {formatDate(startDate)} sampai {formatDate(endDate)}, {days} hari · {summary.lines.length} jenis alat
         </p>
+      </header>
+      <div className="cart-layout">
+      <div>
         <div className="table-wrap" style={{ marginBottom: 24 }}>
           <table>
             <thead>
@@ -223,7 +227,7 @@ export default function CheckoutPage() {
           <span>Total bayar</span>
           <span>{formatRupiah(summary.grandTotal)}</span>
         </div>
-        <p style={{ color: "var(--ink-soft)", fontSize: 15, margin: "12px 0 20px" }}>
+        <p className="summary-note">
           Setelah pesanan dibuat, unggah bukti transfer di halaman Pesanan Saya.
           Status berubah ke Menunggu Verifikasi setelah bukti diunggah.
         </p>
@@ -231,6 +235,7 @@ export default function CheckoutPage() {
           {submitting ? "Membuat pesanan." : "Buat Pesanan"}
         </button>
       </aside>
+      </div>
     </div>
   );
 }

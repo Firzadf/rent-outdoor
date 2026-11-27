@@ -102,10 +102,12 @@ export function CatalogClient({
       </div>
 
       {days !== null && (
-        <p style={{ marginBottom: 24 }}>
+        <p className="catalog-note">
           Periode sewa {start} sampai {end}, {days} hari. Harga di kartu adalah harga per hari.
         </p>
       )}
+
+      <p className="catalog-count">{filtered.length} alat ditemukan.</p>
 
       {filtered.length === 0 ? (
         <p>Tidak ada alat yang cocok dengan pencarian. Coba kata kunci atau kategori lain.</p>

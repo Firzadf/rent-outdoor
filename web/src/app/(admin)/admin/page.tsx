@@ -183,17 +183,18 @@ function AdminContent() {
 
   return (
     <div className="admin-page">
-      <h1 style={{ fontSize: 36, fontWeight: 900, marginBottom: 8 }}>
+      <p className="kicker">Admin OutdoorRent</p>
+      <h1>
         {isModerator ? "Moderator." : "Admin."}
       </h1>
-      <p style={{ color: "var(--ink-soft)", marginBottom: 24 }}>
+      <p className="admin-lead">
         {isModerator
           ? "Moderator boleh melihat dashboard, mengubah status booking, dan memverifikasi pembayaran. Moderator tidak boleh mengubah peran pengguna, harga, atau stok."
           : "Ringkasan, booking, pembayaran, katalog, dan pengguna. Semua perubahan langsung ke Supabase."}
       </p>
       {message && <p className="form-ok" style={{ marginBottom: 24 }}>{message}</p>}
       {error && <p className="form-error" style={{ marginBottom: 24 }}>{error}</p>}
-      {dataLoading && <p style={{ color: "var(--ink-soft)", marginBottom: 24 }}>Memuat data admin.</p>}
+      {dataLoading && <p className="admin-lead">Memuat data admin.</p>}
       {loadError && (
         <p className="form-error" style={{ marginBottom: 24 }}>
           Gagal memuat sebagian data: {loadError}
@@ -208,7 +209,7 @@ function AdminContent() {
             <div className="stat"><strong>{pendingPayments}</strong><span>Pembayaran menunggu</span></div>
             <div className="stat"><strong>{formatRupiah(revenue)}</strong><span>Nilai booking selesai</span></div>
           </div>
-          <p style={{ color: "var(--ink-soft)" }}>
+          <p className="admin-lead">
             {equipments.filter((e) => e.is_active).length} alat aktif dari {equipments.length} alat,{" "}
             {users.length} pengguna terdaftar.
           </p>
@@ -270,7 +271,7 @@ function AdminContent() {
                     <td><span className={`status status-${p.status}`}>{PAYMENT_STATUS_LABEL[p.status]}</span></td>
                     <td>
                       {p.status === "pending" ? (
-                        <span style={{ display: "flex", gap: 8 }}>
+                        <span className="admin-actions">
                           <button type="button" className="btn btn-primary btn-small" disabled={busy} onClick={() => void verifyPayment(p.id, "approved")}>
                             Setujui
                           </button>
@@ -315,7 +316,7 @@ function AdminContent() {
                         aria-label={`Harga ${e.name}`}
                         defaultValue={Number(e.price_per_day)}
                         disabled={busy}
-                        style={{ width: 120, font: "inherit", padding: 6 }}
+                        className="admin-input"
                         onBlur={(ev) => {
                           const v = Number(ev.target.value);
                           if (v > 0 && v !== Number(e.price_per_day)) void updateEquipment(e.id, { price_per_day: v });
@@ -332,7 +333,7 @@ function AdminContent() {
                         aria-label={`Stok ${e.name}`}
                         defaultValue={e.stock}
                         disabled={busy}
-                        style={{ width: 80, font: "inherit", padding: 6 }}
+                        className="admin-input admin-input-narrow"
                         onBlur={(ev) => {
                           const v = Number(ev.target.value);
                           if (v >= 0 && v !== e.stock) void updateEquipment(e.id, { stock: v });
@@ -360,7 +361,7 @@ function AdminContent() {
               ))}
             </tbody>
           </table>
-          <p style={{ padding: 14, color: "var(--ink-soft)", fontSize: 14 }}>
+          <p className="admin-note">
             {isAdmin
               ? "Ubah harga atau stok, lalu klik di luar kolom untuk menyimpan."
               : "Moderator hanya bisa melihat katalog, tidak bisa mengubah harga atau stok."}
@@ -401,7 +402,7 @@ function AdminContent() {
             </tbody>
           </table>
           {!isAdmin && (
-            <p style={{ padding: 14, color: "var(--ink-soft)", fontSize: 14 }}>
+            <p className="admin-note">
               Moderator hanya bisa melihat pengguna, tidak bisa mengubah peran.
             </p>
           )}

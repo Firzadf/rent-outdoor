@@ -44,11 +44,18 @@ export default function CartPage() {
   }
 
   return (
-    <div className="wrap cart-layout">
+    <div className="wrap">
+      <header className="page-head">
+        <p className="kicker">Keranjang</p>
+        <h1>Keranjang.</h1>
+        <p>
+          Periode {formatDate(startDate)} sampai {formatDate(endDate)}, {days} hari.
+        </p>
+      </header>
+      <div className="cart-layout">
       <div>
-        <h1 style={{ fontSize: 36, fontWeight: 900, marginBottom: 24 }}>Keranjang.</h1>
         <div className="form" style={{ marginBottom: 24, maxWidth: "none" }}>
-          <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 16 }}>
+          <div className="cart-dates">
             <div>
               <label htmlFor="ambil">Tanggal ambil</label>
               <input
@@ -80,8 +87,8 @@ export default function CartPage() {
               <Image src={photoForEquipment(line.equipment)} alt={line.equipment.name} fill sizes="120px" />
             </div>
             <div>
-              <h3 style={{ fontSize: 20 }}>{line.equipment.name}</h3>
-              <p style={{ color: "var(--ink-soft)" }}>
+              <h3>{line.equipment.name}</h3>
+              <p className="cart-line">
                 {formatRupiah(Number(line.equipment.price_per_day))} / hari · Deposit{" "}
                 {formatRupiah(Number(line.equipment.deposit))}
               </p>
@@ -110,9 +117,9 @@ export default function CartPage() {
                 </button>
               </div>
             </div>
-            <div style={{ textAlign: "right" }}>
+            <div className="cart-subtotal">
               <strong>{formatRupiah(line.rent)}</strong>
-              <p style={{ color: "var(--ink-soft)", fontSize: 14 }}>+ deposit {formatRupiah(line.deposit)}</p>
+              <p>+ deposit {formatRupiah(line.deposit)}</p>
             </div>
           </div>
         ))}
@@ -132,13 +139,14 @@ export default function CartPage() {
           <span>Total bayar</span>
           <span>{formatRupiah(summary.grandTotal)}</span>
         </div>
-        <p style={{ color: "var(--ink-soft)", fontSize: 15, margin: "12px 0 20px" }}>
+        <p className="summary-note">
           Deposit dikembalikan setelah alat kembali dan diperiksa.
         </p>
         <Link href="/checkout" className="btn btn-primary btn-block">
           Lanjut ke Checkout
         </Link>
       </aside>
+      </div>
     </div>
   );
 }

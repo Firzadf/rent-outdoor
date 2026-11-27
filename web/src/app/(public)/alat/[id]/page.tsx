@@ -78,9 +78,9 @@ export default async function EquipmentDetailPage({ params }: { params: Promise<
           </aside>
         </div>
         <div className="detail-info">
-          <p style={{ fontWeight: 700, color: "var(--accent)", marginBottom: 8 }}>{categoryName}</p>
+          <p className="kicker">{categoryName}</p>
           <h1>{equipment.name}</h1>
-          <p style={{ marginBottom: 16 }}>
+          <p className="detail-rating">
             {equipment.rating_avg > 0
               ? `★ ${Number(equipment.rating_avg).toFixed(1)} dari ${equipment.total_reviews} ulasan`
               : "Belum ada ulasan"}
@@ -93,7 +93,10 @@ export default async function EquipmentDetailPage({ params }: { params: Promise<
 
       <section className="section reveal" style={{ paddingTop: 0 }}>
         <div className="section-head">
-          <h2>Ulasan penyewa.</h2>
+          <div>
+            <p className="kicker">Ulasan</p>
+            <h2>Ulasan penyewa.</h2>
+          </div>
         </div>
         {reviews.length === 0 ? (
           <p>Belum ada ulasan untuk alat ini.</p>
@@ -116,7 +119,10 @@ export default async function EquipmentDetailPage({ params }: { params: Promise<
       {related.length > 0 && (
         <section className="section reveal" style={{ paddingTop: 0 }}>
           <div className="section-head">
-            <h2>Alat lain di kategori {categoryName}.</h2>
+            <div>
+              <p className="kicker">Alat terkait</p>
+              <h2>Alat lain di kategori {categoryName}.</h2>
+            </div>
           </div>
           <div className="eq-grid">
             {related.map((eq) => (
