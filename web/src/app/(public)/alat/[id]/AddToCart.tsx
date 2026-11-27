@@ -7,9 +7,9 @@ import { formatRupiah, rentalDays } from "@/lib/format";
 import type { Equipment } from "@/lib/types";
 
 /**
- * Panel harga kalender-dulu v2 (pola Hygglo): tanggal ambil dan kembali
+ * Panel harga kalender-dulu v3 (pola Hygglo): tanggal ambil dan kembali
  * di atas, lalu jumlah, rincian sewa per hari, total besar, dan tombol
- * pine full-width "Tambah ke Keranjang". Panel sticky di desktop
+ * Ark full-width "Tambah ke Keranjang". Panel sticky di desktop
  * (class .price-block). Logika, state, dan perhitungan tidak berubah.
  */
 export function AddToCart({ equipment }: { equipment: Equipment }) {

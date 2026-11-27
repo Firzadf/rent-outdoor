@@ -1,10 +1,11 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { fetchCatalog, fetchEquipmentDetail } from "@/lib/data";
+import { fetchLatestEquipmentChecks } from "@/lib/packages";
 import { EquipmentPhoto } from "@/components/EquipmentPhoto";
-import { EquipmentCard } from "@/components/EquipmentCard";
-import { Tilt } from "@/components/Tilt";
-import { formatRupiah } from "@/lib/format";
+import { EquipmentCard, primarySpec } from "@/components/EquipmentCard";
+import { formatRupiah, formatDate } from "@/lib/format";
+import { EQUIPMENT_CHECK_LABEL } from "@/lib/types";
 import { AddToCart } from "./AddToCart";
 
 export async function generateStaticParams() {
@@ -25,6 +26,13 @@ export default async function EquipmentDetailPage({ params }: { params: Promise<
   const related = equipments
     .filter((e) => e.category_id === equipment.category_id && e.id !== equipment.id && e.is_active)
     .slice(0, 3);
+  // Pemeriksaan terakhir alat ini (view publik latest_equipment_checks;
+  // bila migrasi v3 belum jalan, fallback seed). Baris hanya tampil bila
+  // ada datanya, supaya janji "alat dicek sebelum kirim" bisa diverifikasi
+  // tanpa mengarang riwayat yang tidak ada.
+  const latestChecks = await fetchLatestEquipmentChecks();
+  const lastCheck = latestChecks.checks.find((c) => c.equipment_id === equipment.id) ?? null;
+  const spec = primarySpec(equipment);
 
   return (
     <div className="wrap">
@@ -37,13 +45,13 @@ export default async function EquipmentDetailPage({ params }: { params: Promise<
       </nav>
 
       {/*
-        Detail dua kolom (revisi 18 Nov 2026): galeri kiri sekitar 55
-        persen dengan rasio 4/3 yang dibatasi, info kanan di atas lipatan.
-        Foto tidak lagi di dalam Tilt: tilt membuat media meregang setinggi
-        kolom info yang panjang, sehingga foto memenuhi seluruh viewport.
-        Keterangan sewa ada di kolom kiri di bawah foto, supaya kedua kolom
-        seimbang dan tidak ada ruang kosong besar di bawah foto. Satu alat
-        hanya punya satu foto di data, jadi tidak ada galeri thumbnail.
+        Detail v3 dua kolom: galeri kiri 7fr, info kanan 6fr. Foto 3/2,
+        lalu tabel spesifikasi ber-hairline di kolom info (spesifikasi
+        pertama diturunkan dari nama alat, plus harga/hari, deposit,
+        tersisa, dan pemeriksaan terakhir bila ada), lalu panel harga
+        kalender-dulu. Keterangan sewa ada di kolom kiri di bawah foto.
+        Satu alat hanya punya satu foto di data, jadi tidak ada galeri
+        thumbnail. Tilt v2 dihapus bersama komponennya.
       */}
       <div className="detail">
         <div className="detail-col">
@@ -87,6 +95,34 @@ export default async function EquipmentDetailPage({ params }: { params: Promise<
             {` · Disewa ${equipment.total_bookings} kali`}
           </p>
           <p className="desc">{equipment.description}</p>
+          <dl className="spec-table" aria-label="Spesifikasi alat">
+            {spec && (
+              <div className="spec-row">
+                <dt>{spec.label}</dt>
+                <dd>{spec.value}</dd>
+              </div>
+            )}
+            <div className="spec-row">
+              <dt>Harga / hari</dt>
+              <dd>{formatRupiah(Number(equipment.price_per_day))}</dd>
+            </div>
+            <div className="spec-row">
+              <dt>Deposit</dt>
+              <dd>{formatRupiah(Number(equipment.deposit))}</dd>
+            </div>
+            <div className="spec-row">
+              <dt>Tersisa</dt>
+              <dd>{equipment.stock} unit</dd>
+            </div>
+            {lastCheck && (
+              <div className="spec-row">
+                <dt>Terakhir diperiksa</dt>
+                <dd>
+                  {formatDate(lastCheck.checked_at)} · {EQUIPMENT_CHECK_LABEL[lastCheck.condition]}
+                </dd>
+              </div>
+            )}
+          </dl>
           <AddToCart equipment={equipment} />
         </div>
       </div>
@@ -126,13 +162,12 @@ export default async function EquipmentDetailPage({ params }: { params: Promise<
           </div>
           <div className="eq-grid">
             {related.map((eq) => (
-              <Tilt key={eq.id}>
-                <EquipmentCard
-                  equipment={eq}
-                  images={allImages}
-                  categoryName={categoryName}
-                />
-              </Tilt>
+              <EquipmentCard
+                key={eq.id}
+                equipment={eq}
+                images={allImages}
+                categoryName={categoryName}
+              />
             ))}
           </div>
           <p style={{ marginTop: 16, color: "var(--ink-soft)", fontSize: 15 }}>

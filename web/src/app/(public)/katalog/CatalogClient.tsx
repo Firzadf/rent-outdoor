@@ -3,10 +3,17 @@
 import { useEffect, useMemo, useState } from "react";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { EquipmentCard } from "@/components/EquipmentCard";
-import { Tilt } from "@/components/Tilt";
 import { rentalDays } from "@/lib/format";
 import type { Category, Equipment, EquipmentImage } from "@/lib/types";
 
+/**
+ * Katalog v3 (frame Katalog — Light di design/outdoorrent-v3.pen): H1
+ * "Katalog alat.", toolbar SATU bar statis TIDAK sticky (cari +
+ * Kategori + Urutkan + "11 alat · 5 kategori"), grid 3 kolom kartu
+ * spesifikasi ala Outpost (foto, harga/hari, tabel spesifikasi
+ * ber-hairline, deposit, tersisa, tombol "Lihat Detail").
+ * Filter + pill ikut query URL (bug fix 18 Nov dipertahankan).
+ */
 export function CatalogClient({
   categories,
   equipments,
@@ -68,37 +75,50 @@ export function CatalogClient({
     return sorted;
   }, [equipments, query, category, sort]);
 
+  const activeCount = equipments.filter((e) => e.is_active).length;
+
   return (
     <>
       <div className="filters" role="search">
-        <div className="search">
-          <label htmlFor="q">Cari alat</label>
+        <div className="filter-cell filter-search">
+          <span aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+              <circle cx="11" cy="11" r="8" />
+              <path d="m21 21-4.3-4.3" />
+            </svg>
+          </span>
+          <label htmlFor="q" className="sr-only">Cari alat</label>
           <input
             id="q"
             type="search"
-            placeholder="Contoh: tenda, carrier, kompor"
+            placeholder="Cari alat…"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
           />
         </div>
-        <div>
-          <label htmlFor="kategori">Kategori</label>
-          <select id="kategori" value={category} onChange={(e) => changeCategory(e.target.value)}>
-            <option value="semua">Semua kategori</option>
+        <div className="filter-cell">
+          <label htmlFor="kategori" className="sr-only">Kategori</label>
+          <select id="kategori" value={category} onChange={(e) => changeCategory(e.target.value)} aria-label="Kategori">
+            <option value="semua">Kategori: Semua</option>
             {categories.map((c) => (
-              <option key={c.id} value={c.id}>{c.name}</option>
+              <option key={c.id} value={c.id}>Kategori: {c.name}</option>
             ))}
           </select>
         </div>
-        <div>
-          <label htmlFor="urut">Urutkan</label>
-          <select id="urut" value={sort} onChange={(e) => setSort(e.target.value)}>
-            <option value="populer">Paling sering disewa</option>
-            <option value="termurah">Harga termurah</option>
-            <option value="termahal">Harga termahal</option>
-            <option value="rating">Rating tertinggi</option>
+        <div className="filter-cell">
+          <label htmlFor="urut" className="sr-only">Urutkan</label>
+          <select id="urut" value={sort} onChange={(e) => setSort(e.target.value)} aria-label="Urutkan">
+            <option value="populer">Urutkan: Paling laris</option>
+            <option value="termurah">Urutkan: Harga termurah</option>
+            <option value="termahal">Urutkan: Harga termahal</option>
+            <option value="rating">Urutkan: Rating tertinggi</option>
           </select>
         </div>
+        <p className="filter-count">
+          {filtered.length === activeCount
+            ? `${activeCount} alat · ${categories.length} kategori`
+            : `${filtered.length} dari ${activeCount} alat`}
+        </p>
       </div>
 
       {days !== null && (
@@ -107,23 +127,26 @@ export function CatalogClient({
         </p>
       )}
 
-      <p className="catalog-count">{filtered.length} alat ditemukan.</p>
-
       {filtered.length === 0 ? (
         <p>Tidak ada alat yang cocok dengan pencarian. Coba kata kunci atau kategori lain.</p>
       ) : (
         <div className="eq-grid">
           {filtered.map((eq: Equipment) => (
-            <Tilt key={eq.id}>
-              <EquipmentCard
-                equipment={eq}
-                images={images}
-                categoryName={categories.find((c) => c.id === eq.category_id)?.name}
-              />
-            </Tilt>
+            <EquipmentCard
+              key={eq.id}
+              equipment={eq}
+              images={images}
+              categoryName={categories.find((c) => c.id === eq.category_id)?.name}
+              detailed
+            />
           ))}
         </div>
       )}
+
+      <p className="catalog-note" style={{ marginTop: 32 }}>
+        Harga sewa per hari. Deposit kembali saat alat kembali. Toolbar filter
+        di atas tidak sticky.
+      </p>
     </>
   );
 }

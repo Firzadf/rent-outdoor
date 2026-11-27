@@ -1,28 +1,21 @@
 import type { Metadata } from "next";
-import { Archivo, Fraunces } from "next/font/google";
+import { Archivo } from "next/font/google";
 import { AuthProvider } from "@/lib/auth";
 import { CartProvider } from "@/lib/cart";
-import { IntroLoader } from "@/components/IntroLoader";
 import "./globals.css";
 
 /**
- * Tipografi (disiplin Typewolf): Fraunces sebagai display serif
- * editorial untuk h1 dan h2, Archivo sebagai grotesque bersih untuk
- * body dan antarmuka. Dua typeface, token di :root, tanpa dependensi
- * di luar next/font.
+ * Tipografi v3 (Design System v3 "Verdant Ark"): satu typeface saja,
+ * Archivo, dengan bobot ringan 300 untuk headline raksasa. Fraunces
+ * (v2) dihapus. IntroLoader v2 dihapus: layar loading 1,6 detik dengan
+ * huruf merangkai tidak cocok dengan bahasa v3 yang photo-led dan
+ * langsung ke konten; halaman kini tampil tanpa penundaan.
  */
 const archivo = Archivo({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800", "900"],
+  weight: ["300", "400", "500", "700", "900"],
   display: "swap",
   variable: "--font-archivo",
-});
-
-const fraunces = Fraunces({
-  subsets: ["latin"],
-  weight: ["600", "700", "800", "900"],
-  display: "swap",
-  variable: "--font-fraunces",
 });
 
 export const metadata: Metadata = {
@@ -50,8 +43,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="id">
-      <body className={`${archivo.variable} ${fraunces.variable}`}>
-        <IntroLoader />
+      <body className={archivo.variable}>
         <AuthProvider>
           <CartProvider>{children}</CartProvider>
         </AuthProvider>

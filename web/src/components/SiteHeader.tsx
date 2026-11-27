@@ -11,12 +11,15 @@ import type { Category } from "@/lib/types";
 import { LogoMark } from "./LogoMark";
 
 /**
- * Header marketplace (pola Zalora): baris pertama logo + pencarian +
- * keranjang + menu akun, baris kedua strip kategori. Sama untuk
- * pengunjung dan customer yang login, hanya menu akunnya berubah:
- * pengunjung melihat Masuk dan Daftar, customer melihat menu
- * "Halo, Nama" berisi Akun Saya, Pesanan Saya, Keranjang, Profil,
- * dan Keluar. Staf melihat menu Admin di navigasi utama.
+ * Header v3 search-centric (Design System v3): baris pertama wordmark
+ * kiri + pencarian besar tengah + keranjang + Masuk + Daftar kanan,
+ * baris kedua nav kategori di bawah, hairline. Sama untuk pengunjung
+ * dan customer yang login, hanya menu akunnya berubah: pengunjung
+ * melihat Masuk dan Daftar, customer melihat menu "Halo, Nama" berisi
+ * Akun Saya, Pesanan Saya, Keranjang, Profil, dan Keluar. Staf melihat
+ * menu Admin di navigasi utama. Hide-on-scroll dipertahankan.
+ * Masuk = Ghost, Daftar = Ark (teks leaf); dulu terbalik (Masuk primer
+ * oranye, Daftar ghost).
  */
 export function SiteHeader() {
   const { user, appUser, loading, signOut } = useAuth();
@@ -98,18 +101,23 @@ export function SiteHeader() {
       <div className="wrap header-inner">
         <Link href="/" className="wordmark">
           <LogoMark size={32} />
-          Outdoor<span>Rent</span>
+          OUTDOORRENT
         </Link>
         <form className="header-search" role="search" onSubmit={search}>
+          <span className="header-search-icon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+              <circle cx="11" cy="11" r="8" />
+              <path d="m21 21-4.3-4.3" />
+            </svg>
+          </span>
           <label htmlFor="cari-header" className="sr-only">Cari alat</label>
           <input
             id="cari-header"
             type="search"
-            placeholder="Cari tenda, carrier, kompor."
+            placeholder="Cari tenda, carrier, sleeping bag…"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
           />
-          <button type="submit" className="btn btn-primary btn-small">Cari</button>
         </form>
         <div className="header-actions">
           <Link
@@ -134,7 +142,7 @@ export function SiteHeader() {
               <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6" />
             </svg>
             <span className="cart-label">
-              Keranjang{count > 0 ? ` (${count})` : ""}
+              Keranjang
             </span>
             {count > 0 && (
               <span className="cart-badge" aria-hidden="true">
@@ -176,8 +184,8 @@ export function SiteHeader() {
           )}
           {!loading && !user && (
             <>
-              <Link href="/masuk" className="btn btn-primary">Masuk</Link>
-              <Link href="/daftar" className="btn btn-ghost header-signup">Daftar</Link>
+              <Link href="/masuk" className="btn btn-ghost">Masuk</Link>
+              <Link href="/daftar" className="btn header-signup">Daftar</Link>
             </>
           )}
         </div>
@@ -196,6 +204,12 @@ export function SiteHeader() {
               {c.name}
             </Link>
           ))}
+          <Link href="/paket" className={pathname.startsWith("/paket") ? "active" : ""}>
+            Paket Pendakian
+          </Link>
+          <Link href="/#cara-sewa">
+            Cara Sewa
+          </Link>
           {isStaff && (
             <Link href="/admin" className={pathname.startsWith("/admin") ? "active" : ""}>
               Admin

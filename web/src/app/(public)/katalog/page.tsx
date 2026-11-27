@@ -10,8 +10,9 @@ export default async function KatalogPage() {
         <p className="kicker">Katalog</p>
         <h1>Katalog alat.</h1>
         <p>
-          {equipments.filter((e) => e.is_active).length} alat aktif. Harga per hari,
-          deposit dibayar bersama sewa dan dikembalikan setelah alat kembali.
+          {equipments.filter((e) => e.is_active).length} alat aktif dari{" "}
+          {categories.length} kategori. Harga per hari, deposit dibayar
+          bersama sewa dan dikembalikan setelah alat kembali.
         </p>
       </header>
       {isDemo && (
