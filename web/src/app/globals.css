@@ -501,18 +501,15 @@ img { display: block; max-width: 100%; }
 .auth-switch { margin-top: 20px; }
 .auth-switch a { font-weight: 700; }
 
-/* Filter katalog v2: toolbar menempel (sticky, di bawah header) di
-   desktop: search + select kategori + select urut harga dalam satu bar.
-   Scroll-state queries baru didukung Chrome 144 saja, jadi sticky di
-   sini tetap position: sticky biasa dengan top tetap; header yang
-   sembunyi saat scroll ke bawah membuat toolbar naik mengikuti. */
+/* Filter katalog v2: toolbar statis di atas grid, TIDAK sticky.
+   Dulu sticky top 124px di desktop, tapi header memakai hide-on-scroll
+   (translateY saat scroll ke bawah), jadi top tetap 124px membuat
+   toolbar mengambang di tengah grid dan menutupi kartu produk.
+   Toolbar sekarang diam di atas grid seperti toolbar biasa. */
 .filters {
   display: flex; gap: 12px; flex-wrap: wrap; align-items: flex-end; margin-bottom: 32px;
   background: var(--ground); border-bottom: 1px solid var(--line);
   padding: 12px 0 16px;
-}
-@media (min-width: 901px) {
-  .filters { position: sticky; top: 124px; z-index: 10; }
 }
 .filters label { font-weight: 700; font-size: 15px; display: block; margin-bottom: 6px; }
 .filters input, .filters select {
