@@ -82,6 +82,9 @@
   --radius-chip: 0;
   --tap: 48px;
   --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+  /* Masuk/entrance (animation-principles): ease-out tajam, objek datang
+     berenergi lalu mengendap. Dipakai hero-in dan rise. */
+  --ease-enter: cubic-bezier(0.16, 1, 0.3, 1);
   --dur-fast: 160ms;
   --dur-med: 280ms;
   accent-color: var(--leaf-deep);
@@ -254,7 +257,7 @@ img { display: block; max-width: 100%; }
   transition: background-color var(--dur-fast) var(--ease-out), transform var(--dur-fast) var(--ease-out), border-color var(--dur-fast) var(--ease-out);
 }
 .btn:hover { background: var(--ark-hover); }
-.btn:active { transform: translateY(1px); }
+.btn:active { transform: translateY(1px) scale(0.98); }
 .btn:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
 .btn-primary { background: var(--leaf); color: var(--on-leaf); }
 .btn-primary:hover { background: var(--leaf-deep); color: var(--on-leaf); }
@@ -364,9 +367,9 @@ img { display: block; max-width: 100%; }
 .cat-cell {
   display: flex; flex-direction: column; text-decoration: none; background: var(--surface);
   border: 1px solid var(--line); overflow: hidden;
-  transition: border-color var(--dur-fast) var(--ease-out);
+  transition: border-color var(--dur-fast) var(--ease-out), transform var(--dur-fast) var(--ease-out);
 }
-.cat-cell:hover { border-color: var(--ink); }
+.cat-cell:hover { border-color: var(--ink); transform: translateY(-4px); }
 .cat-media { position: relative; aspect-ratio: 4 / 3; overflow: hidden; background: var(--paper-2); }
 .cat-media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 600ms var(--ease-out); }
 .cat-cell:hover .cat-media img { transform: scale(1.07); }
@@ -402,9 +405,9 @@ img { display: block; max-width: 100%; }
 .card {
   background: var(--surface); border: 1px solid var(--line);
   display: flex; flex-direction: column; overflow: hidden; height: 100%;
-  transition: border-color var(--dur-fast) var(--ease-out);
+  transition: border-color var(--dur-fast) var(--ease-out), transform var(--dur-fast) var(--ease-out);
 }
-.card:hover { border-color: var(--ink); }
+.card:hover { border-color: var(--ink); transform: translateY(-4px); }
 .card-media { position: relative; display: block; aspect-ratio: 3 / 2; overflow: hidden; background: var(--paper-2); }
 .card-img { object-fit: cover; transition: transform 600ms var(--ease-out); }
 .card:hover .card-img { transform: scale(1.06); }
@@ -732,22 +735,38 @@ tbody tr:hover { background: var(--paper-2); }
 .proof-state { color: var(--ink-soft); font-size: 14px; }
 .proof-missing { color: var(--warn); font-size: 14px; font-weight: 700; }
 
-/* Motion: transform dan opacity saja. Entrance lama dipertahankan. */
-@keyframes rise { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
-@keyframes hero-zoom { from { transform: scale(1); } to { transform: scale(1.05); } }
-@keyframes card-in { from { opacity: 0; } to { opacity: 1; } }
-.rise { animation: rise 0.45s var(--ease-out) both; }
+/* Motion, revisi 27 Nov 2026 (komplain user: "kaya gada animasi nya
+   sama sekali"). Diagnosis: motion lama ADA tapi terlalu halus sampai
+   tidak terasa — zoom hero 5% selama 16 detik, reveal naik 16px,
+   kartu hanya fade opacity tanpa gerak, dan class .rise tidak pernah
+   dipakai di markup mana pun. Yang diubah di sini: entrance hero
+   bertahap saat load, Ken Burns zoom-out 9 detik yang langsung
+   kelihatan, reveal naik 28px, kartu/tile naik + fade saat scroll.
+   Semua transform dan opacity saja, opt-in di no-preference supaya
+   konten default terlihat dan mati total di reduced-motion. Tanpa
+   IntroLoader dan tanpa gunung 3D. */
+@keyframes rise { from { opacity: 0; transform: translateY(28px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes hero-in { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes hero-zoom { from { transform: scale(1.07); } to { transform: scale(1); } }
 
 /* Gerakan hanya bila pengguna tidak minta dikurangi. Konten default terlihat. */
 @media (prefers-reduced-motion: no-preference) {
-  .hero-photo > img { animation: hero-zoom 16s var(--ease-out) both; }
+  /* Entrance hero saat load, bertahap (animation-principles: enter
+     ease-out, stagger ~90ms, total di bawah 1 detik): kicker, "NAIK.",
+     subheadline, lalu chip kategori. */
+  .hero-copy .kicker { animation: hero-in 0.6s var(--ease-enter) both; }
+  .hero-copy h1 { animation: hero-in 0.7s var(--ease-enter) 0.08s both; }
+  .hero-sub { animation: hero-in 0.7s var(--ease-enter) 0.2s both; }
+  .hero-chips { animation: hero-in 0.6s var(--ease-enter) 0.32s both; }
+  /* Ken Burns: foto mengecil pelan dari 1.07 ke 1 selama 9 detik,
+     sekali saja lalu diam (bukan loop, jadi tidak butuh tombol jeda). */
+  .hero-photo > img { animation: hero-zoom 9s var(--ease-enter) both; }
   @supports (animation-timeline: view()) {
-    .reveal { animation: rise 0.6s var(--ease-out) both; animation-timeline: view(); animation-range: entry 0% entry 65%; }
-    .eq-grid > *, .cat-grid > *, .how > *, .review-grid > * { animation: card-in 0.5s var(--ease-out) both; animation-timeline: view(); animation-range: entry 0% entry 40%; }
+    .reveal { animation: rise 0.7s var(--ease-out) both; animation-timeline: view(); animation-range: entry 0% entry 60%; }
+    .eq-grid > *, .cat-grid > *, .how > * { animation: rise 0.6s var(--ease-out) both; animation-timeline: view(); animation-range: entry 10% entry 55%; }
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  .rise { animation: none; }
   .site-header { transition: none; }
   * { scroll-behavior: auto; }
 }

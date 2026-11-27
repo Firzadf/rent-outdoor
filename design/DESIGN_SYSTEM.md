@@ -242,11 +242,22 @@ gagal, jadi scrim tidak boleh dihapus atau dilemahkan.
   tidak cocok dengan bahasa v3 yang langsung ke konten; halaman kini
   tampil tanpa penundaan. Komponen IntroLoader dihapus.
 - Tilt 3D pada kartu DIHAPUS (komponen Tilt dihapus); hover kartu kini
-  hanya garis tepi menggelap + foto zoom 1.06.
-- Scroll reveal view-timeline (dipertahankan). Press tombol:
-  translateY(1px), 160ms (dipertahankan). Foto hero zoom lambat 16
-  detik (satu-satunya gambar bergerak). Semua gerakan transform/opacity
-  saja, fallback reduced motion.
+  garis tepi menggelap + foto zoom 1.06 + kartu terangkat 4px (revisi
+  27 Nov 2026), tile kategori juga terangkat 4px saat hover.
+- Motion revisi 27 Nov 2026 (komplain user: "kaya gada animasi nya
+  sama sekali"). Diagnosis: motion lama ADA tapi terlalu halus — zoom
+  hero 5% selama 16 detik, reveal naik 16px, kartu hanya fade opacity
+  tanpa gerak, dan class .rise tidak pernah dipakai di markup. Yang
+  baru: entrance hero bertahap saat load (kicker, "NAIK.", subheadline,
+  chip, stagger ~90ms, total di bawah 1 detik), Ken Burns zoom-out
+  9 detik dari 1.07 ke 1 (sekali saja lalu diam, bukan loop), reveal
+  naik 28px saat scroll, kartu/tile grid naik + fade saat scroll.
+  Easing masuk cubic-bezier(0.16, 1, 0.3, 1) (animation-principles).
+  Press tombol: translateY(1px) + scale(0.98), 160ms. Header
+  hide-on-scroll tetap transisi transform 280ms. Semua gerakan
+  transform/opacity saja, opt-in di prefers-reduced-motion:
+  no-preference, mati total di reduced-motion. Tanpa IntroLoader dan
+  tanpa gunung 3D.
 
 ## Responsif (implementasi sendiri, bukan dari .pen)
 
