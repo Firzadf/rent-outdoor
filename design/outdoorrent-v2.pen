@@ -1,0 +1,1641 @@
+{
+  "version": "2.25",
+  "children": [
+    {
+      "type": "frame",
+      "id": "ni5Hk",
+      "x": 0,
+      "y": 0,
+      "name": "Foundation v2",
+      "clip": true,
+      "width": 1440,
+      "height": 1560,
+      "fill": "#f6f4ec",
+      "layout": "none",
+      "children": [
+        {
+          "type": "text",
+          "id": "U0DBdJ",
+          "x": 64,
+          "y": 56,
+          "name": "Foundation Title",
+          "fill": "#14261a",
+          "textGrowth": "fixed-width",
+          "width": 1200,
+          "content": "OUTDOORRENT — DESIGN SYSTEM v2",
+          "fontFamily": "Archivo",
+          "fontSize": 40,
+          "fontWeight": "900"
+        },
+        {
+          "type": "text",
+          "id": "s3Z6vn",
+          "x": 64,
+          "y": 116,
+          "name": "Foundation Sub",
+          "fill": "#4a574c",
+          "textGrowth": "fixed-width",
+          "width": 1150,
+          "content": "Field Notes — sewa alat outdoor sebagai daftar persiapan pendakian. Light dulu, dark menyusul. Token di Variables, bukan di kepala.",
+          "fontFamily": "Archivo",
+          "fontSize": 18,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "yJ3EB",
+          "x": 64,
+          "y": 180,
+          "name": "Swatch ground",
+          "width": 198,
+          "height": 120,
+          "fill": "#f6f4ec",
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "BOzxx",
+              "x": 12,
+              "y": 88,
+              "name": "Swatch Label",
+              "fill": "#14261a",
+              "textGrowth": "fixed-width",
+              "width": 170,
+              "content": "ground",
+              "fontFamily": "Archivo",
+              "fontSize": 15,
+              "fontWeight": "700"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "TOfBu",
+          "x": 64,
+          "y": 312,
+          "name": "Swatch Note ground",
+          "fill": "#4a574c",
+          "textGrowth": "fixed-width",
+          "width": 198,
+          "content": "Kanvas terang",
+          "fontFamily": "Archivo",
+          "fontSize": 13,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "OBBIW",
+          "x": 286,
+          "y": 180,
+          "name": "Swatch surface",
+          "width": 198,
+          "height": 120,
+          "fill": "#ffffff",
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "HTp8N",
+              "x": 12,
+              "y": 88,
+              "name": "Swatch Label",
+              "fill": "#14261a",
+              "textGrowth": "fixed-width",
+              "width": 170,
+              "content": "surface",
+              "fontFamily": "Archivo",
+              "fontSize": 15,
+              "fontWeight": "700"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "FGlCG",
+          "x": 286,
+          "y": 312,
+          "name": "Swatch Note surface",
+          "fill": "#4a574c",
+          "textGrowth": "fixed-width",
+          "width": 198,
+          "content": "Kartu",
+          "fontFamily": "Archivo",
+          "fontSize": 13,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "SS7Qu",
+          "x": 508,
+          "y": 180,
+          "name": "Swatch ink",
+          "width": 198,
+          "height": 120,
+          "fill": "#14261a",
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "V4ujsd",
+              "x": 12,
+              "y": 88,
+              "name": "Swatch Label",
+              "fill": "#faf7f1",
+              "textGrowth": "fixed-width",
+              "width": 170,
+              "content": "ink",
+              "fontFamily": "Archivo",
+              "fontSize": 15,
+              "fontWeight": "700"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "nJ6dB",
+          "x": 508,
+          "y": 312,
+          "name": "Swatch Note ink",
+          "fill": "#4a574c",
+          "textGrowth": "fixed-width",
+          "width": 198,
+          "content": "Teks utama",
+          "fontFamily": "Archivo",
+          "fontSize": 13,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "XHG1K",
+          "x": 730,
+          "y": 180,
+          "name": "Swatch accent",
+          "width": 198,
+          "height": 120,
+          "fill": "#e4571e",
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "y62u5",
+              "x": 12,
+              "y": 88,
+              "name": "Swatch Label",
+              "fill": "#14261a",
+              "textGrowth": "fixed-width",
+              "width": 170,
+              "content": "accent",
+              "fontFamily": "Archivo",
+              "fontSize": 15,
+              "fontWeight": "700"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "SFwGD",
+          "x": 730,
+          "y": 312,
+          "name": "Swatch Note accent",
+          "fill": "#4a574c",
+          "textGrowth": "fixed-width",
+          "width": 198,
+          "content": "Aksi primer",
+          "fontFamily": "Archivo",
+          "fontSize": 13,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "lmQw2",
+          "x": 952,
+          "y": 180,
+          "name": "Swatch pine",
+          "width": 198,
+          "height": 120,
+          "fill": "#0f2a1a",
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "MuA9Z",
+              "x": 12,
+              "y": 88,
+              "name": "Swatch Label",
+              "fill": "#faf7f1",
+              "textGrowth": "fixed-width",
+              "width": 170,
+              "content": "pine",
+              "fontFamily": "Archivo",
+              "fontSize": 15,
+              "fontWeight": "700"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "W0l2FN",
+          "x": 952,
+          "y": 312,
+          "name": "Swatch Note pine",
+          "fill": "#4a574c",
+          "textGrowth": "fixed-width",
+          "width": 198,
+          "content": "Field gelap",
+          "fontFamily": "Archivo",
+          "fontSize": 13,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "CuTr8",
+          "x": 1174,
+          "y": 180,
+          "name": "Swatch ember",
+          "width": 198,
+          "height": 120,
+          "fill": "#f06a2e",
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "L24Dpd",
+              "x": 12,
+              "y": 88,
+              "name": "Swatch Label",
+              "fill": "#14261a",
+              "textGrowth": "fixed-width",
+              "width": 170,
+              "content": "ember",
+              "fontFamily": "Archivo",
+              "fontSize": 15,
+              "fontWeight": "700"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "B5Ul8",
+          "x": 1174,
+          "y": 312,
+          "name": "Swatch Note ember",
+          "fill": "#4a574c",
+          "textGrowth": "fixed-width",
+          "width": 198,
+          "content": "Matahari / harga",
+          "fontFamily": "Archivo",
+          "fontSize": 13,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "text",
+          "id": "gp9w6",
+          "x": 64,
+          "y": 380,
+          "name": "Type H1",
+          "fill": "#14261a",
+          "textGrowth": "fixed-width",
+          "width": 1200,
+          "content": "SEWA ALAT OUTDOOR,",
+          "fontFamily": "Archivo",
+          "fontSize": 64,
+          "fontWeight": "900"
+        },
+        {
+          "type": "text",
+          "id": "B7CZj",
+          "x": 64,
+          "y": 452,
+          "name": "Type H1b",
+          "fill": "#14261a",
+          "textGrowth": "fixed-width",
+          "width": 1200,
+          "content": "TANPA HARUS BELI.",
+          "fontFamily": "Archivo",
+          "fontSize": 64,
+          "fontWeight": "900"
+        },
+        {
+          "type": "text",
+          "id": "O5rzkE",
+          "x": 64,
+          "y": 560,
+          "name": "Type H2",
+          "fill": "#14261a",
+          "textGrowth": "fixed-width",
+          "width": 1200,
+          "content": "Semua alat, lima kategori.",
+          "fontFamily": "Fraunces",
+          "fontSize": 44,
+          "fontWeight": "800"
+        },
+        {
+          "type": "text",
+          "id": "lqH35",
+          "x": 64,
+          "y": 628,
+          "name": "Type Body",
+          "fill": "#4a574c",
+          "textGrowth": "fixed-width",
+          "width": 760,
+          "content": "Sewa tenda, carrier, sleeping bag, dan peralatan hiking per hari. Ambil, pakai, kembalikan. Deposit kembali utuh bila alat kembali baik.",
+          "fontFamily": "Archivo",
+          "fontSize": 17,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "text",
+          "id": "G1g0Ll",
+          "x": 64,
+          "y": 706,
+          "name": "Type Small",
+          "fill": "#4a574c",
+          "textGrowth": "fixed-width",
+          "width": 1200,
+          "content": "KICKER 13 CAPS — HARGA PER HARI — STOK 10 — DEPOSIT RP300.000",
+          "fontFamily": "Archivo",
+          "fontSize": 13,
+          "fontWeight": "700"
+        },
+        {
+          "type": "frame",
+          "id": "yl6AD",
+          "x": 64,
+          "y": 780,
+          "name": "Btn Primary",
+          "width": 220,
+          "height": 56,
+          "fill": "#e4571e",
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "ZgHas",
+              "x": 24,
+              "y": 18,
+              "name": "Btn Primary Label",
+              "fill": "#ffffff",
+              "textGrowth": "fixed-width",
+              "width": 172,
+              "content": "Lihat Semua Alat",
+              "fontFamily": "Archivo",
+              "fontSize": 16,
+              "fontWeight": "700"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "K1ASdL",
+          "x": 300,
+          "y": 780,
+          "name": "Btn Pine",
+          "width": 200,
+          "height": 56,
+          "fill": "#0f2a1a",
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "fqgld",
+              "x": 16,
+              "y": 18,
+              "name": "Btn Pine Label",
+              "fill": "#faf7f1",
+              "textGrowth": "fixed-width",
+              "width": 168,
+              "content": "Tambah ke Keranjang",
+              "fontFamily": "Archivo",
+              "fontSize": 16,
+              "fontWeight": "700"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "LWhLP",
+          "x": 516,
+          "y": 780,
+          "name": "Btn Ghost",
+          "width": 140,
+          "height": 56,
+          "fill": "#faf7f1",
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "QoG1o",
+              "x": 28,
+              "y": 18,
+              "name": "Btn Ghost Label",
+              "fill": "#16301f",
+              "textGrowth": "fixed-width",
+              "width": 84,
+              "content": "Buat Akun",
+              "fontFamily": "Archivo",
+              "fontSize": 16,
+              "fontWeight": "700"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "IOwdp",
+          "x": 64,
+          "y": 880,
+          "name": "Card Specimen",
+          "width": 360,
+          "height": 420,
+          "fill": "#ffffff",
+          "layout": "none",
+          "children": [
+            {
+              "type": "frame",
+              "id": "l9HWM",
+              "x": 0,
+              "y": 0,
+              "name": "Card Photo",
+              "width": 360,
+              "height": 240,
+              "fill": "#1e6b3a",
+              "layout": "none"
+            },
+            {
+              "type": "text",
+              "id": "cB3dj",
+              "x": 20,
+              "y": 256,
+              "name": "Card Kicker",
+              "fill": "#4a574c",
+              "textGrowth": "fixed-width",
+              "width": 320,
+              "content": "TENDA",
+              "fontFamily": "Archivo",
+              "fontSize": 13,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "rQnB6",
+              "x": 20,
+              "y": 282,
+              "name": "Card Title",
+              "fill": "#14261a",
+              "textGrowth": "fixed-width",
+              "width": 320,
+              "content": "Tenda Kapasitas 4 Orang",
+              "fontFamily": "Archivo",
+              "fontSize": 21,
+              "fontWeight": "800"
+            },
+            {
+              "type": "text",
+              "id": "o51uQp",
+              "x": 20,
+              "y": 318,
+              "name": "Card Price",
+              "fill": "#14261a",
+              "textGrowth": "fixed-width",
+              "width": 320,
+              "content": "Rp75.000 / hari",
+              "fontFamily": "Archivo",
+              "fontSize": 24,
+              "fontWeight": "900"
+            },
+            {
+              "type": "text",
+              "id": "WSgT6",
+              "x": 20,
+              "y": 354,
+              "name": "Card Meta",
+              "fill": "#4a574c",
+              "textGrowth": "fixed-width",
+              "width": 320,
+              "content": "Deposit Rp300.000 · Tersisa 10",
+              "fontFamily": "Archivo",
+              "fontSize": 15,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "b6rvV",
+          "x": 64,
+          "y": 1360,
+          "name": "Dark Field",
+          "width": 1312,
+          "height": 140,
+          "fill": "#0f2a1a",
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "GCQ5C",
+              "x": 24,
+              "y": 56,
+              "name": "Dark Field Text",
+              "fill": "#faf7f1",
+              "textGrowth": "fixed-width",
+              "width": 1260,
+              "content": "CARA SEWA — satu field gelap penuh, teks krem, aksen ember. Hanya satu section gelap per halaman.",
+              "fontFamily": "Archivo",
+              "fontSize": 18,
+              "fontWeight": "700"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "aDUm1",
+      "x": 0,
+      "y": 1700,
+      "name": "Home — Light",
+      "clip": true,
+      "width": 1440,
+      "height": 2680,
+      "fill": "#f6f4ec",
+      "layout": "none",
+      "children": [
+        {
+          "type": "frame",
+          "id": "fqxMf",
+          "x": 0,
+          "y": 0,
+          "name": "Header",
+          "width": 1440,
+          "height": 64,
+          "fill": "#ffffff",
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "lqVGo",
+              "x": 64,
+              "y": 18,
+              "name": "Wordmark",
+              "fill": "#14261a",
+              "textGrowth": "fixed-width",
+              "width": 220,
+              "content": "OutdoorRent",
+              "fontFamily": "Archivo",
+              "fontSize": 24,
+              "fontWeight": "900"
+            },
+            {
+              "type": "text",
+              "id": "sLPF2",
+              "x": 900,
+              "y": 22,
+              "name": "Nav",
+              "fill": "#4a574c",
+              "textGrowth": "fixed-width",
+              "width": 300,
+              "content": "Katalog   Keranjang   Masuk",
+              "fontFamily": "Archivo",
+              "fontSize": 15,
+              "fontWeight": "600"
+            },
+            {
+              "type": "frame",
+              "id": "k2QyuP",
+              "x": 1220,
+              "y": 12,
+              "name": "Nav CTA",
+              "width": 140,
+              "height": 40,
+              "fill": "#e4571e",
+              "layout": "none"
+            },
+            {
+              "type": "text",
+              "id": "wR1JQ",
+              "x": 1252,
+              "y": 22,
+              "name": "Nav CTA Label",
+              "fill": "#ffffff",
+              "textGrowth": "fixed-width",
+              "width": 80,
+              "content": "Daftar",
+              "fontFamily": "Archivo",
+              "fontSize": 15,
+              "fontWeight": "700"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "dqIkj",
+          "x": 64,
+          "y": 120,
+          "name": "Hero Kicker",
+          "fill": "#4a574c",
+          "textGrowth": "fixed-width",
+          "width": 800,
+          "content": "OUTDOORRENT — SEWA ALAT OUTDOOR",
+          "fontFamily": "Archivo",
+          "fontSize": 13,
+          "fontWeight": "700"
+        },
+        {
+          "type": "text",
+          "id": "quWAc",
+          "x": 64,
+          "y": 152,
+          "name": "Hero H1a",
+          "fill": "#14261a",
+          "textGrowth": "fixed-width",
+          "width": 1300,
+          "content": "SEWA ALAT OUTDOOR,",
+          "fontFamily": "Archivo",
+          "fontSize": 88,
+          "fontWeight": "900"
+        },
+        {
+          "type": "text",
+          "id": "SXcr2",
+          "x": 64,
+          "y": 248,
+          "name": "Hero H1b",
+          "fill": "#14261a",
+          "textGrowth": "fixed-width",
+          "width": 1300,
+          "content": "TANPA HARUS BELI.",
+          "fontFamily": "Archivo",
+          "fontSize": 88,
+          "fontWeight": "900"
+        },
+        {
+          "type": "frame",
+          "id": "d1poe",
+          "x": 64,
+          "y": 360,
+          "name": "Hero Sub Panel",
+          "width": 640,
+          "height": 96,
+          "fill": "#0f2a1a",
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "RqNDw",
+              "x": 18,
+              "y": 14,
+              "name": "Hero Sub",
+              "fill": "#faf7f1",
+              "textGrowth": "fixed-width",
+              "width": 604,
+              "content": "Sewa tenda, carrier, sleeping bag, dan peralatan hiking per hari. Ambil, pakai, kembalikan.",
+              "fontFamily": "Archivo",
+              "fontSize": 17,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Q8AxuK",
+          "x": 64,
+          "y": 480,
+          "name": "Hero CTA Primary",
+          "width": 220,
+          "height": 56,
+          "fill": "#e4571e",
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "x0kCrQ",
+              "x": 24,
+              "y": 18,
+              "name": "Hero CTA Primary Label",
+              "fill": "#ffffff",
+              "textGrowth": "fixed-width",
+              "width": 172,
+              "content": "Lihat Semua Alat",
+              "fontFamily": "Archivo",
+              "fontSize": 16,
+              "fontWeight": "700"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "sASIw",
+          "x": 300,
+          "y": 480,
+          "name": "Hero CTA Ghost",
+          "width": 140,
+          "height": 56,
+          "fill": "#faf7f1",
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "Sx8U2",
+              "x": 28,
+              "y": 18,
+              "name": "Hero CTA Ghost Label",
+              "fill": "#16301f",
+              "textGrowth": "fixed-width",
+              "width": 84,
+              "content": "Buat Akun",
+              "fontFamily": "Archivo",
+              "fontSize": 16,
+              "fontWeight": "700"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "d7Y2oA",
+          "x": 0,
+          "y": 560,
+          "name": "Mountain Ridge Band",
+          "width": 1440,
+          "height": 120,
+          "fill": "#0f2a1a",
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "Sp5px",
+              "x": 64,
+              "y": 48,
+              "name": "Ridge Note",
+              "fill": "#faf7f1",
+              "textGrowth": "fixed-width",
+              "width": 1200,
+              "content": "ADEGAN GUNUNG 3D THREE.JS — tiga lapis low-poly, matahari ember, kabut. Tetap hidup di zona headline.",
+              "fontFamily": "Archivo",
+              "fontSize": 13,
+              "fontWeight": "700"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "M4zhxJ",
+          "x": 0,
+          "y": 680,
+          "name": "Hero Photo",
+          "width": 1440,
+          "height": 520,
+          "fill": "#1e6b3a",
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "pMtz1",
+              "x": 64,
+              "y": 240,
+              "name": "Hero Photo Label",
+              "fill": "#faf7f1",
+              "textGrowth": "fixed-width",
+              "width": 1200,
+              "content": "FOTO HERO full-bleed — tenda di pegunungan saat matahari terbit",
+              "fontFamily": "Archivo",
+              "fontSize": 18,
+              "fontWeight": "700"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "rm1S3",
+          "x": 64,
+          "y": 1150,
+          "name": "Date Picker Bar",
+          "width": 1312,
+          "height": 96,
+          "fill": "#ffffff",
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "E1Fzh",
+              "x": 24,
+              "y": 36,
+              "name": "Date Picker Label",
+              "fill": "#14261a",
+              "textGrowth": "fixed-width",
+              "width": 1260,
+              "content": "Tanggal ambil  —  Tanggal kembali  —  3 hari  —  [ Lihat harga ]",
+              "fontFamily": "Archivo",
+              "fontSize": 16,
+              "fontWeight": "700"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "WAB8C",
+          "x": 64,
+          "y": 1330,
+          "name": "Section Kicker Cat",
+          "fill": "#4a574c",
+          "textGrowth": "fixed-width",
+          "width": 400,
+          "content": "KATEGORI",
+          "fontFamily": "Archivo",
+          "fontSize": 13,
+          "fontWeight": "700"
+        },
+        {
+          "type": "text",
+          "id": "avpVw",
+          "x": 64,
+          "y": 1360,
+          "name": "Section H2 Cat",
+          "fill": "#14261a",
+          "textGrowth": "fixed-width",
+          "width": 900,
+          "content": "Semua alat, lima kategori.",
+          "fontFamily": "Fraunces",
+          "fontSize": 44,
+          "fontWeight": "800"
+        },
+        {
+          "type": "frame",
+          "id": "v9py9",
+          "x": 64,
+          "y": 1440,
+          "name": "Cat Tenda",
+          "width": 246,
+          "height": 300,
+          "fill": "#ffffff",
+          "layout": "none",
+          "children": [
+            {
+              "type": "frame",
+              "id": "x8TLI",
+              "x": 0,
+              "y": 0,
+              "name": "Cat Photo",
+              "width": 246,
+              "height": 200,
+              "fill": "#1e6b3a",
+              "layout": "none"
+            },
+            {
+              "type": "text",
+              "id": "i0URbf",
+              "x": 16,
+              "y": 216,
+              "name": "Cat Name",
+              "fill": "#14261a",
+              "textGrowth": "fixed-width",
+              "width": 214,
+              "content": "Tenda",
+              "fontFamily": "Archivo",
+              "fontSize": 16,
+              "fontWeight": "800"
+            },
+            {
+              "type": "text",
+              "id": "HICvv",
+              "x": 16,
+              "y": 244,
+              "name": "Cat Count",
+              "fill": "#4a574c",
+              "textGrowth": "fixed-width",
+              "width": 214,
+              "content": "4 alat",
+              "fontFamily": "Archivo",
+              "fontSize": 14,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "C3EO0C",
+          "x": 334,
+          "y": 1440,
+          "name": "Cat Carrier",
+          "width": 246,
+          "height": 300,
+          "fill": "#ffffff",
+          "layout": "none",
+          "children": [
+            {
+              "type": "frame",
+              "id": "HLiuj",
+              "x": 0,
+              "y": 0,
+              "name": "Cat Photo",
+              "width": 246,
+              "height": 200,
+              "fill": "#1e6b3a",
+              "layout": "none"
+            },
+            {
+              "type": "text",
+              "id": "DHr9s",
+              "x": 16,
+              "y": 216,
+              "name": "Cat Name",
+              "fill": "#14261a",
+              "textGrowth": "fixed-width",
+              "width": 214,
+              "content": "Carrier",
+              "fontFamily": "Archivo",
+              "fontSize": 16,
+              "fontWeight": "800"
+            },
+            {
+              "type": "text",
+              "id": "ZkfGT",
+              "x": 16,
+              "y": 244,
+              "name": "Cat Count",
+              "fill": "#4a574c",
+              "textGrowth": "fixed-width",
+              "width": 214,
+              "content": "2 alat",
+              "fontFamily": "Archivo",
+              "fontSize": 14,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "c0NS7",
+          "x": 604,
+          "y": 1440,
+          "name": "Cat Sleeping Bag",
+          "width": 246,
+          "height": 300,
+          "fill": "#ffffff",
+          "layout": "none",
+          "children": [
+            {
+              "type": "frame",
+              "id": "a0wCh",
+              "x": 0,
+              "y": 0,
+              "name": "Cat Photo",
+              "width": 246,
+              "height": 200,
+              "fill": "#1e6b3a",
+              "layout": "none"
+            },
+            {
+              "type": "text",
+              "id": "I124Iq",
+              "x": 16,
+              "y": 216,
+              "name": "Cat Name",
+              "fill": "#14261a",
+              "textGrowth": "fixed-width",
+              "width": 214,
+              "content": "Sleeping Bag",
+              "fontFamily": "Archivo",
+              "fontSize": 16,
+              "fontWeight": "800"
+            },
+            {
+              "type": "text",
+              "id": "GgEIO",
+              "x": 16,
+              "y": 244,
+              "name": "Cat Count",
+              "fill": "#4a574c",
+              "textGrowth": "fixed-width",
+              "width": 214,
+              "content": "2 alat",
+              "fontFamily": "Archivo",
+              "fontSize": 14,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "qMLf3",
+          "x": 874,
+          "y": 1440,
+          "name": "Cat Peralatan Masak",
+          "width": 246,
+          "height": 300,
+          "fill": "#ffffff",
+          "layout": "none",
+          "children": [
+            {
+              "type": "frame",
+              "id": "vVgXu",
+              "x": 0,
+              "y": 0,
+              "name": "Cat Photo",
+              "width": 246,
+              "height": 200,
+              "fill": "#1e6b3a",
+              "layout": "none"
+            },
+            {
+              "type": "text",
+              "id": "jT6Gw",
+              "x": 16,
+              "y": 216,
+              "name": "Cat Name",
+              "fill": "#14261a",
+              "textGrowth": "fixed-width",
+              "width": 214,
+              "content": "Peralatan Masak",
+              "fontFamily": "Archivo",
+              "fontSize": 16,
+              "fontWeight": "800"
+            },
+            {
+              "type": "text",
+              "id": "e7Dgg",
+              "x": 16,
+              "y": 244,
+              "name": "Cat Count",
+              "fill": "#4a574c",
+              "textGrowth": "fixed-width",
+              "width": 214,
+              "content": "2 alat",
+              "fontFamily": "Archivo",
+              "fontSize": 14,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "UxiRN",
+          "x": 1144,
+          "y": 1440,
+          "name": "Cat Perlengkapan Hiking",
+          "width": 246,
+          "height": 300,
+          "fill": "#ffffff",
+          "layout": "none",
+          "children": [
+            {
+              "type": "frame",
+              "id": "FkuJn",
+              "x": 0,
+              "y": 0,
+              "name": "Cat Photo",
+              "width": 246,
+              "height": 200,
+              "fill": "#1e6b3a",
+              "layout": "none"
+            },
+            {
+              "type": "text",
+              "id": "n4XQIf",
+              "x": 16,
+              "y": 216,
+              "name": "Cat Name",
+              "fill": "#14261a",
+              "textGrowth": "fixed-width",
+              "width": 214,
+              "content": "Perlengkapan Hiking",
+              "fontFamily": "Archivo",
+              "fontSize": 16,
+              "fontWeight": "800"
+            },
+            {
+              "type": "text",
+              "id": "ls9SD",
+              "x": 16,
+              "y": 244,
+              "name": "Cat Count",
+              "fill": "#4a574c",
+              "textGrowth": "fixed-width",
+              "width": 214,
+              "content": "1 alat",
+              "fontFamily": "Archivo",
+              "fontSize": 14,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "SJJzP",
+          "x": 64,
+          "y": 1820,
+          "name": "Section Kicker Pop",
+          "fill": "#4a574c",
+          "textGrowth": "fixed-width",
+          "width": 400,
+          "content": "PALING SERING DISEWA",
+          "fontFamily": "Archivo",
+          "fontSize": 13,
+          "fontWeight": "700"
+        },
+        {
+          "type": "text",
+          "id": "fTrRr",
+          "x": 64,
+          "y": 1850,
+          "name": "Section H2 Pop",
+          "fill": "#14261a",
+          "textGrowth": "fixed-width",
+          "width": 900,
+          "content": "Paling sering disewa.",
+          "fontFamily": "Fraunces",
+          "fontSize": 44,
+          "fontWeight": "800"
+        },
+        {
+          "type": "frame",
+          "id": "m3hUo",
+          "x": 64,
+          "y": 1930,
+          "name": "Product Tenda Kapasitas 4 Orang",
+          "width": 428,
+          "height": 360,
+          "fill": "#ffffff",
+          "layout": "none",
+          "children": [
+            {
+              "type": "frame",
+              "id": "Nb1mR",
+              "x": 0,
+              "y": 0,
+              "name": "Product Photo",
+              "width": 428,
+              "height": 200,
+              "fill": "#1e6b3a",
+              "layout": "none"
+            },
+            {
+              "type": "text",
+              "id": "ubYVp",
+              "x": 20,
+              "y": 216,
+              "name": "Product Title",
+              "fill": "#14261a",
+              "textGrowth": "fixed-width",
+              "width": 388,
+              "content": "Tenda Kapasitas 4 Orang",
+              "fontFamily": "Archivo",
+              "fontSize": 20,
+              "fontWeight": "800"
+            },
+            {
+              "type": "text",
+              "id": "p4T3y",
+              "x": 20,
+              "y": 250,
+              "name": "Product Price",
+              "fill": "#14261a",
+              "textGrowth": "fixed-width",
+              "width": 388,
+              "content": "Rp75.000 / hari",
+              "fontFamily": "Archivo",
+              "fontSize": 22,
+              "fontWeight": "900"
+            },
+            {
+              "type": "text",
+              "id": "oGhTn",
+              "x": 20,
+              "y": 284,
+              "name": "Product Meta",
+              "fill": "#4a574c",
+              "textGrowth": "fixed-width",
+              "width": 388,
+              "content": "Deposit Rp300.000 · Tersisa 10",
+              "fontFamily": "Archivo",
+              "fontSize": 14,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "m3ujS",
+          "x": 516,
+          "y": 1930,
+          "name": "Product Carrier 60L",
+          "width": 428,
+          "height": 360,
+          "fill": "#ffffff",
+          "layout": "none",
+          "children": [
+            {
+              "type": "frame",
+              "id": "k2jxD6",
+              "x": 0,
+              "y": 0,
+              "name": "Product Photo",
+              "width": 428,
+              "height": 200,
+              "fill": "#1e6b3a",
+              "layout": "none"
+            },
+            {
+              "type": "text",
+              "id": "Q4ijZ6",
+              "x": 20,
+              "y": 216,
+              "name": "Product Title",
+              "fill": "#14261a",
+              "textGrowth": "fixed-width",
+              "width": 388,
+              "content": "Carrier 60L Eiger",
+              "fontFamily": "Archivo",
+              "fontSize": 20,
+              "fontWeight": "800"
+            },
+            {
+              "type": "text",
+              "id": "P51GiH",
+              "x": 20,
+              "y": 250,
+              "name": "Product Price",
+              "fill": "#14261a",
+              "textGrowth": "fixed-width",
+              "width": 388,
+              "content": "Rp50.000 / hari",
+              "fontFamily": "Archivo",
+              "fontSize": 22,
+              "fontWeight": "900"
+            },
+            {
+              "type": "text",
+              "id": "p3Q4E",
+              "x": 20,
+              "y": 284,
+              "name": "Product Meta",
+              "fill": "#4a574c",
+              "textGrowth": "fixed-width",
+              "width": 388,
+              "content": "Deposit Rp400.000 · Tersisa 12",
+              "fontFamily": "Archivo",
+              "fontSize": 14,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "R90tz",
+          "x": 968,
+          "y": 1930,
+          "name": "Product Sleeping Bag -5°C",
+          "width": 428,
+          "height": 360,
+          "fill": "#ffffff",
+          "layout": "none",
+          "children": [
+            {
+              "type": "frame",
+              "id": "dCzzc",
+              "x": 0,
+              "y": 0,
+              "name": "Product Photo",
+              "width": 428,
+              "height": 200,
+              "fill": "#1e6b3a",
+              "layout": "none"
+            },
+            {
+              "type": "text",
+              "id": "f8qm5o",
+              "x": 20,
+              "y": 216,
+              "name": "Product Title",
+              "fill": "#14261a",
+              "textGrowth": "fixed-width",
+              "width": 388,
+              "content": "Sleeping Bag Suhu -5°C",
+              "fontFamily": "Archivo",
+              "fontSize": 20,
+              "fontWeight": "800"
+            },
+            {
+              "type": "text",
+              "id": "yUoy0",
+              "x": 20,
+              "y": 250,
+              "name": "Product Price",
+              "fill": "#14261a",
+              "textGrowth": "fixed-width",
+              "width": 388,
+              "content": "Rp40.000 / hari",
+              "fontFamily": "Archivo",
+              "fontSize": 22,
+              "fontWeight": "900"
+            },
+            {
+              "type": "text",
+              "id": "m6TcD",
+              "x": 20,
+              "y": 284,
+              "name": "Product Meta",
+              "fill": "#4a574c",
+              "textGrowth": "fixed-width",
+              "width": 388,
+              "content": "Deposit Rp200.000 · Tersisa 15",
+              "fontFamily": "Archivo",
+              "fontSize": 14,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Xp4wd",
+          "x": 0,
+          "y": 2340,
+          "name": "How Field Dark",
+          "width": 1440,
+          "height": 220,
+          "fill": "#0f2a1a",
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "k9u0sN",
+              "x": 64,
+              "y": 32,
+              "name": "How Kicker",
+              "fill": "#f06a2e",
+              "textGrowth": "fixed-width",
+              "width": 400,
+              "content": "CARA SEWA",
+              "fontFamily": "Archivo",
+              "fontSize": 13,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "fvJOS",
+              "x": 64,
+              "y": 62,
+              "name": "How H2",
+              "fill": "#faf7f1",
+              "textGrowth": "fixed-width",
+              "width": 1100,
+              "content": "Tiga langkah, tanpa telepon dan tanpa antre.",
+              "fontFamily": "Fraunces",
+              "fontSize": 32,
+              "fontWeight": "800"
+            },
+            {
+              "type": "text",
+              "id": "MWVGN",
+              "x": 64,
+              "y": 130,
+              "name": "How Steps",
+              "fill": "#c9d2c6",
+              "textGrowth": "fixed-width",
+              "width": 1200,
+              "content": "Pilih tanggal dan alat  →  Bayar dan unggah bukti  →  Ambil dan kembalikan",
+              "fontFamily": "Archivo",
+              "fontSize": 16,
+              "fontWeight": "600"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "dyhEg",
+          "x": 0,
+          "y": 2560,
+          "name": "Footer",
+          "width": 1440,
+          "height": 120,
+          "fill": "#0f2a1a",
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "FhAtq",
+              "x": 64,
+              "y": 40,
+              "name": "Footer Wordmark",
+              "fill": "#faf7f1",
+              "textGrowth": "fixed-width",
+              "width": 400,
+              "content": "OutdoorRent",
+              "fontFamily": "Archivo",
+              "fontSize": 32,
+              "fontWeight": "900"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "themes": {
+    "mode": [
+      "light",
+      "dark"
+    ]
+  },
+  "variables": {
+    "ground": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#f6f4ec",
+          "theme": {
+            "mode": "light"
+          }
+        },
+        {
+          "value": "#0e1510",
+          "theme": {
+            "mode": "dark"
+          }
+        }
+      ]
+    },
+    "ground2": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#ece9dc",
+          "theme": {
+            "mode": "light"
+          }
+        },
+        {
+          "value": "#131c15",
+          "theme": {
+            "mode": "dark"
+          }
+        }
+      ]
+    },
+    "surface": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#ffffff",
+          "theme": {
+            "mode": "light"
+          }
+        },
+        {
+          "value": "#18241b",
+          "theme": {
+            "mode": "dark"
+          }
+        }
+      ]
+    },
+    "surface2": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#f0ede2",
+          "theme": {
+            "mode": "light"
+          }
+        },
+        {
+          "value": "#1e2c21",
+          "theme": {
+            "mode": "dark"
+          }
+        }
+      ]
+    },
+    "ink": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#14261a",
+          "theme": {
+            "mode": "light"
+          }
+        },
+        {
+          "value": "#ece9df",
+          "theme": {
+            "mode": "dark"
+          }
+        }
+      ]
+    },
+    "inkSoft": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#4a574c",
+          "theme": {
+            "mode": "light"
+          }
+        },
+        {
+          "value": "#a9b3a6",
+          "theme": {
+            "mode": "dark"
+          }
+        }
+      ]
+    },
+    "line": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#d8d2c0",
+          "theme": {
+            "mode": "light"
+          }
+        },
+        {
+          "value": "#2c3a2e",
+          "theme": {
+            "mode": "dark"
+          }
+        }
+      ]
+    },
+    "accent": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#e4571e",
+          "theme": {
+            "mode": "light"
+          }
+        },
+        {
+          "value": "#f06a2e",
+          "theme": {
+            "mode": "dark"
+          }
+        }
+      ]
+    },
+    "accentDark": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#c7430f",
+          "theme": {
+            "mode": "light"
+          }
+        },
+        {
+          "value": "#ff7d45",
+          "theme": {
+            "mode": "dark"
+          }
+        }
+      ]
+    },
+    "pine": {
+      "type": "color",
+      "value": "#0f2a1a"
+    },
+    "moss": {
+      "type": "color",
+      "value": "#1e6b3a"
+    },
+    "ember": {
+      "type": "color",
+      "value": "#f06a2e"
+    },
+    "ok": {
+      "type": "color",
+      "value": "#1e6b3a"
+    },
+    "warn": {
+      "type": "color",
+      "value": "#8a5a00"
+    },
+    "bad": {
+      "type": "color",
+      "value": "#b3261e"
+    },
+    "radiusBtn": {
+      "type": "number",
+      "value": 4
+    },
+    "radiusCard": {
+      "type": "number",
+      "value": 12
+    },
+    "radiusInner": {
+      "type": "number",
+      "value": 8
+    },
+    "fontDisplay": {
+      "type": "string",
+      "value": "Archivo"
+    },
+    "fontSerif": {
+      "type": "string",
+      "value": "Fraunces"
+    },
+    "fontSans": {
+      "type": "string",
+      "value": "Archivo"
+    }
+  },
+  "fileToken": "392c3b64-659e-4714-bf8a-16f1b8a4bf49"
+}
