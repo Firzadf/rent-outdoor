@@ -172,12 +172,30 @@ export default async function HomePage() {
               </Link>
             ))}
             <Link href="/paket" className="cat-cell cat-cell-ark">
+              <span className="cat-media">
+                <Image
+                  src="/images/pendaki-jalur.jpg"
+                  alt="Pendaki di jalur pegunungan"
+                  fill
+                  sizes="(max-width: 560px) 50vw, (max-width: 900px) 33vw, 16vw"
+                />
+                <span className="cat-scrim" aria-hidden="true" />
+              </span>
               <span className="cat-label">
                 <span className="cat-name">Paket Pendakian</span>
                 <span className="cat-count">Siap jalan</span>
               </span>
             </Link>
             <Link href="/katalog" className="cat-cell cat-cell-ark">
+              <span className="cat-media">
+                <Image
+                  src="/images/tenda-malam.jpg"
+                  alt="Tenda di malam hari"
+                  fill
+                  sizes="(max-width: 560px) 50vw, (max-width: 900px) 33vw, 16vw"
+                />
+                <span className="cat-scrim" aria-hidden="true" />
+              </span>
               <span className="cat-label">
                 <span className="cat-name cat-name-leaf">Lihat semua</span>
                 <span className="cat-count">{active.length} alat</span>

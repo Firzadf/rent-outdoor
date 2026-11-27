@@ -24,7 +24,8 @@
           "width": 1312,
           "content": "OUTDOORRENT — DESIGN SYSTEM v3",
           "fontFamily": "Bricolage Grotesque",
-          "fontSize": 44
+          "fontSize": 44,
+          "fontWeight": "normal"
         },
         {
           "type": "text",
@@ -662,7 +663,8 @@
           "width": 1312,
           "content": "NAIK.",
           "fontFamily": "Bricolage Grotesque",
-          "fontSize": 120
+          "fontSize": 120,
+          "fontWeight": "normal"
         },
         {
           "type": "text",
@@ -675,7 +677,8 @@
           "width": 1312,
           "content": "Sewa alat outdoor, tanpa harus beli.",
           "fontFamily": "Bricolage Grotesque",
-          "fontSize": 56
+          "fontSize": 56,
+          "fontWeight": "normal"
         },
         {
           "type": "text",
@@ -841,7 +844,8 @@
           "width": 300,
           "content": "11",
           "fontFamily": "Bricolage Grotesque",
-          "fontSize": 72
+          "fontSize": 72,
+          "fontWeight": "normal"
         },
         {
           "type": "text",
@@ -868,7 +872,8 @@
           "width": 300,
           "content": "5",
           "fontFamily": "Bricolage Grotesque",
-          "fontSize": 72
+          "fontSize": 72,
+          "fontWeight": "normal"
         },
         {
           "type": "text",
@@ -895,7 +900,8 @@
           "width": 300,
           "content": "15",
           "fontFamily": "Bricolage Grotesque",
-          "fontSize": 72
+          "fontSize": 72,
+          "fontWeight": "normal"
         },
         {
           "type": "text",
@@ -1134,7 +1140,8 @@
               "width": 560,
               "content": "Tiga langkah, langsung jalan.",
               "fontFamily": "Bricolage Grotesque",
-              "fontSize": 40
+              "fontSize": 40,
+              "fontWeight": "normal"
             },
             {
               "type": "text",
@@ -1722,7 +1729,8 @@
               "width": 820,
               "content": "NAIK.",
               "fontFamily": "Bricolage Grotesque",
-              "fontSize": 150
+              "fontSize": 150,
+              "fontWeight": "normal"
             },
             {
               "type": "text",
@@ -1936,7 +1944,8 @@
           "width": 1100,
           "content": "Mau naik ke mana dulu?",
           "fontFamily": "Bricolage Grotesque",
-          "fontSize": 56
+          "fontSize": 56,
+          "fontWeight": "normal"
         },
         {
           "type": "frame",
@@ -2182,8 +2191,8 @@
           "name": "Tile Paket Pendakian",
           "width": 200,
           "height": 300,
-          "fill": "$surface",
-          "stroke": "$line",
+          "fill": "$ark",
+          "stroke": "$ark",
           "strokeWidth": 1,
           "layout": "none",
           "children": [
@@ -2209,7 +2218,7 @@
               "x": 16,
               "y": 256,
               "name": "Tile Name",
-              "fill": "$ink",
+              "fill": "$paper",
               "textGrowth": "fixed-width",
               "width": 168,
               "content": "Paket Pendakian",
@@ -2223,13 +2232,24 @@
               "x": 16,
               "y": 282,
               "name": "Tile Count",
-              "fill": "$inkSoft",
+              "fill": "#a7b8a9",
               "textGrowth": "fixed-width",
               "width": 168,
               "content": "Siap jalan",
               "fontFamily": "Plus Jakarta Sans",
               "fontSize": 14,
               "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "KpUAL",
+              "x": 0,
+              "y": 0,
+              "name": "Tile Scrim",
+              "width": 200,
+              "height": 240,
+              "fill": "#071710B3",
+              "layout": "none"
             }
           ]
         },
@@ -2271,6 +2291,33 @@
               "fontFamily": "Plus Jakarta Sans",
               "fontSize": 14,
               "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "l0FVIr",
+              "x": 0,
+              "y": 0,
+              "name": "Tile Photo",
+              "width": 200,
+              "height": 240,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "images/tenda-malam.jpg",
+                "mode": "cover"
+              },
+              "layout": "none"
+            },
+            {
+              "type": "frame",
+              "id": "OOKz3",
+              "x": 0,
+              "y": 0,
+              "name": "Tile Scrim",
+              "width": 200,
+              "height": 240,
+              "fill": "#071710B3",
+              "layout": "none"
             }
           ]
         },
@@ -2299,7 +2346,8 @@
           "width": 1100,
           "content": "Paling laris.",
           "fontFamily": "Bricolage Grotesque",
-          "fontSize": 56
+          "fontSize": 56,
+          "fontWeight": "normal"
         },
         {
           "type": "frame",
@@ -2782,7 +2830,8 @@
           "width": 1100,
           "content": "Rekomendasi untukmu.",
           "fontFamily": "Bricolage Grotesque",
-          "fontSize": 56
+          "fontSize": 56,
+          "fontWeight": "normal"
         },
         {
           "type": "frame",
@@ -3162,7 +3211,8 @@
               "width": 254,
               "content": "Satu paket, semua beres.",
               "fontFamily": "Bricolage Grotesque",
-              "fontSize": 40
+              "fontSize": 40,
+              "fontWeight": "normal"
             },
             {
               "type": "text",
@@ -3243,7 +3293,8 @@
               "width": 1280,
               "content": "Panduan pendakian pertama: bawa apa saja?",
               "fontFamily": "Bricolage Grotesque",
-              "fontSize": 48
+              "fontSize": 48,
+              "fontWeight": "normal"
             },
             {
               "type": "frame",
@@ -3406,7 +3457,8 @@
               "width": 1100,
               "content": "Pesan hari ini, naik akhir pekan.",
               "fontFamily": "Bricolage Grotesque",
-              "fontSize": 56
+              "fontSize": 56,
+              "fontWeight": "normal"
             },
             {
               "type": "text",
@@ -3419,7 +3471,8 @@
               "width": 300,
               "content": "11",
               "fontFamily": "Bricolage Grotesque",
-              "fontSize": 56
+              "fontSize": 56,
+              "fontWeight": "normal"
             },
             {
               "type": "text",
@@ -3446,7 +3499,8 @@
               "width": 300,
               "content": "5",
               "fontFamily": "Bricolage Grotesque",
-              "fontSize": 56
+              "fontSize": 56,
+              "fontWeight": "normal"
             },
             {
               "type": "text",
@@ -3473,7 +3527,8 @@
               "width": 300,
               "content": "15",
               "fontFamily": "Bricolage Grotesque",
-              "fontSize": 56
+              "fontSize": 56,
+              "fontWeight": "normal"
             },
             {
               "type": "text",
@@ -4073,7 +4128,8 @@
           "width": 1100,
           "content": "Katalog alat.",
           "fontFamily": "Bricolage Grotesque",
-          "fontSize": 56
+          "fontSize": 56,
+          "fontWeight": "normal"
         },
         {
           "type": "frame",

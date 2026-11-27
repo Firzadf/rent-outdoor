@@ -348,11 +348,21 @@ img { display: block; max-width: 100%; }
 .cat-label { padding: 14px 16px 16px; }
 .cat-name { display: block; font-weight: 700; font-size: 16px; color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .cat-count { display: block; font-size: 14px; font-weight: 600; color: var(--ink-soft); margin-top: 2px; }
-/* Tile gelap v3: tanpa foto, isi ark, label paper/leaf, label menempel
-   di bawah supaya sejajar dengan label tile foto. */
+/* Tile gelap v3, revisi 27 Nov 2026: tadinya kotak ark kosong tanpa
+   foto ("melongpong"), kini berfoto seperti tile lain: "Paket
+   Pendakian" pakai pendaki-jalur.jpg, "Lihat semua" pakai
+   tenda-malam.jpg. Foto ditutup scrim ark supaya tile tetap gelap;
+   label tetap di atas field ark di bawah foto (bukan di atas foto),
+   jadi kontras teks TIDAK berubah dari yang sudah terukur di v3:
+   paper/ark 15,08:1, leaf/ark 10,76:1, ink-soft dark/ark 8,11:1.
+   Anatomi kini sama dengan tile foto, jadi tinggi tile sejajar
+   otomatis tanpa padding-top 96px lagi. */
 .cat-cell-ark { background: var(--ark); border-color: var(--ark); }
 .cat-cell-ark:hover { border-color: var(--leaf); }
-.cat-cell-ark .cat-label { margin-top: auto; padding-top: 96px; }
+.cat-scrim {
+  position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(180deg, rgba(7, 23, 16, 0.35) 0%, rgba(7, 23, 16, 0.8) 100%);
+}
 .cat-cell-ark .cat-name { color: var(--paper); }
 .cat-cell-ark .cat-count { color: #a7b8a9; }
 .cat-cell-ark .cat-name-leaf { color: var(--leaf); }

@@ -135,7 +135,11 @@ gagal, jadi scrim tidak boleh dihapus atau dilemahkan.
 - **Kartu kategori**: foto 4/3, label datar di bawah foto (nama
   16px/700 satu baris ellipsis + jumlah alat 14px). Grid 6 kolom
   desktop, 3 di 900px, 2 di 560px. Tile gelap (Paket Pendakian, Lihat
-  semua): isi ark, label paper/leaf, tanpa foto.
+  semua) revisi 27 Nov 2026: tadinya kotak ark kosong tanpa foto,
+  kini berfoto seperti tile lain (Paket Pendakian = pendaki-jalur.jpg,
+  Lihat semua = tenda-malam.jpg) dengan scrim ark di atas foto;
+  label tetap di atas field ark di bawah foto, kontras teks tidak
+  berubah (paper/ark 15,08:1, leaf/ark 10,76:1).
 - **Header**: kertas datar, tanpa kaca/blur/bayangan + hide-on-scroll
   (dipertahankan). Desktop: wordmark kiri, pencarian besar tengah,
   Keranjang/Masuk/Daftar kanan; Masuk = Ghost, Daftar = Ark. Mobile
