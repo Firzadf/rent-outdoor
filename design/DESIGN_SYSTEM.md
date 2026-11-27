@@ -53,7 +53,9 @@ Light dulu. Dark mengikuti tema yang sama dengan nilai di bawah.
 
 Oranye DIHAPUS total (ember #e4571e / #f06a2e v2 tidak ada lagi di mana
 pun, termasuk LogoMark yang mataharinya kini leaf #7be495).
-Radius: **0 di semua komponen** (tombol, input, kartu, panel, chip).
+Radius: **0 di kartu, panel, input, dan chip**; **tombol pill 999px**
+(revisi 27 Nov 2026, tadinya tombol juga 0 dan dikomplain user
+"kotak gini lah norak banget").
 Spacing: 8 / 12 / 16 / 24 / 32 / 48 / 64 / 96 / 120. Section desktop
 120px, HP 64px. Container 1280px, gutter 24px desktop, 16px HP.
 Tanpa bayangan, tanpa gradien (satu pengecualian: scrim netral di atas
@@ -98,7 +100,9 @@ atas `web/src/app/globals.css`. Yang terpenting:
 | ink di atas surface | 16,55:1 |
 | ink-soft di atas paper | 5,58:1 |
 | ink di atas leaf (tombol Leaf) | 10,73:1 |
-| leaf di atas ark (tombol Ark, teks field gelap) | 10,76:1 |
+| paper di atas ark (tombol Ark) | 15,08:1 |
+| paper di atas ark-hover (tombol Ark hover) | 12,01:1 |
+| ink di atas leaf-deep (tombol Leaf hover) | 5,89:1 |
 | paper di atas ark | 15,08:1 |
 | paper di atas arkDeep | 16,45:1 |
 | ink-soft dark di atas ark | 8,11:1 |
@@ -109,19 +113,30 @@ Perangkap yang ditemukan saat mengukur: leafDeep #2fae5f di atas
 kertas hanya 2,55:1 dan teks putih di atas leafDeep hanya 2,86:1,
 keduanya GAGAL. Karena itu leafDeep tidak pernah dipakai untuk teks di
 atas kertas; ia hanya aksen non-teks (batang dekoratif) dan latar hover
-tombol Leaf yang teksnya ink (5,89:1). Teks hijau semantik memakai moss
+tombol Leaf yang teksnya ink gelap --on-leaf (5,89:1). Teks hijau semantik memakai moss
 #1e6b3a. "NAIK." putih di atas foto hanya aman karena scrim arkDeep
 memuncak 0,88 di kaki foto; tanpa scrim, langit senja yang terang akan
 gagal, jadi scrim tidak boleh dihapus atau dilemahkan.
 
 ## Komponen bersama (satu sistem, semua halaman)
 
-- **Tombol** (3 varian Foundation v3, radius 0, datar, tanpa bayangan):
-  Leaf (leaf + teks ink), Ark (ark + teks leaf), Ghost (transparan +
+- **Tombol** (3 varian Foundation v3, revisi 27 Nov 2026): pill
+  999px di SEMUA tombol (utama, header, kartu, form, admin, stepper),
+  datar, tanpa bayangan. Ark (ark + teks KREM --on-ark #f5f2e7),
+  Leaf (leaf + teks ink gelap --on-leaf #122019), Ghost (transparan +
   border ink 1px). Hover hanya menggelapkan, tekan turun 1px, fokus
   outline ink 3px offset 3px, nonaktif datar. Tangga 36/48/56px.
   Pemetaan class lama: `.btn` = Ark, `.btn-primary` = Leaf,
   `.btn-ghost` = Ghost, supaya semua halaman ikut tanpa mengubah markup.
+  Aturan warna (komplain user: "warna nya masa ijo ketemu ijo"):
+  jangan pernah teks hijau terang di atas latar hijau gelap. Tombol
+  Ark DULU pakai teks leaf (10,76:1, lolos WCAG tapi terlihat hijau
+  ketemu hijau) — diganti krem. Token teks tombol --on-ark/--on-leaf
+  nilainya TETAP di light dan dark, karena var(--ink)/var(--paper)
+  bertukar nilai di dark mode dan akan merusak kontras tombol Leaf di
+  sana (teks terang di atas leaf hanya ~1,5:1). Radius 12px untuk
+  tombol kartu/panel TIDAK dipakai: pill cocok di semua tempat di
+  situs ini, termasuk tombol full-width di kartu.
 - **Kartu alat (anatomi v3)**: foto 3/2, tanpa chip kategori di atas
   foto. Isi: kicker kategori teks polos 13px caps, judul 20px/700 dua
   baris, harga 22px/900 "Rp75.000 / hari", meta 14px
@@ -153,7 +168,7 @@ gagal, jadi scrim tidak boleh dihapus atau dilemahkan.
 - **Status**: tanpa radius (persegi), warna semantik, tanpa dot.
   `in_use` = leaf + teks ink. `ok` memakai moss di light, leaf di dark.
 - **Tabel (Operate)**: hairline, header paper2, baris hover paper2, 15px.
-  Tab admin: segmented control radius 0, aktif ark + teks leaf.
+  Tab admin: segmented control pill 999px, aktif ark + teks krem.
 - **Field gelap**: tepat satu section gelap (ark #0b2115, teks paper,
   aksen leaf) per halaman, dipakai untuk "Siap naik?" + statistik di
   home. Admin sidebar tetap ark gelap.

@@ -5,8 +5,8 @@
    diklik headless).
    Token v3: kertas #f5f2e7, field gelap ark #0b2115 / arkDeep #071710,
    aksen hijau daun terang #7be495 dan gelap #2fae5f, oranye DIHAPUS total,
-   headline grotesque ekspresif Bricolage Grotesque 400 sangat besar, radius 0 di semua
-   komponen, hairline 1px sebagai pemisah, tanpa bayangan, tanpa gradien
+   headline grotesque ekspresif Bricolage Grotesque 400 sangat besar, radius 0 di kartu
+   dan panel (tombol pill 999px, revisi 27 Nov 2026), hairline 1px sebagai pemisah,
    (kecuali scrim netral di atas foto untuk keterbacaan teks).
    Menggantikan v2: ground krem #f6f4ec, Fraunces serif H2, aksen ember
    oranye, radius kartu 12px, gunung 3D Three.js di hero, IntroLoader.
@@ -16,7 +16,14 @@
    - ink di atas surface #fffdf6: 16,55:1
    - inkSoft #55645a di atas paper: 5,58:1; di atas surface: 6,15:1
    - ink #122019 di atas leaf #7be495 (tombol Leaf): 10,73:1
-   - leaf #7be495 di atas ark #0b2115 (tombol Ark, teks di field gelap): 10,76:1
+   - paper #f5f2e7 di atas ark #0b2115 (tombol Ark, revisi 27 Nov 2026):
+     15,08:1; di atas ark-hover #123524: 12,01:1. Teks tombol Ark DULU
+     leaf #7be495 di atas ark (10,76:1, lolos WCAG tapi hijau ketemu
+     hijau, dikomplain user) — diganti krem --on-ark. Token teks tombol
+     --on-ark/--on-leaf nilainya TETAP di light dan dark, karena
+     var(--ink)/var(--paper) bertukar nilai di dark mode dan akan
+     merusak kontras tombol Leaf di sana (teks terang di atas leaf
+     hanya ~1,5:1).
    - paper #f5f2e7 di atas ark: 15,08:1; di atas arkDeep #071710: 16,45:1
    - inkSoft dark #a7b8a9 di atas ark: 8,11:1; di atas ground dark: 8,23:1
    - ink dark #eef2e6 di atas ground dark #0d1f15: 15,10:1
@@ -51,6 +58,14 @@
   --ark-hover: #123524;
   --leaf: #7be495;
   --leaf-deep: #2fae5f;
+  /* Teks tombol, nilai TETAP di light dan dark (tidak ikut tema):
+     tombol ark pakai krem, tombol leaf pakai ink gelap. Jangan pernah
+     teks leaf di atas ark (hijau ketemu hijau, dikomplain user
+     27 Nov 2026) dan jangan pakai var(--ink)/var(--paper) di sini,
+     karena keduanya bertukar nilai di dark mode dan akan merusak
+     kontras tombol. */
+  --on-ark: #f5f2e7;
+  --on-leaf: #122019;
   --moss: #1e6b3a;
   --ok: #1e6b3a;
   --ok-bg: #dcefe0;
@@ -59,7 +74,10 @@
   --bad: #b3261e;
   --bad-bg: #fbe9e7;
   --radius: 0;
-  --radius-btn: 0;
+  /* Tombol revisi 27 Nov 2026: pill 999px di SEMUA tombol (utama,
+     header, kartu, form, admin, stepper), bukan kotak radius 0.
+     Kartu/panel/input tetap radius 0; hanya tombol yang membulat. */
+  --radius-btn: 999px;
   --radius-inner: 0;
   --radius-chip: 0;
   --tap: 48px;
@@ -188,8 +206,9 @@ img { display: block; max-width: 100%; }
   transition: color var(--dur-fast) var(--ease-out), background-color var(--dur-fast) var(--ease-out);
 }
 .cat-nav-inner a:hover { color: var(--ink); background: var(--paper-2); }
-/* Pill aktif v3: isi ark datar, teks leaf (10,76:1). */
-.cat-nav-inner a.active { color: var(--leaf); background: var(--ark); }
+/* Pill aktif v3, revisi 27 Nov 2026: isi ark datar, teks KREM
+   (15,08:1), bukan leaf lagi (hijau ketemu hijau). */
+.cat-nav-inner a.active { color: var(--on-ark); background: var(--ark); }
 .header-actions { margin-left: auto; display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
 .cart-link { position: relative; display: inline-flex; align-items: center; gap: 8px; font-weight: 700; text-decoration: none; min-height: 40px; padding: 0 4px; transition: color var(--dur-fast) var(--ease-out); }
 .cart-link:hover { color: var(--moss); }
@@ -214,25 +233,31 @@ img { display: block; max-width: 100%; }
 }
 .account-menu-list a:hover, .account-menu-list button:hover { background: var(--paper-2); }
 
-/* Sistem tombol v3 (3 varian dari Foundation v3, radius 0, datar, tanpa
-   bayangan; hover hanya menggelapkan, tekan turun 1px, fokus outline
-   ink 3px offset 3px, nonaktif datar). Pemetaan dari class lama supaya
-   semua halaman ikut: .btn = Ark (ark + teks leaf), .btn-primary = Leaf
-   (leaf + teks ink), .btn-ghost = Ghost (transparan + border ink 1px).
+/* Sistem tombol v3, revisi 27 Nov 2026 (komplain user: "tombolnya
+   jangan kotak gini lah norak banget" dan "warna nya masa ijo ketemu
+   ijo"). Pill 999px di semua tombol, datar, tanpa bayangan; hover
+   hanya menggelapkan, tekan turun 1px, fokus outline ink 3px offset
+   3px, nonaktif datar. Pemetaan: .btn = Ark (ark + teks KREM
+   --on-ark, bukan leaf lagi), .btn-primary = Leaf (leaf + teks ink
+   gelap --on-leaf), .btn-ghost = Ghost (transparan + border ink 1px).
+   Kontras terukur (WCAG): Ark 15,08:1 (hover 12,01:1), Leaf 10,73:1
+   (hover 5,89:1), Ghost 15,03:1 light / 15,10:1 dark. Teks tombol
+   memakai token tetap --on-ark/--on-leaf supaya kontras tidak rusak
+   di dark mode (var(--ink)/var(--paper) bertukar nilai di sana).
    Tangga 36/48/56px dipertahankan. */
 .btn {
   display: inline-flex; align-items: center; justify-content: center; gap: 8px;
   min-height: var(--tap); border: 0; cursor: pointer; font: inherit; font-weight: 700;
   font-size: 16px; letter-spacing: -0.01em; text-decoration: none; text-align: center;
-  padding: 12px 22px; border-radius: 0;
-  background: var(--ark); color: var(--leaf);
+  padding: 12px 22px; border-radius: var(--radius-btn);
+  background: var(--ark); color: var(--on-ark);
   transition: background-color var(--dur-fast) var(--ease-out), transform var(--dur-fast) var(--ease-out), border-color var(--dur-fast) var(--ease-out);
 }
 .btn:hover { background: var(--ark-hover); }
 .btn:active { transform: translateY(1px); }
 .btn:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
-.btn-primary { background: var(--leaf); color: var(--ink); }
-.btn-primary:hover { background: var(--leaf-deep); color: var(--ink); }
+.btn-primary { background: var(--leaf); color: var(--on-leaf); }
+.btn-primary:hover { background: var(--leaf-deep); color: var(--on-leaf); }
 .btn-primary:active { background: var(--leaf-deep); }
 .btn-ghost { background: transparent; color: var(--ink); border: 1px solid var(--ink); padding: 11px 21px; }
 .btn-ghost:hover { background: var(--paper-2); }
@@ -514,7 +539,7 @@ img { display: block; max-width: 100%; }
 .qty-row { display: flex; align-items: center; gap: 12px; }
 .qty-row button {
   width: 44px; height: 44px; font-size: 22px; font-weight: 700; background: var(--paper-2);
-  border: 1px solid var(--line); border-radius: 0; cursor: pointer; color: var(--ink);
+  border: 1px solid var(--line); border-radius: 999px; cursor: pointer; color: var(--ink);
   transition: transform var(--dur-fast) var(--ease-out), background-color var(--dur-fast) var(--ease-out);
 }
 .qty-row button:hover { background: var(--paper); }
@@ -633,17 +658,18 @@ tbody tr:hover { background: var(--paper-2); }
 .pkg-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
 
 /* Admin */
-/* Tab admin: segmented control satu sistem dengan tombol (radius 0,
-   isi datar). Aktif: ark datar + teks leaf. */
+/* Tab admin: segmented control satu sistem dengan tombol (pill 999px,
+   revisi 27 Nov 2026; tadinya radius 0). Aktif: ark datar + teks KREM
+   (15,08:1), bukan leaf lagi (hijau ketemu hijau). */
 .admin-tabs { display: flex; gap: 8px; margin-bottom: 32px; flex-wrap: wrap; }
 .admin-tabs button {
   flex: 1; min-height: 44px; padding: 12px 14px; font: inherit; font-weight: 700; background: var(--surface); color: var(--ink-soft);
-  border: 1px solid var(--line); border-radius: 0; cursor: pointer; min-width: 120px;
+  border: 1px solid var(--line); border-radius: var(--radius-btn); cursor: pointer; min-width: 120px;
   transition: background-color var(--dur-fast) var(--ease-out), color var(--dur-fast) var(--ease-out), border-color var(--dur-fast) var(--ease-out), transform var(--dur-fast) var(--ease-out);
 }
 .admin-tabs button:hover { background: var(--paper-2); color: var(--ink); }
 .admin-tabs button:active { transform: translateY(1px); }
-.admin-tabs button.active { background: var(--ark); color: var(--leaf); border-color: var(--ark); }
+.admin-tabs button.active { background: var(--ark); color: var(--on-ark); border-color: var(--ark); }
 .stat-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-bottom: 32px; }
 .stat {
   padding: 24px; border: 1px solid var(--line);
