@@ -118,3 +118,62 @@ export const PAYMENT_STATUS_LABEL: Record<Payment["status"], string> = {
   approved: "Disetujui",
   rejected: "Ditolak",
 };
+
+/** --- Backend v3 (aditif, tipe lama tidak diubah) --- */
+
+export type Package = {
+  id: number;
+  name: string;
+  slug: string;
+  description: string | null;
+  price_per_day: number;
+  deposit: number;
+  duration_days: number | null;
+  is_active: boolean;
+};
+
+export type PackageItem = {
+  id: number;
+  package_id: number;
+  equipment_id: number;
+  quantity: number;
+  price_per_day: number;
+  equipment?: Equipment;
+};
+
+export type EquipmentCheckCondition = "baik" | "perlu_perbaikan" | "rusak";
+
+export type EquipmentCheck = {
+  id: number;
+  equipment_id: number;
+  checked_by: number | null;
+  checked_at: string;
+  condition: EquipmentCheckCondition;
+  notes: string | null;
+};
+
+/** Pemeriksaan terakhir per alat, dari view latest_equipment_checks. */
+export type LatestEquipmentCheck = {
+  equipment_id: number;
+  checked_at: string;
+  condition: EquipmentCheckCondition;
+};
+
+/** Satu baris view popular_equipment: peringkat dari booking nyata. */
+export type PopularEquipment = {
+  equipment_id: number;
+  name: string;
+  category_id: number;
+  price_per_day: number;
+  rating_avg: number;
+  is_active: boolean;
+  bookings_count: number;
+  units_booked: number;
+  gross_subtotal: number;
+};
+
+export const EQUIPMENT_CHECK_LABEL: Record<EquipmentCheckCondition, string> = {
+  baik: "Baik",
+  perlu_perbaikan: "Perlu Perbaikan",
+  rusak: "Rusak",
+};

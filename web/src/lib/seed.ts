@@ -1,4 +1,4 @@
-import type { Category, Equipment, EquipmentImage, Review } from "./types";
+import type { Category, Equipment, EquipmentCheck, EquipmentImage, LatestEquipmentCheck, Package, PackageItem, PopularEquipment, Review } from "./types";
 
 /**
  * Data contoh persis dari seed migrasi 20261118000000_outdoorrent_postgres.sql.
@@ -82,3 +82,64 @@ export const PHOTO_BY_CATEGORY: Record<number, string> = {
 export function photoForEquipment(equipment: Equipment): string {
   return PHOTO_BY_EQUIPMENT[equipment.id] ?? PHOTO_BY_CATEGORY[equipment.category_id] ?? "/images/hero.jpg";
 }
+
+/**
+ * --- Backend v3: seed paket + pemeriksaan (aditif) ---
+ * Cermin persis seed migrasi 20261127000004 dan 20261127000005.
+ * Dipakai HANYA bila Supabase belum terkonfigurasi atau tabel baru belum
+ * ada di live (migrasi belum dijalankan), supaya fungsi di packages.ts
+ * tidak crash. Harga paket = jumlah harga alat-alatnya, lihat migrasi.
+ */
+
+export const SEED_PACKAGES: Package[] = [
+  { id: 1, name: "Paket Pendakian Rinjani 3 Hari", slug: "paket-pendakian-rinjani-3-hari", description: "Satu paket lengkap untuk pendakian 2-3 hari: tenda ultralight untuk dua orang, carrier 60L, sleeping bag tahan -5°C, kompor, nesting, dan trekking pole. Semua alat diambil dari katalog yang sudah ada.", price_per_day: 210000, deposit: 1200000, duration_days: 3, is_active: true },
+  { id: 2, name: "Paket Camping Keluarga", slug: "paket-camping-keluarga", description: "Paket camping keluarga: tenda kapasitas 4 orang, dua sleeping bag comfort, kompor portable, dan nesting set. Cocok untuk camping akhir pekan bersama keluarga.", price_per_day: 180000, deposit: 850000, duration_days: 2, is_active: true },
+  { id: 3, name: "Paket Pendaki Solo 2 Hari", slug: "paket-pendaki-solo-2-hari", description: "Paket ringan untuk pendaki solo 1-2 hari: tenda ultralight, carrier 60L, sleeping bag comfort, dan trekking pole.", price_per_day: 155000, deposit: 900000, duration_days: 2, is_active: true },
+];
+
+export const SEED_PACKAGE_ITEMS: PackageItem[] = [
+  { id: 1, package_id: 1, equipment_id: 2, quantity: 1, price_per_day: 60000 },
+  { id: 2, package_id: 1, equipment_id: 3, quantity: 1, price_per_day: 50000 },
+  { id: 3, package_id: 1, equipment_id: 5, quantity: 1, price_per_day: 40000 },
+  { id: 4, package_id: 1, equipment_id: 7, quantity: 1, price_per_day: 25000 },
+  { id: 5, package_id: 1, equipment_id: 8, quantity: 1, price_per_day: 20000 },
+  { id: 6, package_id: 1, equipment_id: 9, quantity: 1, price_per_day: 15000 },
+  { id: 7, package_id: 2, equipment_id: 1, quantity: 1, price_per_day: 75000 },
+  { id: 8, package_id: 2, equipment_id: 6, quantity: 2, price_per_day: 30000 },
+  { id: 9, package_id: 2, equipment_id: 7, quantity: 1, price_per_day: 25000 },
+  { id: 10, package_id: 2, equipment_id: 8, quantity: 1, price_per_day: 20000 },
+  { id: 11, package_id: 3, equipment_id: 2, quantity: 1, price_per_day: 60000 },
+  { id: 12, package_id: 3, equipment_id: 3, quantity: 1, price_per_day: 50000 },
+  { id: 13, package_id: 3, equipment_id: 6, quantity: 1, price_per_day: 30000 },
+  { id: 14, package_id: 3, equipment_id: 9, quantity: 1, price_per_day: 15000 },
+];
+
+export const SEED_EQUIPMENT_CHECKS: EquipmentCheck[] = [
+  { id: 1, equipment_id: 1, checked_by: 1, checked_at: "2026-11-26T08:00:00+00:00", condition: "baik", notes: "Contoh: tenda dicek sebelum kirim, jahitan dan tiang utuh." },
+  { id: 2, equipment_id: 5, checked_by: 1, checked_at: "2026-11-26T08:15:00+00:00", condition: "baik", notes: "Contoh: sleeping bag dicek, resleting lancar, tidak ada sobek." },
+  { id: 3, equipment_id: 9, checked_by: 1, checked_at: "2026-11-26T08:30:00+00:00", condition: "perlu_perbaikan", notes: "Contoh: grip trekking pole aus, masih layak pakai, dijadwalkan ganti." },
+];
+
+export const SEED_LATEST_EQUIPMENT_CHECKS: LatestEquipmentCheck[] = SEED_EQUIPMENT_CHECKS.map((c) => ({
+  equipment_id: c.equipment_id,
+  checked_at: c.checked_at,
+  condition: c.condition,
+}));
+
+/**
+ * Peringkat dari booking seed yang nyata (migrasi 00000): kelima
+ * booking_items semuanya alat id 1, dan hanya booking id 1 yang bukan
+ * cancelled, jadi hanya alat 1 yang punya angka; sisanya 0. Itu data
+ * sebenarnya, bukan karangan.
+ */
+export const SEED_POPULAR_EQUIPMENT: PopularEquipment[] = SEED_EQUIPMENTS.map((e) => ({
+  equipment_id: e.id,
+  name: e.name,
+  category_id: e.category_id,
+  price_per_day: e.price_per_day,
+  rating_avg: e.rating_avg,
+  is_active: e.is_active,
+  bookings_count: e.id === 1 ? 1 : 0,
+  units_booked: e.id === 1 ? 2 : 0,
+  gross_subtotal: e.id === 1 ? 300000 : 0,
+})).sort((a, b) => b.bookings_count - a.bookings_count || b.units_booked - a.units_booked || a.equipment_id - b.equipment_id);
